@@ -18,7 +18,7 @@ and accessible out of the box, in your own markup.
 
 <br />
 
-[**Documentation**](https://zizigy.github.io/vue-dnd-kit/docs/getting-started/introduction) &nbsp;·&nbsp; [**Examples**](https://zizigy.github.io/vue-dnd-kit/docs/examples) &nbsp;·&nbsp; [**API**](https://zizigy.github.io/vue-dnd-kit/docs/api/dnd-provider) &nbsp;·&nbsp; [**Releases**](https://github.com/ZiZIGY/vue-dnd-kit/releases)
+[**Documentation**](https://vue-dnd-kit.dev/docs/getting-started/introduction) &nbsp;·&nbsp; [**Examples**](https://vue-dnd-kit.dev/docs/examples) &nbsp;·&nbsp; [**API**](https://vue-dnd-kit.dev/docs/api/dnd-provider) &nbsp;·&nbsp; [**Releases**](https://github.com/ZiZIGY/vue-dnd-kit/releases)
 
 </div>
 

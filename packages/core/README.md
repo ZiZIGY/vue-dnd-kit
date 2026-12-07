@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zizigy.github.io/vue-dnd-kit/">
+  <a href="https://vue-dnd-kit.dev/">
     <img src="https://raw.githubusercontent.com/ZiZIGY/vue-dnd-kit/master/public/logo.png" width="148" alt="Vue DnD Kit">
   </a>
 </p>
@@ -15,7 +15,7 @@ Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, files
 apps and drop zones — animated, keyboard-ready and announced to screen readers out of the box,
 in your own markup.
 
-**[Documentation and live examples →](https://zizigy.github.io/vue-dnd-kit/)**
+**[Documentation and live examples →](https://vue-dnd-kit.dev/)**
 
 ## Install
 
@@ -23,7 +23,7 @@ in your own markup.
 npm i @vue-dnd-kit/core
 ```
 
-Vue 3.5 or newer. Coming from v2: see [migrating from v2](https://zizigy.github.io/vue-dnd-kit/docs/getting-started/migrating-from-v2).
+Vue 3.5 or newer. Coming from v2: see [migrating from v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 ## A sortable list
 

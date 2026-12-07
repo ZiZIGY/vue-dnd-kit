@@ -5,9 +5,9 @@
 [![License][license-src]][license-href]
 [![Nuxt][nuxt-src]][nuxt-href]
 
-Official Nuxt module for [Vue DnD Kit](https://zizigy.github.io/vue-dnd-kit/) v3: drag and drop for Vue with sortable lists, kanban boards, trees, multi-drag, rubber-band selection and animations.
+Official Nuxt module for [Vue DnD Kit](https://vue-dnd-kit.dev/) v3: drag and drop for Vue with sortable lists, kanban boards, trees, multi-drag, rubber-band selection and animations.
 
-- [📖 Documentation](https://zizigy.github.io/vue-dnd-kit/)
+- [📖 Documentation](https://vue-dnd-kit.dev/)
 - [✨ Release Notes](./CHANGELOG.md)
 
 ## Features
