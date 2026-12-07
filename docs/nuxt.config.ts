@@ -156,7 +156,9 @@ export default defineNuxtConfig({
   // Its HTML minifier rewrites the `<style>` of highlighted code in the page body, and the
   // page then hydrates against different text (a mismatch on every page with code).
   seo: { minify: false },
-  ogImage: { enabled: false },
+  // Open Graph images are prerendered at build time (satori, no headless browser),
+  // so link previews work on the static GitHub Pages host.
+  ogImage: { enabled: true },
   linkChecker: { enabled: false },
 
   nitro: {
