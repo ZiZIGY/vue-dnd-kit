@@ -20,15 +20,15 @@ Canonical Origin: https://vue-dnd-kit.dev/
 
 ## Available Languages on Website
 
-- [English (en)](https://vue-dnd-kit.dev/index.md): 53 pages; content included below.
-- [Русский (ru)](https://vue-dnd-kit.dev/ru.md): 53 pages; visit this language for content.
-- [简体中文 (zh)](https://vue-dnd-kit.dev/zh.md): 53 pages; visit this language for content.
-- [日本語 (ja)](https://vue-dnd-kit.dev/ja.md): 53 pages; visit this language for content.
-- [한국어 (ko)](https://vue-dnd-kit.dev/ko.md): 53 pages; visit this language for content.
-- [Español (es)](https://vue-dnd-kit.dev/es.md): 53 pages; visit this language for content.
-- [Português (pt)](https://vue-dnd-kit.dev/pt.md): 53 pages; visit this language for content.
-- [Deutsch (de)](https://vue-dnd-kit.dev/de.md): 53 pages; visit this language for content.
-- [Français (fr)](https://vue-dnd-kit.dev/fr.md): 53 pages; visit this language for content.
+- [English (en)](https://vue-dnd-kit.dev/index.md): 54 pages; content included below.
+- [Русский (ru)](https://vue-dnd-kit.dev/ru.md): 54 pages; visit this language for content.
+- [简体中文 (zh)](https://vue-dnd-kit.dev/zh.md): 54 pages; visit this language for content.
+- [日本語 (ja)](https://vue-dnd-kit.dev/ja.md): 54 pages; visit this language for content.
+- [한국어 (ko)](https://vue-dnd-kit.dev/ko.md): 54 pages; visit this language for content.
+- [Español (es)](https://vue-dnd-kit.dev/es.md): 54 pages; visit this language for content.
+- [Português (pt)](https://vue-dnd-kit.dev/pt.md): 54 pages; visit this language for content.
+- [Deutsch (de)](https://vue-dnd-kit.dev/de.md): 54 pages; visit this language for content.
+- [Français (fr)](https://vue-dnd-kit.dev/fr.md): 54 pages; visit this language for content.
 
 ## Pages
 
@@ -74,6 +74,7 @@ Canonical Origin: https://vue-dnd-kit.dev/
 - [/docs/guides/devtools](https://vue-dnd-kit.dev/docs/guides/devtools.md)
 - [/docs/guides/drag-and-drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop.md)
 - [/docs/guides/drop-decisions](https://vue-dnd-kit.dev/docs/guides/drop-decisions.md)
+- [/docs/guides/kanban-board](https://vue-dnd-kit.dev/docs/guides/kanban-board.md)
 - [/docs/guides/migrating-from-vue-draggable](https://vue-dnd-kit.dev/docs/guides/migrating-from-vue-draggable.md)
 - [/docs/guides/multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag.md)
 - [/docs/guides/native](https://vue-dnd-kit.dev/docs/guides/native.md)
