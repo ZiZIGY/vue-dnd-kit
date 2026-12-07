@@ -1,10 +1,10 @@
 ---
 title: "Tablero de proyecto"
 description: "Un tablero de producto al estilo de Linear y Trello — columnas que reordenas, límites WIP, una pregunta antes de Done, selección múltiple con una barra de selección, filtros a través de los que funcionan los arrastres, una papelera con Undo, y un panel de tarjeta cuyos botones Status hacen arrastres reales."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Arrastra tarjetas y columnas; haz clic en una tarjeta para abrirla, Ctrl/Cmd-clic para seleccionarla" name="board" title="Tablero de proyecto">
 
@@ -168,12 +168,12 @@ la papelera. Los anuncios nombran tarjetas y columnas en lugar de ids:
 >
 ```
 
-Más información: [Listas que comparten ítems](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) ·
-[Decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions) · [Multi-drag](https://zizigy.github.io/docs/guides/multi-drag) ·
-[El overlay](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[Arrastres programáticos](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Accesibilidad](https://zizigy.github.io/docs/guides/accessibility)
+Más información: [Listas que comparten ítems](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) ·
+[Decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [Multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[El overlay](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[Arrastres programáticos](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

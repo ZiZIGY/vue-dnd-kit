@@ -1,10 +1,10 @@
 ---
 title: "Exemples"
 description: "Des démos en direct avec leur code — chaque fichier que vous voyez tourne sur la page. Copiez-les, ou ouvrez-les dans StackBlitz."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Chaque exemple est une petite application Vue : un `index.vue` avec son `DnDProvider`, et les
 composants dont il a besoin. Les onglets de code sous une démo sont les fichiers mêmes qui la font
@@ -88,4 +88,4 @@ des lignes aussi hautes que leur contenu.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

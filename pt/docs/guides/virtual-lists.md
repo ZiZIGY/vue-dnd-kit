@@ -1,10 +1,10 @@
 ---
 title: "Listas virtuais"
 description: "Ordene milhares de linhas com TanStack Virtual ou com o useVirtualList do VueUse — passe o rascunho ao virtualizador, identifique as linhas por id e mantenha a linha arrastada montada."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 A ordenação é guiada pelos dados: o rascunho `items` é um array novo a cada reordenação, as linhas
 são identificadas pelo item, e as animações só precisam das linhas que estão montadas. Então
@@ -414,8 +414,8 @@ TanStack faz com `rangeExtractor`. A lista diz qual linha é essa:
 
 `makeSortableTree` retorna um `items` plano com as linhas visíveis, então uma árvore é virtualizada
 como uma lista: com `node.key` como key, e `activeIndex` e `activeKey` indicando a linha a manter
-montada. Veja [Árvores](https://zizigy.github.io/docs/guides/trees).
+montada. Veja [Árvores](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

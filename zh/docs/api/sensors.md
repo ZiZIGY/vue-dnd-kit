@@ -1,10 +1,10 @@
 ---
 title: "传感器"
 description: "把输入转换为拖拽的东西——内置的指针和键盘传感器，以及编写自定义传感器的 API。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -16,7 +16,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 </api-signature>
 
-传感器只说“从这里拖拽这个项”，然后说明它移动到了哪里、是放下了还是被取消了；其余的由 provider 检查（什么可以被拖拽、激活、同一时间只有一次拖拽）。参见[传感器与程序化拖拽](https://zizigy.github.io/docs/guides/sensors)。
+传感器只说“从这里拖拽这个项”，然后说明它移动到了哪里、是放下了还是被取消了；其余的由 provider 检查（什么可以被拖拽、激活、同一时间只有一次拖拽）。参见[传感器与程序化拖拽](https://vue-dnd-kit.dev/docs/guides/sensors)。
 
 下面是一个小型自定义传感器（用 `useSensor` 运行），它与 provider 自己的传感器并存，从小地图上拖动棋盘上的棋子。
 
@@ -94,4 +94,4 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "快速上手"
 description: "用三个文件实现一个可排序列表——一个 provider、一个列表和它的行。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 下面是完整的可运行示例。拖动一行；或者用 Tab 聚焦到某一行，按 <kbd value="Space">
 
@@ -54,4 +54,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/qui
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

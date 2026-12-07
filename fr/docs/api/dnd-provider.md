@@ -1,10 +1,10 @@
 ---
 title: "DnDProvider"
 description: "Le composant qui gère le glissement — les entrées, l'overlay, la sélection, le défilement automatique et la région live — pour tout ce qui est rendu à l'intérieur."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/dnd-provider"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/dnd-provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="DnDProvider">
 
@@ -29,7 +29,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 Chaque composable doit s'exécuter dans un composant rendu **à l'intérieur** d'un provider. L'objectif
 est un seul provider pour toute l'application : des parties de la page reçoivent leurs propres
-règles avec [`makeDragArea`](https://zizigy.github.io/docs/api/make-drag-area). Voir le [guide du provider](https://zizigy.github.io/docs/guides/provider).
+règles avec [`makeDragArea`](https://vue-dnd-kit.dev/docs/api/make-drag-area). Voir le [guide du provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 La plupart des props sont lues au moment où le provider en a besoin : changez-en une, et le
 glissement suivant l'utilise.
@@ -44,7 +44,7 @@ glissement suivant l'utilise.
 
 `overlayTo` sort l'overlay de `body` : dans un `<dialog>` modal, qui se trouve au-dessus de tout le
 reste de la page. Désactivez l'interrupteur, et les lignes que vous faites glisser disparaissent
-sous le dialog. Le [guide de l'overlay](https://zizigy.github.io/docs/guides/overlay#where-it-renders-overlayto) explique
+sous le dialog. Le [guide de l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay#where-it-renders-overlayto) explique
 quand c'est nécessaire.
 
 <example height="22rem" hint="Ouvrez le dialog et faites glisser une colonne ; puis désactivez l'interrupteur et glissez de nouveau" name="overlay-dialog">
@@ -230,13 +230,13 @@ quand c'est nécessaire.
 </table>
 
 Les mêmes événements, plus `onBeforeDrop`, sont disponibles n'importe où sous le
-provider avec [`useDnDMonitor`](https://zizigy.github.io/docs/api/use-dnd). Leurs payloads sont décrits sur
-[la page des événements](https://zizigy.github.io/docs/api/events).
+provider avec [`useDnDMonitor`](https://vue-dnd-kit.dev/docs/api/use-dnd). Leurs payloads sont décrits sur
+[la page des événements](https://vue-dnd-kit.dev/docs/api/events).
 
 ## Slot `#overlay`
 
 Rend ce qui suit le pointeur, pour chaque glissement qui n'a pas son propre composant d'overlay
-(voir le [guide de l'overlay](https://zizigy.github.io/docs/guides/overlay)). S'il ne rend rien, le glissement se rabat sur
+(voir le [guide de l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay)). S'il ne rend rien, le glissement se rabat sur
 le clone.
 
 <api-table name="OverlaySlotProps">
@@ -297,4 +297,4 @@ le clone.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

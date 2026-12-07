@@ -1,10 +1,10 @@
 ---
 title: "Accesibilidad"
 description: "Los arrastres con teclado, los anuncios para lectores de pantalla y los atributos ARIA vienen integrados. Aquí está qué hacen, cómo redactarlos en cualquier idioma y cómo ofrecer movimientos sin arrastrar."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Todo lo de esta página está activado por defecto. Llega con Tab a un punto de la agenda, pulsa
 <kbd value="Space">
@@ -665,7 +665,7 @@ ella misma el foco al ítem soltado, incluso cuando se vuelve a renderizar en ot
 
 `@vue-dnd-kit/actions` convierte en cambio cada botón en un arrastre con teclado de verdad:
 `moveItem(id, { index })` se anuncia, pasa por `onBeforeDrop` y `onDrop`, se anima y mantiene el
-foco en el ítem. Consulta [arrastres programáticos](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+foco en el ítem. Consulta [arrastres programáticos](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -674,7 +674,7 @@ foco en el ítem. Consulta [arrastres programáticos](https://zizigy.github.io/d
 Los arrastres táctiles empiezan tras una pulsación larga de 200 ms. Moverse más de 5 px antes
 desplaza la página en su lugar, así que las listas siguen siendo desplazables. Ajusta ambas cosas
 con la `activation` del provider, y dibuja un anillo de pulsación larga a partir de
-`useDnD().activation.progress`: consulta [el provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag).
+`useDnD().activation.progress`: consulta [el provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag).
 Un arrastre táctil vibra brevemente al empezar; `:haptics="false"` lo desactiva.
 
 ## Movimiento reducido
@@ -683,8 +683,8 @@ Con `prefers-reduced-motion: reduce`, las animaciones propias de la biblioteca n
 ítems saltan a su sitio al ordenar, el overlay no vuela al soltar y los cambios de `animateChanges`
 aparecen de golpe. Tus propias funciones de animación siguen ejecutándose, con
 `reducedMotion: true`, así que decides tú: saltarlas o mantener un fundido corto. Consulta
-[animaciones](https://zizigy.github.io/docs/guides/animations).
+[animaciones](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

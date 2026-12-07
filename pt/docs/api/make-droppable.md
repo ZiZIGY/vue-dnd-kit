@@ -1,10 +1,10 @@
 ---
 title: "makeDroppable"
 description: "Torna um elemento um alvo de drop, com regras para o que ele aceita e hooks para o drop."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/make-droppable"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/make-droppable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDroppable">
 
@@ -20,7 +20,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 });
 ```
 
-Veja [Arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop) e [Decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions).
+Veja [Arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop) e [Decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 <example height="26rem" hint="Solte os arquivos nas zonas que os aceitam" name="droppable">
 
@@ -67,7 +67,7 @@ Veja [Arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop) e [
 ## De fora da página
 
 O que `external` aceita de arrastes que vêm de fora da página, e o que um arraste assim carrega
-(`e.external`). Veja [arquivos e outros apps](https://zizigy.github.io/docs/guides/native).
+(`e.external`). Veja [arquivos e outros apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 <api-table name="ExternalAccept">
 
@@ -97,4 +97,4 @@ O que `external` aceita de arrastes que vêm de fora da página, e o que um arra
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

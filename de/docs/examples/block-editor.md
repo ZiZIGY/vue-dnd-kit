@@ -1,10 +1,10 @@
 ---
 title: "Block-Editor"
 description: "Eine Seite wie in Notion – Blöcke, die an ihren Handles gezogen und seitwärts verschachtelt werden, ein Auswahlrahmen, der mehrere auf einmal bewegt, neue Blöcke, die aus einem „/“-Menü oder einer Seitenleiste gezogen werden, Kopien mit Alt und Undo für all das."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Ziehe ⋮⋮, um einen Block zu verschieben, seitwärts, um ihn zu verschachteln; tippe / für neue Blöcke" name="block-editor" title="Block-Editor">
 
@@ -211,13 +211,13 @@ ihn ab; Enter öffnet sein Menü, Delete entfernt ihn. Die `announcements` des P
 Blöcke nach ihrer Art und ihrem Text („Picked up to-do list “Freeze the API”“), und die
 Statuszeile der oberen Leiste spricht, was die Buttons und Tastenkürzel tun.
 
-Mehr dazu: [Bäume](https://zizigy.github.io/docs/guides/trees) ·
-[Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Einfache ziehbare Elemente in eine Liste](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[Ziele, die das Overlay ändern](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Wann ein Drücken zum Drag wird](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility)
+Mehr dazu: [Bäume](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[Multi-Drag und Auswahl](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Einfache ziehbare Elemente in eine Liste](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[Ziele, die das Overlay ändern](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Wann ein Drücken zum Drag wird](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

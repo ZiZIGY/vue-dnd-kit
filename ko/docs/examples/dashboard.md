@@ -1,10 +1,10 @@
 ---
 title: "대시보드"
 description: "그리드 위의 위젯. 헤더로 옮기고, 모서리로 한 칸씩 크기를 바꾸며, 행의 높이는 내용에 맞춰지고, 좁은 화면에서는 컬럼이 줄어듭니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="위젯을 헤더로 드래그하고, 모서리로 크기를 바꾸고, 메모에 입력해 보세요" name="dashboard" title="대시보드">
 
@@ -128,12 +128,12 @@ Tab으로 위젯의 헤더에 가서 <kbd value="Space">
 와 화살표 키를 누르면 위젯의 크기가 한 칸씩 바뀌고, 스크린
 리더는 새 크기를 듣습니다.
 
-더 읽어 보기: [전략](https://zizigy.github.io/docs/guides/sortable-lists#strategies) ·
-[핸들](https://zizigy.github.io/docs/guides/sortable-lists#handles) ·
-[오버레이 없이](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
-[주간 캘린더](https://zizigy.github.io/docs/examples/calendar)
+더 읽어 보기: [전략](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) ·
+[핸들](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) ·
+[오버레이 없이](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
+[주간 캘린더](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "makeSortableItem"
 description: "Регистрирует строку сортируемого списка или дерева — она перетаскивается, освобождает место и приземляется в свой слот."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/make-sortable-item"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/make-sortable-item"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableItem">
 
@@ -17,7 +17,7 @@ const el = useTemplateRef<HTMLElement>('el');
 const { isPlaceholder, index } = makeSortableItem(el, { item: () => props.task, handle: '.grip' });
 ```
 
-См. [сортируемые списки](https://zizigy.github.io/docs/guides/sortable-lists).
+См. [сортируемые списки](https://vue-dnd-kit.dev/docs/guides/sortable-lists).
 
 <example height="24rem" hint="Перетащите строку за ручку: чекбокс по-прежнему работает" name="todo-list">
 
@@ -43,4 +43,4 @@ const { isPlaceholder, index } = makeSortableItem(el, { item: () => props.task, 
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

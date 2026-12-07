@@ -1,10 +1,10 @@
 ---
 title: "Sensoren und programmatisches Ziehen"
 description: "Wie aus Eingaben ein Drag wird – die Sensoren für Zeiger und Tastatur, Aktivierungsbedingungen, canDrag, eigene Sensoren und Drags, die du mit @vue-dnd-kit/actions per Skript steuerst."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Ein Sensor macht aus Eingaben Drags. Er sagt dem Provider nur „zieh dieses Element von hier“, dann,
 wohin sich die Eingabe bewegt hat und ob abgelegt oder abgebrochen wurde. Den Rest erledigt der
@@ -87,7 +87,7 @@ wegzulassen: Der Tastatur-Sensor ist auch das, was jeden Drag mit <kbd value="Es
 
  abbricht.
 Seine Tasten belegst du mit `keyboard.keys` neu (siehe
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Aktivierungsbedingungen
 
@@ -925,7 +925,7 @@ Das `SensorDrag`, das sie zurückgibt:
 </table>
 
 Aufrufe, die nicht mehr passen – eine Bewegung nach dem Ende, ein zweites `drop()` –, werden
-ignoriert. Vollständige Typen: [Sensoren](https://zizigy.github.io/docs/api/sensors).
+ignoriert. Vollständige Typen: [Sensoren](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -976,7 +976,7 @@ Klick nicht verloren geht. Das Mischen in der Demo sind fünf Aufrufe hintereina
 - Nur Listen: Positionen in Bäumen haben auch eine Tiefe.
 
 Eine Zeile mit Buttons zum Verschieben findest du unter
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging).
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging).
 
 ### startDrag: ein Drag per Skript
 
@@ -1064,4 +1064,4 @@ nichts gezogen: `moveItem` löst mit `false` auf, und `startDrag` gibt `null` zu
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Datentabelle"
 description: "Eine Nuxt-UI-Tabelle mit 2.000 Aufgaben, virtualisiert und durchsuchbar, sortiert durch Ziehen ihrer Zeilen an den Griffen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="Ziehe eine Aufgabe an ihrem Griff; suche, dann ziehe: Die ausgeblendeten Aufgaben behalten ihre Plätze" name="ui-table" title="Datentabelle">
 
@@ -92,7 +92,7 @@ hineinschauen (`deep: false`).
 - Scrolle weit weg von der Zeile, die du hältst, und sie verlässt den gerenderten Bereich und wird
 ausgehängt. Der Drag geht weiter: Das Overlay zeigt sie weiterhin, und sie landet dort, wo der
 Entwurf sie hinsetzt. Eine eigene virtuelle Liste kann sie mit `rangeExtractor` eingehängt halten
-(siehe [Virtuelle Listen](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual)). Eine Tabelle legt ihre
+(siehe [Virtuelle Listen](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual)). Eine Tabelle legt ihre
 Zeilen zwischen Platzhalterzeilen an, wo eine weit entfernt von den anderen gerenderte Zeile sie
 beiseiteschieben würde, also lässt diese sie gehen.
 
@@ -183,11 +183,11 @@ Springe mit Tab zum Griff einer Aufgabe und drücke <kbd value="Space">
  bringt sie zurück. Die Zeilen haben ein `label` und die Liste auch:
 Screenreader hören „Fix the login form dropped at position 3 of 2000 in Tasks.“, keine Schlüssel.
 
-Mehr dazu: [Virtuelle Listen](https://zizigy.github.io/docs/guides/virtual-lists) ·
-[Nur einen Teil der Elemente zeigen](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) ·
-[Styling: Tailwind und UI-Kits](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility)
+Mehr dazu: [Virtuelle Listen](https://vue-dnd-kit.dev/docs/guides/virtual-lists) ·
+[Nur einen Teil der Elemente zeigen](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) ·
+[Styling: Tailwind und UI-Kits](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

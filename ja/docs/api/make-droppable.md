@@ -1,10 +1,10 @@
 ---
 title: "makeDroppable"
 description: "要素をドロップターゲットにします。何を受け入れるかのルールと、ドロップのためのフックを持ちます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-droppable"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-droppable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDroppable">
 
@@ -20,7 +20,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 });
 ```
 
-[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop)と[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)を参照してください。
+[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)と[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)を参照してください。
 
 <example height="26rem" hint="ファイルを、それを受け入れるゾーンにドロップしてください" name="droppable">
 
@@ -66,7 +66,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 
 ## ページの外から
 
-ページの外から来るドラッグから `external` が受け取るもの、そしてそのようなドラッグが運ぶもの（`e.external`）。[ファイルとほかのアプリ](https://zizigy.github.io/docs/guides/native)を参照してください。
+ページの外から来るドラッグから `external` が受け取るもの、そしてそのようなドラッグが運ぶもの（`e.external`）。[ファイルとほかのアプリ](https://vue-dnd-kit.dev/docs/guides/native)を参照してください。
 
 <api-table name="ExternalAccept">
 
@@ -96,4 +96,4 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Drag and drop"
 description: "Свободное перетаскивание с makeDraggable и цели с makeDroppable — типизированные цели, которые принимают одни драги и отклоняют другие, план комнаты, зоны удаления, папки внутри списка и обычные элементы, которые принимает список."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Используйте `makeDraggable` и `makeDroppable` для всего, что не является сортируемым списком:
 мусор в баки, мебель на плане комнаты, файлы в папки, корзина, шахматная доска.
@@ -299,7 +299,7 @@ const { isDragging } = makeDraggable(el, {
 
 Кнопки, поля ввода и другие интерактивные потомки не начинают драг указателем, поэтому
 внутри перетаскиваемого элемента они продолжают работать. Все опции — в
-[API makeDraggable](https://zizigy.github.io/docs/api/make-draggable).
+[API makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## Цель
 
@@ -394,7 +394,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isOver` без `isAccepting` означает, что драг над целью, которая его отклоняет. Покажите это,
 как баки выше: бросок туда отменяется, и элемент летит обратно. Баки, которые не могут
 принять элемент, тускнеют, пока он движется; больше вариантов — в
-[стилизации](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+[стилизации](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -605,7 +605,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 
 Когда перетаскиваются сразу несколько элементов, `acceptMode` говорит, сколько из них должны
 подойти: `'all'` (по умолчанию) или `'some'`. С `'some'` верните из `onBeforeDrop` id, которые
-нужно оставить, а остальные полетят обратно. См. [решение о броске](https://zizigy.github.io/docs/guides/drop-decisions).
+нужно оставить, а остальные полетят обратно. См. [решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Бросок
 
@@ -759,9 +759,9 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 
 `active.ids` содержит все перетаскиваемые id, взятый первым. Порядок такой: `onBeforeDrop`
 (решить), `onDrop` (применить), затем `drag-end` провайдера. Чтобы слышать каждый драг
-страницы в одном месте, используйте `useDnDMonitor` (см. [провайдер](https://zizigy.github.io/docs/guides/provider)).
+страницы в одном месте, используйте `useDnDMonitor` (см. [провайдер](https://vue-dnd-kit.dev/docs/guides/provider)).
 Чтобы спросить перед броском, продолжить драг или принять только часть элементов, см.
-[решение о броске](https://zizigy.github.io/docs/guides/drop-decisions).
+[решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Оставить там, где бросили
 
@@ -801,7 +801,7 @@ padding, с учётом прокрутки: рамка комнаты, её с�
 <tip>
 
 Не вычисляйте место из `active.rect` и `delta`: так теряются рамка и прокрутка цели. Сетки,
-границы и фиксация оси для таких досок — в [ограничениях](https://zizigy.github.io/docs/guides/constraints).
+границы и фиксация оси для таких досок — в [ограничениях](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -833,7 +833,7 @@ const style = computed(() => ({
 - Он движется внутри своего контейнера: родитель с `overflow: hidden` его обрезает, а его
 контекст наложения решает, над чем он проходит. У оверлея нет ни той, ни другой проблемы.
 
-Для своего превью вместо копии см. [оверлей](https://zizigy.github.io/docs/guides/overlay).
+Для своего превью вместо копии см. [оверлей](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Зоны удаления
 
@@ -862,7 +862,7 @@ makeDroppable(trashZone, { id: 'trash', onDrop: triage('deleted') });
 список без этих элементов.
 - Оверлей сжимается в зону, потому что элемент больше нигде не показан.
 - Список может и сам убирать то, что брошено вне всего: см.
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -915,7 +915,7 @@ const { isOver } = makeDroppable(el, {
 указателем ничего не сдвигалось. Слот получает тогда `data-dnd-placeholder="into"`: бросок
 туда не попадёт, так что его можно скрыть (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-[Файловый менеджер](https://zizigy.github.io/docs/examples/file-manager) делает то же самое в сетке, с вложенными
+[Файловый менеджер](https://vue-dnd-kit.dev/docs/examples/file-manager) делает то же самое в сетке, с вложенными
 папками.
 
 ## Обычные перетаскиваемые элементы в список
@@ -978,7 +978,7 @@ MIME-тип.
 
 Списки тоже принимают файлы, ссылки и текст и освобождают для них место, пока их держат.
 Элементы могут и покидать страницу — в другое приложение или в другое ваше окно: см.
-[файлы и другие приложения](https://zizigy.github.io/docs/guides/native).
+[файлы и другие приложения](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1067,8 +1067,8 @@ MIME-тип.
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-Клавиши можно переназначить на провайдере. Подробнее — в [доступности](https://zizigy.github.io/docs/guides/accessibility).
+Клавиши можно переназначить на провайдере. Подробнее — в [доступности](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

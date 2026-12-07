@@ -1,10 +1,10 @@
 ---
 title: "Axes, limites et grilles"
 description: "Verrouillez les glissements sur un axe, gardez-les dans une boîte, alignez-les sur une grille ou sur vos propres repères — pour un item, une liste ou toute une partie de la page."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un glissement peut être tenu sur un axe, gardé dans une boîte, aligné sur une grille, ou infléchi
 par une règle à vous. Ces règles sont des **modificateurs** : ils ajustent le décalage du
@@ -460,7 +460,7 @@ avoir besoin pour le calculer :
 Les modificateurs s'exécutent à chaque frame : gardez-les rapides et sans effets de bord. Les
 repères ci-dessus sont dessinés à partir du `delta` du glissement dans l'`onDragMove` d'un
 moniteur, qui est le décalage après tous les modificateurs. Les types se trouvent dans
-[Modificateurs](https://zizigy.github.io/docs/api/modifiers).
+[Modificateurs](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## L'ordre
 
@@ -648,7 +648,7 @@ canevas ou un fil sa propre zone.
 Chaque option accepte une valeur, une ref ou un getter, lus quand un appui ou un glissement
 commence. La zone renvoie `isDragging` (un glissement qui a commencé ici est en cours, comme le
 montre le cadre éclairé ci-dessus) et `isAutoScrolling` (le défilement automatique fait défiler
-son conteneur). Référence complète : [makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+son conteneur). Référence complète : [makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### Comment les zones se combinent
 
@@ -665,7 +665,7 @@ provider.
 Pourquoi pas un second `DnDProvider` autour du tableau ? Les providers sont indépendants : un
 glissement ne passe jamais de l'un à l'autre, et les items du tableau ne pourraient donc jamais en
 sortir. N'imbriquez un provider que quand une partie de la page a besoin de ses propres réglages
-à l'échelle du provider et que ses items y restent. Voir [Le provider](https://zizigy.github.io/docs/guides/provider).
+à l'échelle du provider et que ses items y restent. Voir [Le provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -691,8 +691,8 @@ useDnDMonitor({
 ```
 
 Plus de détails sur le glissement libre et les cibles de dépôt dans
-[Glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop).
+[Glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

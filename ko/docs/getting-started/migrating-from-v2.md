@@ -1,10 +1,10 @@
 ---
 title: "v2에서 마이그레이션"
 description: "v2 앱을 v3로 옮깁니다. 무엇이 왜 바뀌었는지, 업그레이드 방법, 모든 v2 API와 그 v3 대체 항목의 대응표, 흔한 경우의 전후 코드, 그리고 주의할 점."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3는 v2를 새로 작성한 것입니다. 모델은 그대로입니다. 프로바이더 하나와, 직접 만든 요소에 호출하는
 컴포저블입니다. 하지만 대부분의 이름과 옵션이 바뀌었고, 정렬은 라이브러리 안으로 들어왔으며, 리스트마다
@@ -651,7 +651,7 @@ v2에 대응하는 것이 없는 새 props: `activation`, `modifiers`, `sensors`
 `dropAnimation`, `animateChanges`, `haptics`, `copyModifier`, `overlayFit`, `overlayClass`,
 `overlayTransition`, `overlayPreviews`, `announcements`, `screenReaderInstructions`,
 `defaultStyles`. 프로바이더는 `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`,
-`drag-resume`, `drag-settle`도 내보냅니다. 모두 [프로바이더 가이드](https://zizigy.github.io/docs/guides/provider)에 있습니다.
+`drag-resume`, `drag-settle`도 내보냅니다. 모두 [프로바이더 가이드](https://vue-dnd-kit.dev/docs/guides/provider)에 있습니다.
 
 ### 상태 읽기: `useDnD`
 
@@ -1008,7 +1008,7 @@ v2에 대응하는 것이 없는 새 props: `activation`, `modifiers`, `sensors`
 </table>
 
 이벤트는 `useDnDMonitor`로 옮겨 갔습니다. [이벤트와 드롭 결정](#events-and-drop-decisions)을
-참고하세요. 전체 구조는 [useDnD API](https://zizigy.github.io/docs/api/use-dnd)에 있습니다.
+참고하세요. 전체 구조는 [useDnD API](https://vue-dnd-kit.dev/docs/api/use-dnd)에 있습니다.
 
 ### `makeDraggable`
 
@@ -2401,7 +2401,7 @@ v2에 대응하는 것이 없는 새 props: `activation`, `modifiers`, `sensors`
 </table>
 
 전후 코드는 [아래](#a-sortable-list)에 있습니다. 리스트에 관한 모든 것은
-[정렬 가능한 리스트](https://zizigy.github.io/docs/guides/sortable-lists)와 [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists)에
+[정렬 가능한 리스트](https://vue-dnd-kit.dev/docs/guides/sortable-lists)와 [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists)에
 있습니다.
 
 ### 그룹
@@ -2572,7 +2572,7 @@ v2에는 모든 것에 쓰는 `groups` 옵션 하나가 있었습니다. v3는 �
 
 `group`이 없는 리스트는 그 자체로 하나의 그룹이며 다른 어떤 리스트와도 항목을 주고받지 않습니다. v2에서는
 groups가 없는 영역이 모든 것을 받았습니다.
-[대상이 받는 드래그](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)를 참고하세요.
+[대상이 받는 드래그](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)를 참고하세요.
 
 ### 오버레이
 
@@ -2910,7 +2910,7 @@ groups가 없는 영역이 모든 것을 받았습니다.
 </tbody>
 </table>
 
-자세한 내용은 [오버레이 가이드](https://zizigy.github.io/docs/guides/overlay)에 있습니다.
+자세한 내용은 [오버레이 가이드](https://vue-dnd-kit.dev/docs/guides/overlay)에 있습니다.
 
 ### 선택과 멀티 드래그
 
@@ -3142,7 +3142,7 @@ groups가 없는 영역이 모든 것을 받았습니다.
 </tbody>
 </table>
 
-자세한 내용은 [멀티 드래그와 선택](https://zizigy.github.io/docs/guides/multi-drag)에 있습니다.
+자세한 내용은 [멀티 드래그와 선택](https://vue-dnd-kit.dev/docs/guides/multi-drag)에 있습니다.
 
 ### 축, 경계, 스냅
 
@@ -3286,7 +3286,7 @@ groups가 없는 영역이 모든 것을 받았습니다.
 </tbody>
 </table>
 
-자세한 내용은 [축, 경계, 그리드](https://zizigy.github.io/docs/guides/constraints)에 있습니다.
+자세한 내용은 [축, 경계, 그리드](https://vue-dnd-kit.dev/docs/guides/constraints)에 있습니다.
 
 ### 자동 스크롤
 
@@ -3592,7 +3592,7 @@ groups가 없는 영역이 모든 것을 받았습니다.
 </tbody>
 </table>
 
-자세한 내용은 [접근성](https://zizigy.github.io/docs/guides/accessibility)에 있습니다.
+자세한 내용은 [접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)에 있습니다.
 
 ### 이벤트와 드롭 결정
 
@@ -3964,8 +3964,8 @@ v2의 `onDrop`은 값이나 값의 Promise를 반환해 드롭을 결정할 수 
 </table>
 
 먼저 모니터가 답하고, 그다음 대상이 답합니다. 그 뒤 대상의 `onDrop`이 실행되고, 리스트가 새 배열을
-기록하며, `onDragEnd`가 이어집니다. 자세한 내용은 [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)와
-[이벤트 API](https://zizigy.github.io/docs/api/events)에 있습니다.
+기록하며, `onDragEnd`가 이어집니다. 자세한 내용은 [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)와
+[이벤트 API](https://vue-dnd-kit.dev/docs/api/events)에 있습니다.
 
 ### 타입
 
@@ -4464,7 +4464,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </table>
 
 `nuxt.config.ts`의 `modules: ['@vue-dnd-kit/nuxt']`는 그대로입니다.
-[설치](https://zizigy.github.io/docs/getting-started/installation#nuxt)를 참고하세요.
+[설치](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)를 참고하세요.
 
 ## 전과 후
 
@@ -4742,7 +4742,7 @@ makeSortableList(el, {
 
 Pinia 스토어나 직접 기록하지 않는 다른 상태라면 `items`를 getter로 넘기고, `onDrop`에서
 `e.preventDefault()`를 호출한 뒤 `e.result`를 적용하세요.
-[제어 리스트](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)를 참고하세요.
+[제어 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)를 참고하세요.
 
 ### 커스텀 오버레이
 
@@ -4834,7 +4834,7 @@ const task = computed(() => props.items[0]!.data as Task);
 ```
 
 `DragPreview`를 `<Transition>`으로 감싸던 팝인 효과는 `@starting-style`을 쓴 `overlay-class`가
-됩니다. [들어 올리고, 기울이고, 내려놓기](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)를
+됩니다. [들어 올리고, 기울이고, 내려놓기](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)를
 참고하세요.
 
 ### 확인을 받는 드롭
@@ -4944,4 +4944,4 @@ v2의 Ctrl을 유지하려면 `modifier`를 추가하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "文件管理器"
 description: "一个云盘——网格视图和列表视图、框选、在任何地方都能接收放置并在悬停时打开的文件夹、按住 Alt 复制、可以 Undo 的废纸篓，以及从桌面拖进来的文件。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="框选一些文件，把它们放到一个文件夹上；按住 Alt 可复制" name="file-manager" title="文件管理器">
 
@@ -166,8 +166,8 @@ const dragover = (event: DragEvent) => {
 - `ContextMenu.vue`（右键单击、Shift+F10 或“⋯”按钮）作用于选中集合或打开的文件夹：就地 Rename、Duplicate、Add to Favorites、Move to Trash、Empty Trash。
 - 展开时窗口会占满舞台，信息面板在文件旁边打开。在手机上，侧边栏是一个抽屉；轻点打开文件夹，长按拿起文件。
 
-延伸阅读：[多项拖拽与选择](https://zizigy.github.io/docs/guides/multi-drag) · [放进可排序项](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) · [`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [数据变化：`animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[多项拖拽与选择](https://vue-dnd-kit.dev/docs/guides/multi-drag) · [放进可排序项](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) · [`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [数据变化：`animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

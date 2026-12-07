@@ -1,10 +1,10 @@
 ---
 title: "O provider"
 description: "DnDProvider controla todo arraste abaixo dele. Ele encontra o alvo, inicia arrastes, rola a página e conta ao useDnD e ao useDnDMonitor tudo o que acontece."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Um provider para o app
 
@@ -552,7 +552,7 @@ lê as props quando precisa delas: as demos abaixo trocam `collision`, `activati
 </tbody>
 </table>
 
-A lista completa, com todas as formas, está na [API do DnDProvider](https://zizigy.github.io/docs/api/dnd-provider). O
+A lista completa, com todas as formas, está na [API do DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider). O
 provider também emite `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`,
 `drag-resume` e `drag-settle`, os mesmos eventos que o `useDnDMonitor` ouve.
 
@@ -1007,8 +1007,8 @@ desmontado.
 
 Todo evento traz `active`, `over`, `pointer`, `delta` (o deslocamento desde o início),
 `position` (onde a caixa arrastada fica dentro de `over`, veja
-[arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) e, para itens de
-uma lista ordenável, `source`. As formas completas estão na [API de eventos](https://zizigy.github.io/docs/api/events).
+[arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) e, para itens de
+uma lista ordenável, `source`. As formas completas estão na [API de eventos](https://vue-dnd-kit.dev/docs/api/events).
 
 <note>
 
@@ -1331,10 +1331,10 @@ a pressão desiste, para que a página possa rolar), ou o que vier primeiro dos 
 </table>
 
 Um tipo que você omite mantém o seu padrão. A `activation` do próprio draggable vence a de uma
-[área de arraste](https://zizigy.github.io/docs/guides/constraints), que vence a do provider. Enquanto uma pressão espera,
+[área de arraste](https://vue-dnd-kit.dev/docs/guides/constraints), que vence a do provider. Enquanto uma pressão espera,
 `useDnD().status` é `'activating'` e `activation.progress` vai de `0` a `1`; Escape ou
 `useDnD().cancel()` a cancela. Teste as restrições ao vivo, e desenhe um anel de toque longo a
-partir do progresso, em [sensores](https://zizigy.github.io/docs/guides/sensors#activation-constraints).
+partir do progresso, em [sensores](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints).
 
 ## Rolagem automática
 
@@ -1426,7 +1426,7 @@ rola primeiro o contêiner sob o ponteiro, depois os ancestrais dele, depois a j
 
 `:auto-scroll="false"` desliga a rolagem. Uma direção só rola depois que o ponteiro se moveu para
 aquele lado, então um item pego perto de uma borda não rola sozinho. Listas, árvores e
-[áreas de arraste](https://zizigy.github.io/docs/guides/constraints) recebem um `autoScroll` próprio para o seu
+[áreas de arraste](https://vue-dnd-kit.dev/docs/guides/constraints) recebem um `autoScroll` próprio para o seu
 contêiner:
 
 ```ts
@@ -1538,7 +1538,7 @@ arrastes iniciados por toque vibram, e o Safari do iOS não consegue vibrar.
 
 `copyModifier` é a tecla que, segurada durante um arraste entre listas, transforma o movimento em
 cópia: `'Alt'` por padrão, qualquer `KeyboardEvent.key`, ou `null` para nenhuma. A lista de onde os
-itens vêm precisa de uma função `clone`; veja [listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists).
+itens vêm precisa de uma função `clone`; veja [listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Vários providers
 
@@ -1582,7 +1582,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 Os itens dela continuam no provider do app e ainda podem ir para qualquer lugar. Veja
-[restrições](https://zizigy.github.io/docs/guides/constraints).
+[restrições](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -1619,12 +1619,12 @@ function detach() {
 dela, rolam a janela automaticamente e mostram o overlay no `<body>` dela. Os quadros dela os
 executam, então uma página escondida atrás do popup não os deixa mais lentos.
 - Um arraste por ponteiro ou por teclado fica na janela em que começou: o navegador envia a entrada
-de uma janela só para essa janela. Itens com [`native`](https://zizigy.github.io/docs/guides/native) passam de uma janela
+de uma janela só para essa janela. Itens com [`native`](https://vue-dnd-kit.dev/docs/guides/native) passam de uma janela
 para outra, levados pelo arrastar e soltar do próprio navegador.
 - Um componente renderizado na janela quando é montado é encontrado sozinho. O conteúdo que um
 teleport move para lá depois (um painel que se destaca) não é: é para isso que serve `addWindow`.
 - O provider injeta os seus estilos na janela e a libera quando ela fecha.
-- Um [sensor seu](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) escuta em todas as janelas com
+- Um [sensor seu](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) escuta em todas as janelas com
 `context.onWindow((view) => useEventListener(view.document, …))`.
 
 ## SSR e Nuxt
@@ -1634,8 +1634,8 @@ marcação. O overlay e a live region são teleportados e montados só no client
 um hydration mismatch. Os ids padrão vêm do `useId()` do Vue e batem entre servidor e cliente.
 
 No Nuxt, o módulo registra o `DnDProvider` globalmente e importa os composables automaticamente:
-veja [instalação](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+veja [instalação](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

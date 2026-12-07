@@ -1,10 +1,10 @@
 ---
 title: "Анимации"
 description: "Элементы скользят при сортировке, бросок приземляется в свой слот, а изменения данных тоже могут анимироваться. Настройте каждую анимацию, анимируйте оверлей, слот и списки через CSS или подключите motion или GSAP."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Три вещи анимируются сами: элементы, скользящие при сортировке, оверлей, приземляющийся при
 броске, и — если вы это включите — изменения ваших данных, сделанные не драгом. Каждая
@@ -114,7 +114,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/animations"
 Собственные `animation` и `animateChanges` списка или дерева важнее, чем у провайдера; про
 `dropAnimation` см. [для элемента и для цели](#per-item-and-per-target). Остальное движение —
 ваше: оверлей, слот и списки — элементы с
-[data-атрибутами и ref](https://zizigy.github.io/docs/guides/styling), и двигают их CSS или библиотека анимаций.
+[data-атрибутами и ref](https://vue-dnd-kit.dev/docs/guides/styling), и двигают их CSS или библиотека анимаций.
 
 ## Сортировка
 
@@ -202,7 +202,7 @@ const toss: DropAnimation = ({ overlay, from, to, reducedMotion }) => {
 зону, на которую его бросили (`into`), или на месте.
 - При мульти-драге клоны остальных элементов приземляются в свои слоты сами, с таймингом по
 умолчанию, если `dropAnimation` — функция. В зону они уходят один за другим, а блок — после
-них (см. [файлы и папки](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder)).
+них (см. [файлы и папки](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder)).
 - `dropAnimation` читается при каждом броске: ref переключает её для следующего, как в руке,
 и так же — проп провайдера, привязанный к ref.
 - Прокрутка во время приземления не сбивает его с пути. Блок — `position: fixed`, поэтому он
@@ -216,7 +216,7 @@ CSS `translate`, поверх `transform`, который двигает ани�
 
 Во время драга оверлей к тому же принимает размер слота, в который приземлится
 (`overlayFit: 'slot'`, по умолчанию), так что броску редко нужно менять размер. См.
-[оверлей](https://zizigy.github.io/docs/guides/overlay#size-overlayfit).
+[оверлей](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit).
 
 ### Для элемента и для цели
 
@@ -477,11 +477,11 @@ animateChanges: { duration: 250, move: true, enter: true, leave: { duration: 150
 подъёму его «до». Когда блок становится `dropping`, переход идёт обратно, и бросок ждёт его
 окончания.
 - Само содержимое анимируется так же, в своём компоненте: карточка в руке и колонки
-[доски](https://zizigy.github.io/docs/examples/board) наклоняются, когда их берут
+[доски](https://vue-dnd-kit.dev/docs/examples/board) наклоняются, когда их берут
 (`[data-dnd-overlay='dragging'] .column` с `@starting-style`). Ключевые кадры тоже работают:
 они проигрываются с начала состояния.
 - **Компонент оверлея** получает `status` как проп: его переходы могут следовать за ним.
-Заметка из [демо слота провайдера](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot)
+Заметка из [демо слота провайдера](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot)
 выпрямляется с `transition: rotate 0.25s`, когда `status` становится `'dropping'`.
 - Сам блок (`[data-dnd-overlay]`) не трогайте: переход на нём отставал бы от указателя, а его
 `transform` и размер пишет библиотека.
@@ -693,7 +693,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-Полные типы опций — в [Анимациях](https://zizigy.github.io/docs/api/animations).
+Полные типы опций — в [Анимациях](https://vue-dnd-kit.dev/docs/api/animations).
 
 ## Уменьшение движения
 
@@ -711,8 +711,8 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 Когда во время драга строки двигает что-то другое — виртуализатор, заново измеряющий строки,
 загрузка изображения, — вызовите `captureLayout()` списка прямо перед тем, как изменение
 отрендерится. Он измеряет строки там, где они есть, и после следующего рендера анимирует их на
-новые места. Вне драга он ничего не делает. См. [Виртуальные списки](https://zizigy.github.io/docs/guides/virtual-lists).
+новые места. Вне драга он ничего не делает. См. [Виртуальные списки](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

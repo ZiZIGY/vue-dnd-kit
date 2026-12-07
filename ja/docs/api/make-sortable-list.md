@@ -1,10 +1,10 @@
 ---
 title: "makeSortableList"
 description: "コンテナーを並べ替え可能なリストにします。ドラッグ中に並べ替わるドラフトが、ドロップ時に書き戻されます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-sortable-list"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-sortable-list"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableList">
 
@@ -17,7 +17,7 @@ const list = useTemplateRef<HTMLElement>('list');
 const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 ```
 
-リストの行は [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) を呼び出します。[並べ替え可能なリスト](https://zizigy.github.io/docs/guides/sortable-lists)と[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists)を参照してください。
+リストの行は [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) を呼び出します。[並べ替え可能なリスト](https://vue-dnd-kit.dev/docs/guides/sortable-lists)と[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists)を参照してください。
 
 <example height="34rem" hint="オプションを切り替えてから、タイルをドラッグしてください" name="sortable-options">
 
@@ -115,4 +115,4 @@ const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

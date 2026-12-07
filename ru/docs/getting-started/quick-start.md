@@ -1,10 +1,10 @@
 ---
 title: "Быстрый старт"
 description: "Сортируемый список в трёх файлах — провайдер, список и его строки."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Вот всё целиком, и оно уже работает. Перетащите строку — или перейдите к ней клавишей Tab,
 нажмите <kbd value="Space">
@@ -61,4 +61,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/qui
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

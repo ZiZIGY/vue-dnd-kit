@@ -1,10 +1,10 @@
 ---
 title: "폼 빌더"
 description: "Nuxt UI로 만든 폼 빌더. 팔레트에서 드래그한 필드를 행 안에 나란히 놓고, 패널에서 편집하고, 검증이 있는 라이브 미리보기에서 입력한 뒤, Vue 코드로 내보냅니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/form-builder"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/form-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="필드를 폼으로 드래그하세요. 다른 필드 옆에 놓으면 컬럼이 됩니다" name="form-builder" title="폼 빌더">
 
@@ -118,7 +118,7 @@ const { isOver, isAccepting } = makeSortableList(el, {
 ## 스토어 하나, 실행 취소 하나: 기록하지 않는 리스트
 
 빌더의 모든 리스트는 getter에서 항목을 받으므로 라이브러리가 기록하지 않습니다
-([제어 리스트](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)). 그 `onDrop`은 `form.drop`입니다. 기록을
+([제어 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)). 그 `onDrop`은 `form.drop`입니다. 기록을
 취소하고 `event.result`(드롭이 바꾸는 모든 리스트의 새 배열)를 폼에 넘깁니다. 리스트 id가 각 배열이
 무엇인지 알려 줍니다. 행의 필드, 행의 순서, 또는 만들 행입니다.
 
@@ -328,12 +328,12 @@ Tab으로 필드에 가서 <kbd value="Space">
 field: a new row above row 3". `form.describe`가 라이브러리가 주는 위치(리스트 id와 인덱스)를 그런
 말로 바꿉니다.
 
-더 읽어 보기: [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists) ·
-[삽입선](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[오버레이](https://zizigy.github.io/docs/guides/overlay) ·
-[스타일링: Tailwind와 UI 키트](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists) ·
+[삽입선](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[오버레이](https://vue-dnd-kit.dev/docs/guides/overlay) ·
+[스타일링: Tailwind와 UI 키트](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

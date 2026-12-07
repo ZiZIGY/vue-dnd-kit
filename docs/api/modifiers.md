@@ -1,10 +1,10 @@
 ---
 title: "Modifiers and collision"
 description: "Functions that change where the dragged item goes, and those that choose the target under it."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/modifiers"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/modifiers"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="35rem" hint="Toggle modifiers, then drag the green token" name="api-modifiers">
 
@@ -23,7 +23,7 @@ makeDragArea(board, { modifiers: [snapToGrid({ x: 24, y: 24, smooth: true })] })
 
 A modifier takes the drag's offset and returns a new one. They run in order: the provider's
 `modifiers`, a drag area's, the draggable's own (or its list's), then the area's bounds
-(`restrictToArea`), and the `axis` lock last. See [Axes, bounds and grids](https://zizigy.github.io/docs/guides/constraints).
+(`restrictToArea`), and the `axis` lock last. See [Axes, bounds and grids](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 <api-signature names="restrictToVerticalAxis, restrictToHorizontalAxis, restrictToWindowEdges, restrictToParent, restrictToElement, restrictToFirstScrollableAncestor, snapToGrid, snapCenterToCursor">
 
@@ -87,4 +87,4 @@ The provider's `collision` picks the target; the best candidate comes first.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

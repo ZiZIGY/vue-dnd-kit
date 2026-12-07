@@ -1,10 +1,10 @@
 ---
 title: "Sensores"
 description: "O que transforma entrada em arrastes — os sensores embutidos de ponteiro e de teclado, e a API para escrever os seus."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -18,7 +18,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 Um sensor só diz "arraste este item a partir daqui", depois para onde ele se moveu e que ele
 soltou ou foi cancelado; o provider verifica o resto (o que pode ser arrastado, a ativação, um
-arraste por vez). Veja [Sensores e arrastes programáticos](https://zizigy.github.io/docs/guides/sensors).
+arraste por vez). Veja [Sensores e arrastes programáticos](https://vue-dnd-kit.dev/docs/guides/sensors).
 
 Abaixo, um pequeno sensor personalizado (executado com `useSensor`) arrasta as peças do tabuleiro a partir do minimapa, ao lado dos sensores do próprio provider.
 
@@ -96,4 +96,4 @@ Abaixo, um pequeno sensor personalizado (executado com `useSensor`) arrasta as p
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

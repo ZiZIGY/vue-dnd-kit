@@ -1,10 +1,10 @@
 ---
 title: "블록 에디터"
 description: "Notion 같은 페이지. 핸들로 드래그하고 옆으로 중첩하는 블록, 여러 블록을 한꺼번에 옮기는 선택 사각형, \"/\" 메뉴나 사이드바에서 끌어내는 새 블록, Alt로 복사, 그리고 이 모든 것을 되돌리는 실행 취소."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="⋮⋮를 드래그해 블록을 옮기고, 옆으로 끌어 중첩하세요. /를 입력하면 새 블록을 만듭니다" name="block-editor" title="블록 에디터">
 
@@ -200,13 +200,13 @@ const record = () => {
 삭제합니다. 프로바이더의 `announcements`는 블록을 종류와 텍스트로 읽어 주고("Picked up to-do list
 “Freeze the API”"), 상단 바의 상태 줄은 버튼과 단축키가 한 일을 읽어 줍니다.
 
-더 읽어 보기: [트리](https://zizigy.github.io/docs/guides/trees) ·
-[멀티 드래그와 선택](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[일반 draggable을 리스트로](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[오버레이를 바꾸는 대상](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[누르기가 드래그로 바뀌는 시점](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [트리](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[멀티 드래그와 선택](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[일반 draggable을 리스트로](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[오버레이를 바꾸는 대상](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[누르기가 드래그로 바뀌는 시점](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

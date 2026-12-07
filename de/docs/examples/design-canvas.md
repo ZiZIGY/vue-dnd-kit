@@ -1,10 +1,10 @@
 ---
 title: "Design-Canvas"
 description: "Ein Editor wie Figma – Frames und Ebenen auf einer zoombaren Leinwand, Smart Guides, ein Auswahlrahmen, Alt zum Duplizieren und ein Ebenen-Panel, das der Baum des Designs ist."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="Ziehe eine Ebene in den anderen Frame; zieh einen Rahmen, Shift-klicke, halte Alt, um Kopien abzulegen" name="design-canvas" title="Design-Canvas">
 
@@ -233,12 +233,12 @@ genauso aufgenommen, und seine Pfeile springen zwischen der Leinwand und den Fra
 (`keyboardMode: 'droppables'`). Die anderen Tastenkürzel stehen im Design-Panel, wenn nichts
 ausgewählt ist.
 
-Mehr dazu: [Drag and Drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Ein eigener Modifier](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Regeln für einen Teil der Seite](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Auswahl per Rahmen](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Bäume](https://zizigy.github.io/docs/guides/trees)
+Mehr dazu: [Drag and Drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Ein eigener Modifier](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Regeln für einen Teil der Seite](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Auswahl per Rahmen](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Bäume](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

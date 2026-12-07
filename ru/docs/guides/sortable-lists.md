@@ -1,10 +1,10 @@
 ---
 title: "Сортируемые списки"
 description: "Списки, полосы вкладок и сетки, которые перестраиваются во время драга — makeSortableList рендерит черновик, makeSortableItem делает строки, а бросок записывает новый порядок в ваш ref. Ручки, линия вставки, обмен местами."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="Перетащите слой за ручку: панель двигается сразу, монтажная область — при броске" name="layers-panel">
 
@@ -84,7 +84,7 @@ makeSortableList(list, {
 
 Стор, серверное состояние или иммутабельные данные? Передайте геттер или `computed` вместо
 ref. Библиотека не пишет в источник только для чтения: вызовите `e.preventDefault()` и
-примените `e.result` сами. См. [управляемые списки](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+примените `e.result` сами. См. [управляемые списки](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 </tip>
 
@@ -226,7 +226,7 @@ const { items } = makeSortableList(strip, {
 Кнопка закрытия вкладки продолжает работать внутри перетаскиваемой вкладки, а клик, которым
 заканчивается драг, не выбирает вкладку. Во время драга строки скользят сами; `animateChanges`
 добавляет то же для изменений, сделанных не драгом, здесь — кнопками (см.
-[анимации](https://zizigy.github.io/docs/guides/animations)).
+[анимации](https://vue-dnd-kit.dev/docs/guides/animations)).
 
 Сетка сортируется в двух измерениях, с плитками любого размера:
 
@@ -258,7 +258,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 `axis: 'y'` держит драг на вертикальной оси, `'x'` — на горизонтальной: слои и вкладки выше
 так и делают. Собственный `axis` элемента важнее, чем у его списка. Чтобы ещё и удерживать
 драг внутри списка, добавьте модификатор `restrictToParent`. Подробнее — в
-[ограничениях](https://zizigy.github.io/docs/guides/constraints).
+[ограничениях](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ## Стилизация слота
 
@@ -361,7 +361,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 
 Список возвращает `isOver` и `isAccepting` для собственной подсветки, а также `activeKey` и
 `activeIndex` — перетаскиваемый элемент и его место в черновике этого списка. Все состояния,
-с живыми демо, — в [стилизации](https://zizigy.github.io/docs/guides/styling).
+с живыми демо, — в [стилизации](https://vue-dnd-kit.dev/docs/guides/styling).
 
 ## Отключение
 
@@ -661,7 +661,7 @@ const { items } = makeSortableList(list, {
 `key`, `item` и его собственные `from` и `to`. Два списка одной группы меняются элементами
 между собой, когда у обоих `behavior: 'swap'`, как у двух колонок. Элемент под драгом тогда
 переходит в другой список, поэтому его должно быть можно вынести (`group.pull`) и внести
-(`group.put`): см. [списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists). Мульти-драг
+(`group.put`): см. [списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists). Мульти-драг
 сортирует, а не меняет местами.
 
 ## Клавиатура
@@ -703,7 +703,7 @@ const { items } = makeSortableList(list, {
 
 ,
 чтобы вернуть на место. Так работает каждое демо на этой странице. Тексты для скринридеров —
-в [доступности](https://zizigy.github.io/docs/guides/accessibility).
+в [доступности](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Анимации
 
@@ -712,11 +712,11 @@ const { items } = makeSortableList(list, {
 (`animateSize`). Это включено по умолчанию и не требует кода. Не оборачивайте строки в `<TransitionGroup>`:
 перемещения анимировались бы дважды. Не ставьте и CSS `transition` на `transform` строк. Для
 изменений, сделанных не драгом (добавление, удаление, перемешивание), включите опцию
-`animateChanges` списка, как у вкладок. См. [анимации](https://zizigy.github.io/docs/guides/animations).
+`animateChanges` списка, как у вкладок. См. [анимации](https://vue-dnd-kit.dev/docs/guides/animations).
 
-Полный список опций — в API [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) и
-[makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item).
+Полный список опций — в API [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) и
+[makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

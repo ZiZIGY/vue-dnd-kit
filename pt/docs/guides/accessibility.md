@@ -1,10 +1,10 @@
 ---
 title: "Acessibilidade"
 description: "Arrastes por teclado, anúncios para leitores de tela e atributos ARIA vêm embutidos. Aqui está o que eles fazem, como escrevê-los em qualquer idioma e como oferecer movimentos sem arrastar."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Tudo nesta página vem ligado por padrão. Chegue a um item da agenda com Tab, pressione
 <kbd value="Space">
@@ -664,7 +664,7 @@ próprio item solto, mesmo quando ele é renderizado de novo em outra lista.
 
 `@vue-dnd-kit/actions` transforma cada botão em um arraste por teclado de verdade:
 `moveItem(id, { index })` é anunciado, passa por `onBeforeDrop` e `onDrop`, é animado e mantém o
-foco no item. Veja [arrastes programáticos](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+foco no item. Veja [arrastes programáticos](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -673,7 +673,7 @@ foco no item. Veja [arrastes programáticos](https://zizigy.github.io/docs/guide
 Arrastes por toque começam depois de um toque longo de 200 ms. Mover mais de 5 px antes disso rola
 a página, então as listas continuam roláveis. Ajuste os dois com a `activation` do provider, e
 desenhe um anel de toque longo a partir de `useDnD().activation.progress`: veja
-[o provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag). Um arraste por toque vibra
+[o provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag). Um arraste por toque vibra
 rapidamente quando começa; `:haptics="false"` desliga isso.
 
 ## Movimento reduzido
@@ -682,8 +682,8 @@ Com `prefers-reduced-motion: reduce`, as animações da própria biblioteca não
 para os seus lugares durante a ordenação, o overlay não voa no drop, e as mudanças de `animateChanges`
 aparecem na hora. As suas próprias funções de animação continuam rodando, com
 `reducedMotion: true`, então você decide: pulá-las, ou manter um esmaecimento curto. Veja
-[animações](https://zizigy.github.io/docs/guides/animations).
+[animações](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

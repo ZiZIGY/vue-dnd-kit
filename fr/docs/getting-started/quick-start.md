@@ -1,10 +1,10 @@
 ---
 title: "Démarrage rapide"
 description: "Une liste triable en trois fichiers — un provider, une liste et ses lignes."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Voici le tout, en fonctionnement. Faites glisser une ligne, ou atteignez-en une avec Tab,
 appuyez sur <kbd value="Space">
@@ -62,4 +62,4 @@ puis appelez `e.preventDefault()` dans `onDrop` et appliquez `e.result` vous-mê
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

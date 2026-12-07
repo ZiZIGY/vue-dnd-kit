@@ -1,10 +1,10 @@
 ---
 title: "共通の型"
 description: "どの API ページからも参照される小さな型。キー、座標、矩形、要素の参照、リアクティブなオプション。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## リアクティブなオプション
 
@@ -90,4 +90,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/types"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

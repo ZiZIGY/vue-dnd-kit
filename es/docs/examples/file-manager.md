@@ -1,10 +1,10 @@
 ---
 title: "Gestor de archivos"
 description: "Un disco en la nube — vistas de cuadrícula y de lista, un rectángulo de selección, carpetas que aceptan drops en todas partes y se abren al pasar por encima, Alt para copiar, una papelera con Undo, y archivos soltados desde tu escritorio."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Dibuja un rectángulo alrededor de unos archivos y suéltalos en una carpeta; Alt copia" name="file-manager" title="Gestor de archivos">
 
@@ -213,12 +213,12 @@ la carpeta abierta: Rename en el sitio, Duplicate, Add to Favorites, Move to Tra
 archivos. En un teléfono la barra lateral es un cajón; un toque abre una carpeta y una pulsación
 larga agarra un archivo.
 
-Más información: [Multi-drag y selección](https://zizigy.github.io/docs/guides/multi-drag) ·
-[Soltar dentro de un ítem ordenable](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
-[`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[Cambios de datos: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Accesibilidad](https://zizigy.github.io/docs/guides/accessibility)
+Más información: [Multi-drag y selección](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[Soltar dentro de un ítem ordenable](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
+[`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[Cambios de datos: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

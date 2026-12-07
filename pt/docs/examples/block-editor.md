@@ -1,10 +1,10 @@
 ---
 title: "Editor de blocos"
 description: "Uma página no estilo Notion — blocos arrastados pelos handles e aninhados arrastando para o lado, um retângulo de seleção que move vários de uma vez, novos blocos arrastados de um menu \"/\" ou de uma barra lateral, cópias com Alt, e Undo para tudo isso."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Arraste ⋮⋮ para mover um bloco, para o lado para aninhá-lo; digite / para novos blocos" name="block-editor" title="Editor de blocos">
 
@@ -207,13 +207,13 @@ dele, Delete o remove. Os `announcements` do provider falam dos blocos pelo tipo
 ("Picked up to-do list “Freeze the API”"), e a linha de status da barra superior fala o que os
 botões e os atalhos fazem.
 
-Leia mais: [Árvores](https://zizigy.github.io/docs/guides/trees) ·
-[Multi-drag e seleção](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Draggables simples em uma lista](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[Alvos que mudam o overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Quando uma pressão vira arraste](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[Acessibilidade](https://zizigy.github.io/docs/guides/accessibility)
+Leia mais: [Árvores](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[Multi-drag e seleção](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Draggables simples em uma lista](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[Alvos que mudam o overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Quando uma pressão vira arraste](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

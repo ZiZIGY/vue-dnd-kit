@@ -1,10 +1,10 @@
 ---
 title: "Lists that share items"
 description: "Lists in one group move, copy and swap items — the whole column takes drops, pull and put decide what goes in and out, palettes copy, and controlled lists apply each drop to a store with an undo history."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="Move stories between the lists; switch the drop area off and on" name="sprint-planning">
 
@@ -226,7 +226,7 @@ reason in its header.
 
 When several selected items of different types are dragged, `acceptMode` says whether
 `'all'` (default) or `'some'` of them must pass `put`. With `'some'`, the ones that pass
-land and the others fly back. See [multi-drag](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some).
+land and the others fly back. See [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some).
 
 ### One group per list
 
@@ -293,21 +293,21 @@ off with `null`.
 - Either way, the list the item comes from needs `clone`. It must return the copy with a
 **new key**. Without `clone`, nothing is copied.
 - The drop event has `mode: 'copy'`, and `e.items` are the copies. An overlay component
-gets `mode` too, to show a "+" while copying (see [the overlay](https://zizigy.github.io/docs/guides/overlay)).
+gets `mode` too, to show a "+" while copying (see [the overlay](https://vue-dnd-kit.dev/docs/guides/overlay)).
 
 ## Swap between lists
 
 Two lists of one group that both have `behavior: 'swap'` exchange items between them: the
 dragged item takes the hovered one's place, and the hovered one moves into the dragged
 one's list. It must be allowed out of its list (`pull: true`) and into the other
-(`put`). The on-call rotation in [sortable lists](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)
+(`put`). The on-call rotation in [sortable lists](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)
 swaps across its two columns.
 
 ## Plain draggables
 
 A list takes items dragged with `makeDraggable` (a chip, a template, a file from a tree)
 when it has `createItem`. `group.put` decides on them too, with `from: null`. See
-[plain draggables into a list](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list).
+[plain draggables into a list](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list).
 
 ## Dropping outside
 
@@ -375,7 +375,7 @@ What happens when a drag ends over no target at all is the list's `dropOutside`:
 
 `'remove'` asks the list's `onBeforeDrop` first. Then the list's `onDrop` runs with
 `to.index === -1`, and `e.result` holds the list without the items. A trash can that takes
-drops works the same way: see [trash zones](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones).
+drops works the same way: see [trash zones](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones).
 
 ## Controlled lists
 
@@ -424,9 +424,9 @@ lists stay as they were and the items fly back.
 would change.
 
 To save to a server before the drop lands, or to ask the user first, see
-[drop decisions](https://zizigy.github.io/docs/guides/drop-decisions). All list options are in the
-[makeSortableList API](https://zizigy.github.io/docs/api/make-sortable-list).
+[drop decisions](https://vue-dnd-kit.dev/docs/guides/drop-decisions). All list options are in the
+[makeSortableList API](https://vue-dnd-kit.dev/docs/api/make-sortable-list).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

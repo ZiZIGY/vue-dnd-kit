@@ -1,10 +1,10 @@
 ---
 title: "DnDProvider"
 description: "Die Komponente, die den Drag verantwortet – Eingabe, Overlay, Auswahl, Auto-Scroll und die Live-Region – für alles, was in ihr gerendert wird."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/dnd-provider"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/dnd-provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="DnDProvider">
 
@@ -29,8 +29,8 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 Jedes Composable muss in einer Komponente laufen, die **innerhalb** eines Providers gerendert
 wird. Ziel ist ein einziger Provider für die ganze App: Teile der Seite bekommen mit
-[`makeDragArea`](https://zizigy.github.io/docs/api/make-drag-area) eigene Regeln. Siehe den Leitfaden
-[Der Provider](https://zizigy.github.io/docs/guides/provider).
+[`makeDragArea`](https://vue-dnd-kit.dev/docs/api/make-drag-area) eigene Regeln. Siehe den Leitfaden
+[Der Provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 Die meisten Props werden gelesen, wenn der Provider sie braucht: Ändere eine, und der nächste
 Drag verwendet sie.
@@ -45,7 +45,7 @@ Drag verwendet sie.
 
 `overlayTo` holt das Overlay aus `body` heraus: in ein modales `<dialog>`, das über allem anderen
 auf der Seite liegt. Schalte den Schalter aus, und die Zeilen, die du ziehst, verschwinden unter
-dem Dialog. Der [Overlay-Leitfaden](https://zizigy.github.io/docs/guides/overlay#where-it-renders-overlayto) erklärt,
+dem Dialog. Der [Overlay-Leitfaden](https://vue-dnd-kit.dev/docs/guides/overlay#where-it-renders-overlayto) erklärt,
 wann das nötig ist.
 
 <example height="22rem" hint="Öffne den Dialog und ziehe eine Spalte; schalte dann den Schalter aus und ziehe noch einmal" name="overlay-dialog">
@@ -231,13 +231,13 @@ wann das nötig ist.
 </table>
 
 Dieselben Events, dazu `onBeforeDrop`, stehen mit
-[`useDnDMonitor`](https://zizigy.github.io/docs/api/use-dnd) überall unterhalb des Providers zur Verfügung. Ihre Payloads
-findest du unter [Events](https://zizigy.github.io/docs/api/events).
+[`useDnDMonitor`](https://vue-dnd-kit.dev/docs/api/use-dnd) überall unterhalb des Providers zur Verfügung. Ihre Payloads
+findest du unter [Events](https://vue-dnd-kit.dev/docs/api/events).
 
 ## Slot `#overlay`
 
 Rendert, was dem Zeiger folgt, für jeden Drag ohne eigene Overlay-Komponente (siehe den Leitfaden
-[Das Overlay](https://zizigy.github.io/docs/guides/overlay)). Rendert der Slot nichts, kommt der Klon zum Einsatz.
+[Das Overlay](https://vue-dnd-kit.dev/docs/guides/overlay)). Rendert der Slot nichts, kommt der Klon zum Einsatz.
 
 <api-table name="OverlaySlotProps">
 
@@ -297,4 +297,4 @@ Rendert, was dem Zeiger folgt, für jeden Drag ohne eigene Overlay-Komponente (s
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

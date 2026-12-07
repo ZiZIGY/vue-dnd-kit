@@ -1,10 +1,10 @@
 ---
 title: "Éditeur de blocs"
 description: "Une page à la Notion — des blocs glissés par leurs poignées et imbriqués sur le côté, un rectangle de sélection qui en déplace plusieurs à la fois, de nouveaux blocs tirés d'un menu « / » ou d'une barre latérale, des copies avec Alt, et Undo pour tout cela."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Faites glisser ⋮⋮ pour déplacer un bloc, sur le côté pour l'imbriquer ; tapez / pour de nouveaux blocs" name="block-editor" title="Éditeur de blocs">
 
@@ -210,13 +210,13 @@ le dépose ; Entrée ouvre son menu, Suppr le supprime. Les `announcements` du 
 les blocs par leur type et leur texte ("Picked up to-do list “Freeze the API”"), et la ligne
 d'état de la barre du haut dit ce que font les boutons et les raccourcis.
 
-En savoir plus : [Arbres](https://zizigy.github.io/docs/guides/trees) ·
-[Multi-drag et sélection](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Des éléments déplaçables simples dans une liste](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[Cibles qui changent l'overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Quand un appui devient un glissement](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[Accessibilité](https://zizigy.github.io/docs/guides/accessibility)
+En savoir plus : [Arbres](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[Multi-drag et sélection](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Des éléments déplaçables simples dans une liste](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[Cibles qui changent l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Quand un appui devient un glissement](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[Accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

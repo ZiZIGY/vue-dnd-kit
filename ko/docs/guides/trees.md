@@ -1,10 +1,10 @@
 ---
 title: "트리"
 description: "makeSortableTree로 만드는 목차, 메뉴, 조직도, 백로그. 깊이와 함께 평평하게 렌더링되고, 옆으로 드래그하거나 행 위에 머물러 중첩하며, 규칙, 접힌 노드, 삽입선, 같은 그룹의 리스트를 지원합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 트리는 행에 깊이가 있는 정렬 가능한 리스트입니다. 섹션을 왼쪽이나 오른쪽으로 드래그해 수준을
 바꾸거나, 다른 섹션의 가운데에 잠시 머물러 그 안에 드롭하세요. 번호가 드래그를 따라 바뀝니다.
@@ -532,7 +532,7 @@ makeSortableTree(root, {
 });
 ```
 
-그룹, 복사, `createItem`은 [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists)를 참고하세요.
+그룹, 복사, `createItem`은 [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists)를 참고하세요.
 
 ## 드롭
 
@@ -553,7 +553,7 @@ makeSortableTree(root, {
 `e.result.get(treeId)`는 새 루트 배열로 표현한 새 트리입니다. 바뀐 경로의 노드는 복사본이고,
 변경되지 않은 하위 트리는 공유되며, 원본 노드는 그대로 남습니다. 스토어나 불변 데이터에는 getter를
 넘기고, `e.preventDefault()`를 호출한 뒤 `e.result`를 저장하세요
-([드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists) 참고). 복사본은
+([드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists) 참고). 복사본은
 `withChildren(node, children)`으로 만들며, 기본값은 새 자식을 가진 `{ ...node }`입니다. 클래스
 인스턴스에는 직접 만든 함수를 넘기세요.
 
@@ -643,12 +643,12 @@ makeSortableTree(root, {
 쪽으로 화살표 키를 누르면, 항목이 트리 안으로 들어가 그 앞에 들어갈 행과 같은 수준에 놓입니다.
 
 선택된 노드는 문서 순서대로, 각자의 하위 트리와 함께 한 블록으로 움직입니다. 다른 선택된 노드 안에
-있는 선택된 노드는 부모의 하위 트리에 실려 함께 갑니다. [멀티 드래그](https://zizigy.github.io/docs/guides/multi-drag)를
+있는 선택된 노드는 부모의 하위 트리에 실려 함께 갑니다. [멀티 드래그](https://vue-dnd-kit.dev/docs/guides/multi-drag)를
 참고하세요.
 
-모든 옵션은 [makeSortableTree API](https://zizigy.github.io/docs/api/make-sortable-tree)에 있습니다. 행이 수천 개인 트리는
-[가상 리스트](https://zizigy.github.io/docs/guides/virtual-lists)를 참고하세요.
+모든 옵션은 [makeSortableTree API](https://vue-dnd-kit.dev/docs/api/make-sortable-tree)에 있습니다. 행이 수천 개인 트리는
+[가상 리스트](https://vue-dnd-kit.dev/docs/guides/virtual-lists)를 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

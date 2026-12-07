@@ -1,10 +1,10 @@
 ---
 title: "Drag and drop"
 description: "Free dragging with makeDraggable and drop targets with makeDroppable — typed targets that take some drags and refuse others, a floor plan, trash zones, folders inside a list, and plain items a list takes in."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Use `makeDraggable` and `makeDroppable` for anything that isn't a sortable list: waste
 into bins, furniture on a floor plan, files into folders, a trash can, a chess board.
@@ -298,7 +298,7 @@ when they are needed, so a getter or a ref keeps them current.
 </table>
 
 Buttons, inputs and other interactive children don't start a pointer drag, so they keep
-working inside a draggable. All options are in the [makeDraggable API](https://zizigy.github.io/docs/api/make-draggable).
+working inside a draggable. All options are in the [makeDraggable API](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## A drop target
 
@@ -392,7 +392,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 
 `isOver` without `isAccepting` means the drag is over a target that refuses it. Show it,
 as the bins above do: a drop there is cancelled and the item flies back. The bins that
-can't take the item fade while it travels; more looks in [styling](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+can't take the item fade while it travels; more looks in [styling](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -603,7 +603,7 @@ the drag. The compost bin above reads the items' data, not their type:
 
 When several items are dragged at once, `acceptMode` says how many must fit: `'all'`
 (default) or `'some'`. With `'some'`, return the ids to keep from `onBeforeDrop`, and the
-others fly back. See [drop decisions](https://zizigy.github.io/docs/guides/drop-decisions).
+others fly back. See [drop decisions](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## The drop
 
@@ -757,9 +757,9 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 
 `active.ids` holds every dragged id, the grabbed one first. The order is `onBeforeDrop`
 (decide), `onDrop` (apply), then the provider's `drag-end`. To hear every drag of the
-page in one place, use `useDnDMonitor` (see [the provider](https://zizigy.github.io/docs/guides/provider)). To
+page in one place, use `useDnDMonitor` (see [the provider](https://vue-dnd-kit.dev/docs/guides/provider)). To
 ask before a drop, keep the drag going, or accept only some items, see
-[drop decisions](https://zizigy.github.io/docs/guides/drop-decisions).
+[drop decisions](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Leave it where it was dropped
 
@@ -800,7 +800,7 @@ over nothing.
 
 Don't compute the spot from `active.rect` and `delta`: that misses the target's border
 and scroll. Grids, bounds and axis locks for such boards are in
-[constraints](https://zizigy.github.io/docs/guides/constraints).
+[constraints](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -832,7 +832,7 @@ moved since the drag started, so it stays under the pointer when the page scroll
 - It moves inside its own container: an `overflow: hidden` parent clips it, and its
 stacking context decides what it passes over. The overlay has neither problem.
 
-For a custom preview instead of the copy, see [the overlay](https://zizigy.github.io/docs/guides/overlay).
+For a custom preview instead of the copy, see [the overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Trash zones
 
@@ -861,7 +861,7 @@ where it was.
 without the items.
 - The overlay shrinks into the zone, as the item is no longer shown anywhere.
 - A list can also remove what is dropped outside of everything: see
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -914,7 +914,7 @@ instead of flying back.
 under the pointer. The slot gets `data-dnd-placeholder="into"` then: the drop doesn't go
 there, so hide it if you like (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-The [file manager](https://zizigy.github.io/docs/examples/file-manager) does the same in a grid, with nested
+The [file manager](https://vue-dnd-kit.dev/docs/examples/file-manager) does the same in a grid, with nested
 folders.
 
 ## Plain draggables into a list
@@ -976,7 +976,7 @@ several files is refused.
 
 Lists take files, links and text too, and make room for them while they are held. Items can
 also leave the page, into another app or another window of yours: see
-[files and other apps](https://zizigy.github.io/docs/guides/native).
+[files and other apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1064,8 +1064,8 @@ the same keys, and <kbd value="Escape">
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-The keys can be rebound on the provider. More in [accessibility](https://zizigy.github.io/docs/guides/accessibility).
+The keys can be rebound on the provider. More in [accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

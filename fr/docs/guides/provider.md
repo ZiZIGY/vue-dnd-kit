@@ -1,10 +1,10 @@
 ---
 title: "Le provider"
 description: "DnDProvider gère chaque glissement sous lui. Il trouve la cible, démarre les glissements, fait défiler, et informe useDnD et useDnDMonitor de tout ce qui se passe."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Un seul provider pour l'application
 
@@ -552,7 +552,7 @@ aucune. Le provider lit ses props au moment où il en a besoin : les démos ci-
 </tbody>
 </table>
 
-La liste complète, avec toutes les formes, se trouve dans l'[API de DnDProvider](https://zizigy.github.io/docs/api/dnd-provider).
+La liste complète, avec toutes les formes, se trouve dans l'[API de DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider).
 Le provider émet aussi `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`,
 `drag-resume` et `drag-settle`, les mêmes événements que ceux qu'entend `useDnDMonitor`.
 
@@ -1008,8 +1008,8 @@ appelé est démonté.
 
 Chaque événement transporte `active`, `over`, `pointer`, `delta` (le décalage depuis le début),
 `position` (où se trouve la boîte glissée dans `over`, voir
-[glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) et, pour les items
-d'une liste triable, `source`. Les formes complètes se trouvent dans l'[API des événements](https://zizigy.github.io/docs/api/events).
+[glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) et, pour les items
+d'une liste triable, `source`. Les formes complètes se trouvent dans l'[API des événements](https://vue-dnd-kit.dev/docs/api/events).
 
 <note>
 
@@ -1335,11 +1335,11 @@ au-delà de laquelle l'appui abandonne, pour que la page puisse défiler), ou la
 </table>
 
 Un type que vous omettez garde sa valeur par défaut. L'`activation` propre à un élément
-déplaçable l'emporte sur celle d'une [zone de glissement](https://zizigy.github.io/docs/guides/constraints), qui
+déplaçable l'emporte sur celle d'une [zone de glissement](https://vue-dnd-kit.dev/docs/guides/constraints), qui
 l'emporte sur celle du provider. Pendant qu'un appui attend, `useDnD().status` vaut
 `'activating'` et `activation.progress` va de `0` à `1` ; Escape ou `useDnD().cancel()`
 l'abandonne. Essayez les contraintes en direct, et dessinez un anneau d'appui long à partir de la
-progression, dans les [capteurs](https://zizigy.github.io/docs/guides/sensors#activation-constraints).
+progression, dans les [capteurs](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints).
 
 ## Défilement automatique
 
@@ -1431,7 +1431,7 @@ fait d'abord défiler le conteneur sous le pointeur, puis ses ancêtres, puis la
 
 `:auto-scroll="false"` le désactive. Une direction ne défile qu'une fois que le pointeur a bougé
 dans ce sens : un item saisi près d'un bord ne défile donc pas tout seul. Les listes, les arbres
-et les [zones de glissement](https://zizigy.github.io/docs/guides/constraints) prennent leur propre `autoScroll` pour leur
+et les [zones de glissement](https://vue-dnd-kit.dev/docs/guides/constraints) prennent leur propre `autoScroll` pour leur
 conteneur :
 
 ```ts
@@ -1545,7 +1545,7 @@ Seuls les glissements commencés au toucher vibrent, et Safari sur iOS ne peut p
 `copyModifier` est la touche qui, maintenue pendant un glissement entre des listes, transforme le
 déplacement en copie : `'Alt'` par défaut, n'importe quelle `KeyboardEvent.key`, ou `null` pour
 aucune. La liste d'où viennent les items a besoin d'une fonction `clone` ; voir les
-[listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists).
+[listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Plusieurs providers
 
@@ -1590,7 +1590,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 Ses items restent dans le provider de l'application et peuvent toujours aller n'importe où. Voir
-les [contraintes](https://zizigy.github.io/docs/guides/constraints).
+les [contraintes](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -1630,13 +1630,13 @@ Ce sont ses frames qui les font tourner, si bien qu'une page cachée derrière l
 ralentit pas.
 - Un glissement au pointeur ou au clavier reste dans la fenêtre où il a commencé : le navigateur
 n'envoie les entrées d'une fenêtre qu'à cette fenêtre. Les items avec
-[`native`](https://zizigy.github.io/docs/guides/native) passent d'une fenêtre à l'autre, portés par le glisser-déposer
+[`native`](https://vue-dnd-kit.dev/docs/guides/native) passent d'une fenêtre à l'autre, portés par le glisser-déposer
 du navigateur lui-même.
 - Un composant rendu dans la fenêtre au moment où il se monte est trouvé tout seul. Le contenu
 qu'un teleport y déplace plus tard (un panneau qui se détache) ne l'est pas : c'est à cela que
 sert `addWindow`.
 - Le provider injecte ses styles dans la fenêtre, et la relâche quand elle se ferme.
-- [Votre propre capteur](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) écoute dans chaque fenêtre
+- [Votre propre capteur](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) écoute dans chaque fenêtre
 avec `context.onWindow((view) => useEventListener(view.document, …))`.
 
 ## SSR et Nuxt
@@ -1647,8 +1647,8 @@ uniquement côté client : ils ne provoquent donc jamais d'erreur d'hydratation
 défaut viennent du `useId()` de Vue et sont identiques sur le serveur et le client.
 
 Dans Nuxt, le module enregistre `DnDProvider` globalement et importe automatiquement les
-composables : voir l'[installation](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+composables : voir l'[installation](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

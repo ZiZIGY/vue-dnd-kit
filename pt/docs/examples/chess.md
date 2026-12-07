@@ -1,10 +1,10 @@
 ---
 title: "Xadrez"
 description: "Um tabuleiro de xadrez — os lances legais se acendem, a peça na mão diz por que uma casa é recusada, um peão pergunta em que vai se transformar, e um bot responde com arrastes de verdade."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="Arraste uma peça branca, ou use Tab e Space; o Bot joga com as pretas" name="chess" title="Xadrez">
 
@@ -131,12 +131,12 @@ Undo e New game mudam a posição sem arraste, então **glide.ts** os anima à m
 voa de onde estava, em uma casa ou em uma bandeja, para onde está agora. Contra o bot, Undo desfaz
 o seu lance junto com a resposta dele.
 
-Leia mais: [Decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[O overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Arrastes programáticos](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Mudanças nos dados: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Acessibilidade](https://zizigy.github.io/docs/guides/accessibility)
+Leia mais: [Decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[O overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Arrastes programáticos](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Mudanças nos dados: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

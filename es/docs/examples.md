@@ -1,10 +1,10 @@
 ---
 title: "Ejemplos"
 description: "Demos en vivo con su código — cada archivo que ves se ejecuta en la página. Cópialos o ábrelos en StackBlitz."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Cada ejemplo es una pequeña app de Vue: un `index.vue` con su `DnDProvider`, y los componentes que
 necesita. Las pestañas de código bajo una demo son exactamente los archivos que la ejecutan.
@@ -86,4 +86,4 @@ tan altas como su contenido.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

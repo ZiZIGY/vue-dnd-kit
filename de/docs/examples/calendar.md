@@ -1,10 +1,10 @@
 ---
 title: "Wochenkalender"
 description: "Ein Wochenplaner – Termine, die über Tage und Viertelstunden verschoben, an ihren Rändern gedehnt, auf freie Zeit gezeichnet, ganztägig gemacht und aus einer Aufgabenliste eingeplant werden, mit Undo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/calendar"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/calendar"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="Verschiebe oder dehne einen Termin, oder zeichne einen auf freie Zeit" name="calendar" title="Wochenkalender">
 
@@ -192,13 +192,13 @@ bewegt; die Woche spricht die Uhrzeit, während die Pfeile sie ändern („Tuesd
 und die Meldung, was ein Drop geändert hat. Auf einem fokussierten Termin entfernt Delete ihn, und
 Strg+Z macht jede Änderung rückgängig.
 
-Mehr dazu: [Ein eigener Modifier](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Regeln für einen Teil der Seite](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Dort lassen, wo es abgelegt wurde](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Ohne Overlay](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[Overlay-Komponenten](https://zizigy.github.io/docs/guides/overlay#overlay-components) ·
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility)
+Mehr dazu: [Ein eigener Modifier](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Regeln für einen Teil der Seite](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Dort lassen, wo es abgelegt wurde](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Ohne Overlay](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[Overlay-Komponenten](https://vue-dnd-kit.dev/docs/guides/overlay#overlay-components) ·
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

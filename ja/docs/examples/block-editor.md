@@ -1,10 +1,10 @@
 ---
 title: "ブロックエディター"
 description: "Notion 風のページ。ハンドルでドラッグし横方向にネストするブロック、複数をまとめて動かす選択枠、「/」メニューやサイドバーからドラッグして出す新しいブロック、Alt でコピー、そしてそのすべてに使える Undo。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="⋮⋮ をドラッグしてブロックを動かし、横に動かしてネストしてみましょう。/ を入力すると新しいブロックです" name="block-editor" title="ブロックエディター">
 
@@ -166,8 +166,8 @@ const record = () => {
 
 テキスト中で Escape を押すと、ブロックが選択され、そのハンドルにフォーカスが移ります。そこから Space で持ち上げ、矢印キーでラインを動かし（左右は 1 階層外へ・内へ）、Space でドロップします。Enter でメニューを開き、Delete で削除します。プロバイダーの `announcements` はブロックを種類とテキストで読み上げ（「Picked up to-do list “Freeze the API”」）、トップバーのステータス行はボタンとショートカットが何をしたかを読み上げます。
 
-さらに読む：[ツリー](https://zizigy.github.io/docs/guides/trees) · [マルチドラッグと選択](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) · [通常のドラッグ可能な要素をリストへ](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) · [オーバーレイを変えるターゲット](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) · [押下がドラッグになるとき](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[ツリー](https://vue-dnd-kit.dev/docs/guides/trees) · [マルチドラッグと選択](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) · [通常のドラッグ可能な要素をリストへ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) · [オーバーレイを変えるターゲット](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) · [押下がドラッグになるとき](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

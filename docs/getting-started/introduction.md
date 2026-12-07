@@ -1,10 +1,10 @@
 ---
 title: "Introduction"
 description: "Vue DnD Kit is drag and drop for Vue 3 — sortable lists, kanban boards, trees, multi-drag and drop zones, animated and accessible out of the box."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit is drag and drop for Vue 3. Sortable lists, kanban boards, trees, multi-drag, copying
 and drop zones — animated, keyboard-ready and announced to screen readers out of the box, in your
@@ -207,7 +207,7 @@ voice command, or move items from code with `@vue-dnd-kit/actions`.
 
 Coming from v2? The API changed: `useDnDProvider` became `useDnD`, and `makeConstraintArea` and
 `makeAutoScroll` became `makeDragArea`. Sortable lists are now built in. See
-[migrating from v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+[migrating from v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 </tip>
 
@@ -217,9 +217,9 @@ Coming from v2? The API changed: `useDnDProvider` became `useDnD`, and `makeCons
 - Modern browsers: Chrome and Edge 104+, Safari 15.4+, Firefox 104+.
 - Works with SSR and Nuxt: the overlay and the live region mount on the client.
 
-Next: [install it](https://zizigy.github.io/docs/getting-started/installation), then build a first list in the
-[Quick start](https://zizigy.github.io/docs/getting-started/quick-start).
+Next: [install it](https://vue-dnd-kit.dev/docs/getting-started/installation), then build a first list in the
+[Quick start](https://vue-dnd-kit.dev/docs/getting-started/quick-start).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

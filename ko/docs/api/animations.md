@@ -1,15 +1,15 @@
 ---
 title: "애니메이션"
 description: "애니메이션의 옵션과 훅. 정렬, 드롭, 그리고 드래그가 아닌 변경."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/animations"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 프로바이더의 `animation`(정렬 중 레이아웃 이동), `dropAnimation`(오버레이 안착), `animateChanges`(드래그가
 아닌 데이터 변경)는 `false`, 옵션, 또는 직접 만든 함수를 받습니다. GSAP이나 motion에 쓸 수 있습니다.
 리스트와 트리는 `animation`과 `animateChanges`를 재정의할 수 있고, draggable, 항목, 리스트는
-자기만의 `dropAnimation`을, 드롭 대상은 `overDropAnimation`을 가질 수 있습니다. [애니메이션](https://zizigy.github.io/docs/guides/animations)을 참고하세요.
+자기만의 `dropAnimation`을, 드롭 대상은 `overDropAnimation`을 가질 수 있습니다. [애니메이션](https://vue-dnd-kit.dev/docs/guides/animations)을 참고하세요.
 
 ```vue
 <DnDProvider :animation="{ duration: 180, easing: 'ease-out' }" :drop-animation="false" />
@@ -100,4 +100,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/animations"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

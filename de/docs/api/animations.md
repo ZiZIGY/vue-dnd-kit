@@ -1,17 +1,17 @@
 ---
 title: "Animationen"
 description: "Die Optionen und Hooks der Animationen – Sortieren, der Drop und Änderungen, die kein Drag ausgelöst hat."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/animations"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Die Optionen `animation` (Layout-Bewegungen beim Sortieren), `dropAnimation` (die Landung des
 Overlays) und `animateChanges` (Datenänderungen, die kein Drag ausgelöst hat) des Providers nehmen
 `false`, Optionen oder deine eigene Funktion entgegen – für GSAP oder motion. Listen und Bäume
 können `animation` und `animateChanges` überschreiben; ziehbare Elemente, sortierbare Elemente und
 Listen können ihre eigene `dropAnimation` mitbringen, Drop-Ziele eine `overDropAnimation`. Siehe
-[Animationen](https://zizigy.github.io/docs/guides/animations).
+[Animationen](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ```vue
 <DnDProvider :animation="{ duration: 180, easing: 'ease-out' }" :drop-animation="false" />
@@ -102,4 +102,4 @@ Jede Bahn unten ist ein eigener Provider, der `animation`, `dropAnimation` und
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Vue DevTools と Nuxt DevTools の Vue DnD Kit タブ——ライブのミニマップ、実際にドラッグするジョイスティック、オプションのライブ編集、すべてのドラッグのログ。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` は、Vue DevTools（`vite-plugin-vue-devtools`）と Nuxt DevTools に **Vue DnD Kit** タブを追加します。ページのすべてのリスト、ツリー、ドロップターゲットをライブのミニマップに表示し、ジョイスティックで任意のアイテムをドラッグし、アプリの実行中にオプションを編集し、各ドラッグが何をしたかを記録します。開発環境でのみ動作し、本番ビルドには何も含まれません。
 
@@ -213,9 +213,9 @@ app.mount('#app');
 
 アイテムを選び——マップで、レジストリで、または **⌖ Pick** で（ページのドラッグ可能な要素への次の押下を、作用させずに選択として受け取ります）——ジョイスティックのノブを押します。アイテムが持ち上げられてその方向へ動き、ノブが中心から遠いほど速くなります。離すと止まり、**Drop** と **Cancel** でドラッグを終えます。
 
-これは `devtools` という名前のセンサーによる本物のポインタードラッグで、公開の[センサー API](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) で作られています。リストはその下で並べ替えられ、コンテナーは端で自動スクロールし、`onBeforeDrop` と `onDrop` はどのドラッグとも同じように実行されます。無効なアイテムは持ち上げられません。ページが始めたキーボードドラッグも操作できます。
+これは `devtools` という名前のセンサーによる本物のポインタードラッグで、公開の[センサー API](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) で作られています。リストはその下で並べ替えられ、コンテナーは端で自動スクロールし、`onBeforeDrop` と `onDrop` はどのドラッグとも同じように実行されます。無効なアイテムは持ち上げられません。ページが始めたキーボードドラッグも操作できます。
 
-並べ替え可能なリストのアイテムにはボタンもあります：上へ、下へ、先頭へ、末尾へ、グループの別のリストへ。それぞれが [`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) による 1 回のキーボードドラッグです。ジョイスティックの下には、オーバーレイが表示しているものの大きなコピーがあります。
+並べ替え可能なリストのアイテムにはボタンもあります：上へ、下へ、先頭へ、末尾へ、グループの別のリストへ。それぞれが [`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) による 1 回のキーボードドラッグです。ジョイスティックの下には、オーバーレイが表示しているものの大きなコピーがあります。
 
 <table>
 <thead>
@@ -658,4 +658,4 @@ app.mount('#app');
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

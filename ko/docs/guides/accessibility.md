@@ -1,10 +1,10 @@
 ---
 title: "접근성"
 description: "키보드 드래그, 스크린 리더 안내, ARIA 속성이 기본으로 들어 있습니다. 각각이 하는 일, 어떤 언어로든 문구를 쓰는 방법, 드래그 없이 옮기는 방법을 소개합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 이 페이지의 모든 것은 기본으로 켜져 있습니다. Tab으로 일정 항목에 이동해 <kbd value="Space">
 
@@ -656,7 +656,7 @@ const move = async (direction: 'up' | 'down') => {
 
 `@vue-dnd-kit/actions`를 쓰면 각 버튼이 실제 키보드 드래그가 됩니다. `moveItem(id, { index })`는
 안내되고, `onBeforeDrop`과 `onDrop`을 거치며, 애니메이션되고, 포커스를 항목에 유지합니다.
-[프로그래밍 방식 드래그](https://zizigy.github.io/docs/guides/sensors#programmatic-drags)를 참고하세요.
+[프로그래밍 방식 드래그](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags)를 참고하세요.
 
 </tip>
 
@@ -665,7 +665,7 @@ const move = async (direction: 'up' | 'down') => {
 터치 드래그는 200 ms 동안 길게 누른 뒤 시작합니다. 그 전에 5 px 넘게 움직이면 대신 페이지가
 스크롤되므로, 리스트를 계속 스크롤할 수 있습니다. 두 값은 프로바이더의 `activation`으로 조정하고,
 `useDnD().activation.progress`로 길게 누르기 링을 그리세요.
-[프로바이더](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag)를 참고하세요. 터치 드래그는 시작할 때
+[프로바이더](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag)를 참고하세요. 터치 드래그는 시작할 때
 짧게 진동하며, `:haptics="false"`로 끕니다.
 
 ## 동작 줄이기
@@ -673,8 +673,8 @@ const move = async (direction: 'up' | 'down') => {
 `prefers-reduced-motion: reduce`에서는 라이브러리 자체의 애니메이션이 실행되지 않습니다. 정렬 중
 항목은 제자리로 바로 이동하고, 드롭할 때 오버레이가 날아가지 않으며, `animateChanges`의 변경은 즉시
 나타납니다. 직접 만든 애니메이션 함수는 `reducedMotion: true`와 함께 계속 실행되므로, 건너뛸지 짧은
-페이드를 남길지 직접 정하세요. [애니메이션](https://zizigy.github.io/docs/guides/animations)을 참고하세요.
+페이드를 남길지 직접 정하세요. [애니메이션](https://vue-dnd-kit.dev/docs/guides/animations)을 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

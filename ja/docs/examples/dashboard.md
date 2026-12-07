@@ -1,10 +1,10 @@
 ---
 title: "ダッシュボード"
 description: "グリッド上のウィジェット。ヘッダーで動かし、角で 1 セルずつサイズを変え、行の高さは中身に合わせて決まり、狭い画面では列が少なくなります。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="ウィジェットをヘッダーでドラッグし、角でサイズを変え、メモに入力してみましょう" name="dashboard" title="ダッシュボード">
 
@@ -80,8 +80,8 @@ const { items } = makeSortableList(grid, {
 
 Tab でウィジェットのヘッダーに移り、:kbd{value="Space"} を押してウィジェットを持ち上げます。矢印キーでほかのウィジェットの間を動かし、:kbd{value="Space"} でドロップし、:kbd{value="Escape"} で元に戻します。ヘッダーにフォーカスがあるときは、:kbd{value="Shift"} と矢印キーでウィジェットのサイズを 1 セルずつ変えられ、スクリーンリーダーは新しいサイズを聞きます。
 
-さらに読む：[ストラテジー](https://zizigy.github.io/docs/guides/sortable-lists#strategies) · [ハンドル](https://zizigy.github.io/docs/guides/sortable-lists#handles) · [オーバーレイなし](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) · [useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) · [週間カレンダー](https://zizigy.github.io/docs/examples/calendar)
+さらに読む：[ストラテジー](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) · [ハンドル](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) · [オーバーレイなし](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) · [useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) · [週間カレンダー](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

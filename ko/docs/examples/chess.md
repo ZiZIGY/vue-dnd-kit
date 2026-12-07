@@ -1,10 +1,10 @@
 ---
 title: "체스"
 description: "체스판. 합법적인 수가 빛나고, 손에 든 기물이 칸이 거부되는 이유를 알려 주며, 폰은 무엇으로 승진할지 묻고, 봇은 실제 드래그로 응수합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="흰 기물을 드래그하거나, Tab과 Space를 쓰세요. Bot이 흑을 둡니다" name="chess" title="체스">
 
@@ -128,12 +128,12 @@ Undo와 New game은 드래그 없이 국면을 바꾸므로 **`glide.ts`**가 �
 기물이 칸 위든 트레이 안이든 원래 있던 곳에서 지금 있는 곳으로 날아갑니다. 봇과 대국할 때 Undo는 직접
 둔 수와 봇의 응수를 함께 되돌립니다.
 
-더 읽어 보기: [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[오버레이](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[프로그래밍 방식 드래그](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[데이터 변경: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[오버레이](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[프로그래밍 방식 드래그](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[데이터 변경: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

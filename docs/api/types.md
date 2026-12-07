@@ -1,10 +1,10 @@
 ---
 title: "Common types"
 description: "The small types every API page refers to — keys, coordinates, rects, element refs and reactive options."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Options that react
 
@@ -91,4 +91,4 @@ applies to the next drag at the latest. The tables mark them **value · ref · g
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

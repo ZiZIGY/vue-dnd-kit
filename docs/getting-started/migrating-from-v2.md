@@ -1,10 +1,10 @@
 ---
 title: "Migrating from v2"
 description: "Move a v2 app to v3 — what changed and why, the upgrade, a map from every v2 API to its v3 replacement, before-and-after code for the common cases, and the pitfalls."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 is a rewrite of v2. The model stays: one provider, and composables you call on your own
 elements. But most names and options changed, sorting moved into the library, and the drop
@@ -656,7 +656,7 @@ New props with no v2 counterpart: `activation`, `modifiers`, `sensors`, `animati
 `overlayTransition`, `overlayPreviews`, `announcements`, `screenReaderInstructions` and
 `defaultStyles`. The provider also emits `drag-start`, `drag-move`, `drag-over`, `drag-end`,
 `drag-cancel`, `drag-resume` and `drag-settle`. All of them are in
-[the provider guide](https://zizigy.github.io/docs/guides/provider).
+[the provider guide](https://vue-dnd-kit.dev/docs/guides/provider).
 
 ### Reading the state: `useDnD`
 
@@ -1013,7 +1013,7 @@ New props with no v2 counterpart: `activation`, `modifiers`, `sensors`, `animati
 </table>
 
 The events moved to `useDnDMonitor`: see [events and drop decisions](#events-and-drop-decisions).
-Full shapes in the [useDnD API](https://zizigy.github.io/docs/api/use-dnd).
+Full shapes in the [useDnD API](https://vue-dnd-kit.dev/docs/api/use-dnd).
 
 ### `makeDraggable`
 
@@ -2392,7 +2392,7 @@ Full shapes in the [useDnD API](https://zizigy.github.io/docs/api/use-dnd).
 </table>
 
 The code before and after is [below](#a-sortable-list). Everything about lists is in
-[sortable lists](https://zizigy.github.io/docs/guides/sortable-lists) and [lists that share items](https://zizigy.github.io/docs/guides/shared-lists).
+[sortable lists](https://vue-dnd-kit.dev/docs/guides/sortable-lists) and [lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ### Groups
 
@@ -2565,7 +2565,7 @@ v2 had one `groups` option for everything. v3 splits it in two:
 </table>
 
 A list without `group` is a group of its own and trades with no other list. In v2, a zone
-without groups took everything. See [which drags a target takes](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+without groups took everything. See [which drags a target takes](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ### The overlay
 
@@ -2899,7 +2899,7 @@ without groups took everything. See [which drags a target takes](https://zizigy.
 </tbody>
 </table>
 
-More in [the overlay guide](https://zizigy.github.io/docs/guides/overlay).
+More in [the overlay guide](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ### Selection and multi-drag
 
@@ -3135,7 +3135,7 @@ More in [the overlay guide](https://zizigy.github.io/docs/guides/overlay).
 </tbody>
 </table>
 
-More in [multi-drag and selection](https://zizigy.github.io/docs/guides/multi-drag).
+More in [multi-drag and selection](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 ### Axes, bounds and snapping
 
@@ -3279,7 +3279,7 @@ More in [multi-drag and selection](https://zizigy.github.io/docs/guides/multi-dr
 </tbody>
 </table>
 
-More in [axes, bounds and grids](https://zizigy.github.io/docs/guides/constraints).
+More in [axes, bounds and grids](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ### Auto-scroll
 
@@ -3589,7 +3589,7 @@ More in [axes, bounds and grids](https://zizigy.github.io/docs/guides/constraint
 </tbody>
 </table>
 
-More in [accessibility](https://zizigy.github.io/docs/guides/accessibility).
+More in [accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ### Events and drop decisions
 
@@ -3959,8 +3959,8 @@ job of `onBeforeDrop`, on lists, trees, drop targets and monitors:
 </table>
 
 Monitors answer first, then the target. Then the target's `onDrop` runs, a list writes its
-new arrays, and `onDragEnd` follows. More in [deciding a drop](https://zizigy.github.io/docs/guides/drop-decisions)
-and the [events API](https://zizigy.github.io/docs/api/events).
+new arrays, and `onDragEnd` follows. More in [deciding a drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions)
+and the [events API](https://vue-dnd-kit.dev/docs/api/events).
 
 ### Types
 
@@ -4459,7 +4459,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </table>
 
 `modules: ['@vue-dnd-kit/nuxt']` in `nuxt.config.ts` stays as it was. See
-[installation](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[installation](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Before and after
 
@@ -4736,7 +4736,7 @@ makeSortableList(el, {
 
 For a Pinia store or other state you don't write directly, pass `items` as a getter, call
 `e.preventDefault()` in `onDrop` and apply `e.result`: see
-[controlled lists](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[controlled lists](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 ### A custom overlay
 
@@ -4828,7 +4828,7 @@ The provider's slot changes the same way, and your component no longer positions
 ```
 
 A pop-in that wrapped `DragPreview` in a `<Transition>` becomes `overlay-class` with
-`@starting-style`: see [lift, tilt, settle](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+`@starting-style`: see [lift, tilt, settle](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ### A drop you confirm
 
@@ -4933,4 +4933,4 @@ payload.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

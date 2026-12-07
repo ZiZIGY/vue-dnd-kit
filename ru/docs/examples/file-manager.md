@@ -1,10 +1,10 @@
 ---
 title: "Файловый менеджер"
 description: "Облачный диск — сетка и список, рамка выделения, папки, которые принимают броски везде и открываются при наведении, Alt для копирования, корзина с Undo и файлы, брошенные с рабочего стола."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Обведите файлы рамкой, бросьте их на папку; Alt копирует" name="file-manager" title="Файловый менеджер">
 
@@ -209,12 +209,12 @@ Put Back возвращает это туда.
 - Развёрнутое окно заполняет сцену, а панель сведений открывается рядом с файлами. На телефоне
 боковая панель — выдвижная; касание открывает папку, а долгое нажатие берёт файл.
 
-Подробнее: [мульти-драг и выделение](https://zizigy.github.io/docs/guides/multi-drag) ·
-[бросок в сортируемый элемент](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
-[`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[изменения данных: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [мульти-драг и выделение](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[бросок в сортируемый элемент](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
+[`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[изменения данных: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

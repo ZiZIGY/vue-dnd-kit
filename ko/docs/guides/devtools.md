@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Vue DevTools와 Nuxt DevTools의 Vue DnD Kit 탭. 실시간 미니맵, 실제로 드래그하는 조이스틱, 실시간 옵션 편집, 모든 드래그의 로그."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools`는 Vue DevTools(`vite-plugin-vue-devtools`)와 Nuxt DevTools에 **Vue DnD Kit**
 탭을 추가합니다. 이 탭은 페이지의 모든 리스트, 트리, 드롭 대상을 실시간 미니맵으로 보여 주고, 조이스틱으로
@@ -245,13 +245,13 @@ draggable에 대한 다음 누르기를 동작시키지 않고 가로챕니다. 
 집혀 그 방향으로 움직이며, 손잡이가 중심에서 멀수록 빨라집니다. 놓으면 멈추고, **Drop**과
 **Cancel**로 드래그를 끝냅니다.
 
-[센서 API](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own)로 만든 `devtools`라는 센서의 실제 포인터
+[센서 API](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own)로 만든 `devtools`라는 센서의 실제 포인터
 드래그입니다. 리스트는 그 아래에서 정렬되고, 컨테이너는 가장자리에서 자동 스크롤되며, `onBeforeDrop`과
 `onDrop`은 다른 드래그처럼 실행됩니다. 비활성화된 항목은 집히지 않습니다. 페이지에서 시작한 키보드
 드래그도 조종할 수 있습니다.
 
 정렬 가능한 리스트의 항목에는 버튼도 있습니다. 위로, 아래로, 처음으로, 끝으로, 그룹의 다른 리스트로.
-각각 [`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags)의 키보드 드래그 한 번입니다. 조이스틱
+각각 [`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags)의 키보드 드래그 한 번입니다. 조이스틱
 아래에는 오버레이가 보여 주는 것의 큰 복사본이 있습니다.
 
 <table>
@@ -713,4 +713,4 @@ draggable에 대한 다음 누르기를 동작시키지 않고 가로챕니다. 
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

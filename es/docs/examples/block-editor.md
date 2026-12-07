@@ -1,10 +1,10 @@
 ---
 title: "Editor de bloques"
 description: "Una página al estilo de Notion — bloques que se arrastran por sus asas y se anidan de lado, un rectángulo de selección que mueve varios a la vez, bloques nuevos sacados de un menú «/» o de una barra lateral, copias con Alt, y Undo para todo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Arrastra ⋮⋮ para mover un bloque, de lado para anidarlo; escribe / para bloques nuevos" name="block-editor" title="Editor de bloques">
 
@@ -209,13 +209,13 @@ suelta; Enter abre su menú, Supr lo borra. Los `announcements` del provider nom
 por su tipo y su texto ("Picked up to-do list “Freeze the API”"), y la línea de estado de la barra
 superior dice lo que hacen los botones y los atajos.
 
-Más información: [Árboles](https://zizigy.github.io/docs/guides/trees) ·
-[Multi-drag y selección](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Elementos arrastrables simples en una lista](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[Destinos que cambian el overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Cuándo una pulsación se convierte en arrastre](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[Accesibilidad](https://zizigy.github.io/docs/guides/accessibility)
+Más información: [Árboles](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[Multi-drag y selección](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Elementos arrastrables simples en una lista](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[Destinos que cambian el overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Cuándo una pulsación se convierte en arrastre](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

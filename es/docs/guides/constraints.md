@@ -1,10 +1,10 @@
 ---
 title: "Ejes, límites y cuadrículas"
 description: "Bloquea los arrastres en un eje, mantenlos dentro de una caja, ajústalos a una cuadrícula o a guías propias — para un ítem, una lista o toda una parte de la página."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un arrastre puede sujetarse a un eje, mantenerse dentro de una caja, ajustarse a una cuadrícula o
 doblegarse a una regla tuya. Esas reglas son **modificadores**: ajustan el desplazamiento del
@@ -456,7 +456,7 @@ para calcularlo:
 Los modificadores se ejecutan en cada frame: mantenlos rápidos y sin efectos secundarios. Las
 guías de arriba se dibujan a partir del `delta` del arrastre en el `onDragMove` de un monitor, que
 es el desplazamiento después de todos los modificadores. Los tipos están en
-[Modificadores](https://zizigy.github.io/docs/api/modifiers).
+[Modificadores](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## El orden
 
@@ -642,7 +642,7 @@ Mantén un único `DnDProvider` para toda la app, y dale a un tablero, un lienzo
 Cada opción acepta un valor, una ref o un getter, que se leen cuando empieza una pulsación o un
 arrastre. El área devuelve `isDragging` (hay en curso un arrastre que empezó aquí, como muestra el
 marco iluminado de arriba) e `isAutoScrolling` (el desplazamiento automático está moviendo su
-contenedor). Referencia completa: [makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+contenedor). Referencia completa: [makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### Cómo se combinan las áreas
 
@@ -659,7 +659,7 @@ provider.
 ¿Por qué no un segundo `DnDProvider` alrededor del tablero? Los providers son independientes: un
 arrastre nunca pasa de uno a otro, así que los ítems del tablero nunca podrían salir de él. Anida
 un provider solo cuando una parte de la página necesita sus propios ajustes a nivel de provider y
-sus ítems se quedan dentro. Consulta [El provider](https://zizigy.github.io/docs/guides/provider).
+sus ítems se quedan dentro. Consulta [El provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -683,8 +683,8 @@ useDnDMonitor({
 });
 ```
 
-Más sobre el arrastre libre y los destinos de drop en [Arrastrar y soltar](https://zizigy.github.io/docs/guides/drag-and-drop).
+Más sobre el arrastre libre y los destinos de drop en [Arrastrar y soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

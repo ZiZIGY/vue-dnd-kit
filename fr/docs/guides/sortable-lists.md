@@ -1,10 +1,10 @@
 ---
 title: "Listes triables"
 description: "Des listes, des barres d'onglets et des grilles qui se réordonnent pendant le glissement — makeSortableList rend un brouillon, makeSortableItem crée les lignes, et le dépôt écrit le nouvel ordre dans votre ref. Poignées, ligne d'insertion, échanges."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="Faites glisser un calque par sa poignée : le panneau bouge tout de suite, le plan de travail au dépôt" name="layers-panel">
 
@@ -85,7 +85,7 @@ makeSortableList(list, {
 Un store, un état serveur ou des données immuables ? Passez un getter ou un `computed` au lieu
 d'une ref. La bibliothèque n'écrit pas dans une source en lecture seule : appelez
 `e.preventDefault()` et appliquez `e.result` vous-même. Voir les
-[listes contrôlées](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[listes contrôlées](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 </tip>
 
@@ -229,7 +229,7 @@ const { items } = makeSortableList(strip, {
 Le bouton de fermeture de l'onglet continue de fonctionner à l'intérieur de l'onglet déplaçable,
 et un clic qui termine un glissement ne sélectionne pas d'onglet. Les lignes glissent d'elles-mêmes
 pendant le glissement ; `animateChanges` ajoute la même chose pour les changements qui ne viennent pas
-d'un glissement, ici les boutons (voir les [animations](https://zizigy.github.io/docs/guides/animations)).
+d'un glissement, ici les boutons (voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations)).
 
 Une grille se trie en deux dimensions, avec des tuiles de toutes tailles :
 
@@ -261,7 +261,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 `axis: 'y'` garde le glissement sur l'axe vertical, `'x'` sur l'axe horizontal : les calques et
 les onglets ci-dessus l'utilisent. L'`axis` propre à un item l'emporte sur celui de sa liste.
 Pour garder aussi le glissement à l'intérieur de la liste, ajoutez le modificateur
-`restrictToParent`. Plus de détails dans les [contraintes](https://zizigy.github.io/docs/guides/constraints).
+`restrictToParent`. Plus de détails dans les [contraintes](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ## Styliser l'emplacement
 
@@ -364,7 +364,7 @@ moindre de vos règles l'emporte donc :
 
 La liste renvoie `isOver` et `isAccepting` pour sa propre mise en valeur, ainsi que `activeKey`
 et `activeIndex`, l'item glissé et sa place dans le brouillon de cette liste. Tous les états,
-avec des démos en direct, se trouvent dans le [style](https://zizigy.github.io/docs/guides/styling).
+avec des démos en direct, se trouvent dans le [style](https://vue-dnd-kit.dev/docs/guides/styling).
 
 ## Désactiver
 
@@ -665,7 +665,7 @@ L'événement de dépôt a `mode: 'swap'` et `partner`, l'item avec lequel il a 
 son `item`, et ses propres `from` et `to`. Deux listes d'un même groupe font des échanges entre
 elles quand elles ont toutes deux `behavior: 'swap'`, comme les deux colonnes. L'item survolé
 passe alors dans l'autre liste : il doit donc avoir le droit de sortir (`group.pull`) et d'entrer
-(`group.put`) ; voir les [listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists). Un
+(`group.put`) ; voir les [listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists). Un
 multi-drag trie au lieu d'échanger.
 
 ## Clavier
@@ -708,7 +708,7 @@ des autres), sinon sur une cible de dépôt à cet endroit, une corbeille. Appuy
 
  pour la
 remettre en place. Chaque démo de cette page fonctionne ainsi. Les textes pour les lecteurs
-d'écran se trouvent dans l'[accessibilité](https://zizigy.github.io/docs/guides/accessibility).
+d'écran se trouvent dans l'[accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Animations
 
@@ -719,11 +719,11 @@ aucun code. N'enveloppez pas
 les lignes dans un `<TransitionGroup>` : les déplacements s'animeraient deux fois. Ne mettez pas
 non plus de `transition` CSS sur le `transform` des lignes. Pour les changements qui ne viennent
 pas d'un glissement (ajout, suppression, mélange), activez l'option `animateChanges` de la liste, comme
-le font les onglets. Voir les [animations](https://zizigy.github.io/docs/guides/animations).
+le font les onglets. Voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
-La liste complète des options se trouve dans l'API de [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list)
-et de [makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item).
+La liste complète des options se trouve dans l'API de [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list)
+et de [makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

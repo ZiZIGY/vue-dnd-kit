@@ -1,10 +1,10 @@
 ---
 title: "Drag and Drop"
 description: "Freies Ziehen mit makeDraggable und Drop-Ziele mit makeDroppable – typisierte Ziele, die manche Drags annehmen und andere ablehnen, ein Grundriss, Papierkorb-Zonen, Ordner in einer Liste und einfache Elemente, die eine Liste aufnimmt."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Nimm `makeDraggable` und `makeDroppable` für alles, was keine sortierbare Liste ist: Müll in
 Tonnen, Möbel auf einem Grundriss, Dateien in Ordner, ein Papierkorb, ein Schachbrett.
@@ -299,7 +299,7 @@ gelesen, wenn sie gebraucht werden, ein Getter oder ein Ref hält sie also aktue
 
 Buttons, Eingabefelder und andere interaktive Kinder starten keinen Zeiger-Drag, sie
 funktionieren in einem ziehbaren Element also weiter. Alle Optionen stehen in der
-[makeDraggable-API](https://zizigy.github.io/docs/api/make-draggable).
+[makeDraggable-API](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## Ein Drop-Ziel
 
@@ -394,7 +394,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isOver` ohne `isAccepting` heißt, dass der Drag über einem Ziel ist, das ihn ablehnt. Zeig
 das, wie es die Tonnen oben tun: Ein Drop dort wird abgebrochen, und das Element fliegt zurück.
 Die Tonnen, die das Element nicht nehmen können, verblassen, während es unterwegs ist; weitere
-Looks unter [Styling](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+Looks unter [Styling](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -606,7 +606,7 @@ den Drag betrifft. Die Kompost-Tonne oben liest die Daten der Elemente, nicht ih
 Wenn mehrere Elemente auf einmal gezogen werden, sagt `acceptMode`, wie viele passen müssen:
 `'all'` (Standard) oder `'some'`. Gib bei `'some'` aus `onBeforeDrop` die IDs zurück, die
 bleiben sollen, und die anderen fliegen zurück. Siehe
-[Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions).
+[Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Der Drop
 
@@ -761,9 +761,9 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 `active.ids` enthält jede gezogene ID, die gegriffene zuerst. Die Reihenfolge ist
 `onBeforeDrop` (entscheiden), `onDrop` (anwenden), dann `drag-end` des Providers. Um jeden Drag
 der Seite an einer Stelle zu hören, nimm `useDnDMonitor` (siehe
-[Der Provider](https://zizigy.github.io/docs/guides/provider)). Um vor einem Drop nachzufragen, den Drag weiterlaufen zu
+[Der Provider](https://vue-dnd-kit.dev/docs/guides/provider)). Um vor einem Drop nachzufragen, den Drag weiterlaufen zu
 lassen oder nur einige Elemente anzunehmen, siehe
-[Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions).
+[Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Dort lassen, wo es abgelegt wurde
 
@@ -804,7 +804,7 @@ ist es `null`.
 
 Berechne die Stelle nicht aus `active.rect` und `delta`: Damit fehlen Rahmen und Scroll des
 Ziels. Raster, Grenzen und Achsensperren für solche Boards stehen in
-[Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constraints).
+[Achsen, Grenzen und Raster](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -837,7 +837,7 @@ dem Start des Drags bewegt hat, so bleibt es unter dem Zeiger, wenn die Seite sc
 beschneidet es, und sein Stapelkontext entscheidet, worüber es hinweggleitet. Das Overlay hat
 keines der beiden Probleme.
 
-Für eine eigene Vorschau statt der Kopie siehe [Das Overlay](https://zizigy.github.io/docs/guides/overlay).
+Für eine eigene Vorschau statt der Kopie siehe [Das Overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Papierkorb-Zonen
 
@@ -866,7 +866,7 @@ stellt es dorthin zurück, wo es war.
 Liste ohne die Elemente.
 - Das Overlay schrumpft in die Zone hinein, da das Element nirgends mehr angezeigt wird.
 - Eine Liste kann auch entfernen, was außerhalb von allem abgelegt wird: siehe
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -921,7 +921,7 @@ hinein, statt zurückzufliegen.
 Zeiger nichts verschiebt. Der Slot bekommt dann `data-dnd-placeholder="into"`: Der Drop geht
 nicht dorthin, also blende ihn ruhig aus (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-Der [Dateimanager](https://zizigy.github.io/docs/examples/file-manager) macht dasselbe in einem Raster, mit
+Der [Dateimanager](https://vue-dnd-kit.dev/docs/examples/file-manager) macht dasselbe in einem Raster, mit
 verschachtelten Ordnern.
 
 ## Einfache ziehbare Elemente in eine Liste
@@ -985,7 +985,7 @@ mehrerer Dateien abgelehnt.
 
 Listen nehmen ebenfalls Dateien, Links und Text an und machen ihnen Platz, solange sie gehalten
 werden. Elemente können die Seite auch verlassen, in eine andere App oder ein anderes Fenster von
-dir: siehe [Dateien und andere Apps](https://zizigy.github.io/docs/guides/native).
+dir: siehe [Dateien und andere Apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1075,8 +1075,8 @@ makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyb
 ```
 
 Die Tasten lassen sich am Provider neu belegen. Mehr unter
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility).
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

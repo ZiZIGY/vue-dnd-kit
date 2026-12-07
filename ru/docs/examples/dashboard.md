@@ -1,10 +1,10 @@
 ---
 title: "Дашборд"
 description: "Виджеты на сетке — перемещаются за заголовки, меняют размер за углы по ячейке за раз, стоят в строках высотой по содержимому, а на узких экранах колонок меньше."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="Перетащите виджет за заголовок, измените его размер за угол, напишите что-нибудь в заметках" name="dashboard" title="Дашборд">
 
@@ -129,12 +129,12 @@ const { items } = makeSortableList(grid, {
  со стрелками меняют размер виджета по
 ячейке за раз, а скринридеры слышат его новый размер.
 
-Подробнее: [стратегии](https://zizigy.github.io/docs/guides/sortable-lists#strategies) ·
-[ручки](https://zizigy.github.io/docs/guides/sortable-lists#handles) ·
-[без оверлея](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
-[календарь на неделю](https://zizigy.github.io/docs/examples/calendar)
+Подробнее: [стратегии](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) ·
+[ручки](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) ·
+[без оверлея](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
+[календарь на неделю](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

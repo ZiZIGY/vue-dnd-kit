@@ -1,10 +1,10 @@
 ---
 title: "3.0.0-beta.2"
 description: "Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/changelog/v3-0-0-beta-2"
+canonical_url: "https://vue-dnd-kit.dev/docs/changelog/v3-0-0-beta-2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```bash
 npm i @vue-dnd-kit/core@3.0.0-beta.2
@@ -44,7 +44,7 @@ makeSortableItem(el, {
 
 Plain drop zones take files too: `makeDroppable(el, { external: { files: 'application/pdf' } })`.
 The end event says what the other app did with a drag out (`droppedOutside`). See
-[files and other apps](https://zizigy.github.io/docs/guides/native).
+[files and other apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 ## Drop targets shape the overlay
 
@@ -67,8 +67,8 @@ makeDroppable(el, {
 });
 ```
 
-See [targets that change the overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay)
-and [where the drop would go](https://zizigy.github.io/docs/guides/overlay#where-the-drop-would-go-to).
+See [targets that change the overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay)
+and [where the drop would go](https://vue-dnd-kit.dev/docs/guides/overlay#where-the-drop-would-go-to).
 
 ## Drags don't wait for landings
 
@@ -118,7 +118,7 @@ on it, and a transition from `@starting-style` lifts it as the drag picks up.
 
 When the box turns `dropping`, the transition runs back and the drop waits for it. A change
 of overlay component crossfades (`overlayTransition`). See
-[the overlay: lift, tilt, settle](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+[the overlay: lift, tilt, settle](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ## Filtered lists
 
@@ -297,4 +297,4 @@ The commits: [core-v3.0.0-beta.1...core-v3.0.0-beta.2](https://github.com/ZiZIGY
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

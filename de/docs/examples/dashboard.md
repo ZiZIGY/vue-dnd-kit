@@ -1,10 +1,10 @@
 ---
 title: "Dashboard"
 description: "Widgets auf einem Raster – an ihrer Kopfzeile verschoben, an ihrer Ecke Zelle für Zelle in der Größe geändert, in Zeilen so hoch wie ihr Inhalt, mit weniger Spalten auf schmalen Bildschirmen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="Ziehe ein Widget an seiner Kopfzeile, ändere seine Größe an seiner Ecke, tippe in die Notizen" name="dashboard" title="Dashboard">
 
@@ -129,12 +129,12 @@ aufzunehmen. Die Pfeiltasten bewegen es zwischen den anderen, <kbd value="Space"
  und
 die Pfeiltasten die Größe des Widgets Zelle für Zelle, und Screenreader hören seine neue Größe.
 
-Mehr dazu: [Strategien](https://zizigy.github.io/docs/guides/sortable-lists#strategies) ·
-[Handles](https://zizigy.github.io/docs/guides/sortable-lists#handles) ·
-[Ohne Overlay](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
-[Wochenkalender](https://zizigy.github.io/docs/examples/calendar)
+Mehr dazu: [Strategien](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) ·
+[Handles](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) ·
+[Ohne Overlay](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
+[Wochenkalender](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

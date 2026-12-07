@@ -1,10 +1,10 @@
 ---
 title: "Введение"
 description: "Vue DnD Kit — drag and drop для Vue 3. Сортируемые списки, канбан-доски, деревья, мульти-драг и зоны сброса — с анимациями и доступностью из коробки."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit — это drag and drop для Vue 3. Сортируемые списки, канбан-доски, деревья,
 мульти-драг, копирование и зоны сброса — с анимациями, поддержкой клавиатуры и озвучиванием для
@@ -211,7 +211,7 @@ const { items } = makeSortableList(listRef, { items: toRef(props.day, 'stops'), 
 
 Переходите с v2? API изменился: `useDnDProvider` стал `useDnD`, а `makeConstraintArea` и
 `makeAutoScroll` — `makeDragArea`. Сортируемые списки теперь встроены. См.
-[переход с v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+[переход с v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 </tip>
 
@@ -221,9 +221,9 @@ const { items } = makeSortableList(listRef, { items: toRef(props.day, 'stops'), 
 - Современные браузеры: Chrome и Edge 104+, Safari 15.4+, Firefox 104+.
 - Работает с SSR и Nuxt: оверлей и live-регион монтируются на клиенте.
 
-Дальше: [установите её](https://zizigy.github.io/docs/getting-started/installation), затем соберите первый список в
-[Быстром старте](https://zizigy.github.io/docs/getting-started/quick-start).
+Дальше: [установите её](https://vue-dnd-kit.dev/docs/getting-started/installation), затем соберите первый список в
+[Быстром старте](https://vue-dnd-kit.dev/docs/getting-started/quick-start).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

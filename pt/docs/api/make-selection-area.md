@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "Um retângulo de seleção que seleciona os draggables que toca — arraste um deles e a seleção inteira vai junto."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -27,7 +27,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 ```
 
 Pressionar o espaço vazio da área inicia o retângulo. Veja
-[Multi-drag e seleção](https://zizigy.github.io/docs/guides/multi-drag).
+[Multi-drag e seleção](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 <example height="27rem" hint="Desenhe um retângulo no espaço vazio, depois arraste uma forma selecionada" name="api-selection-area">
 
@@ -67,4 +67,4 @@ Pressionar o espaço vazio da área inicia o retângulo. Veja
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

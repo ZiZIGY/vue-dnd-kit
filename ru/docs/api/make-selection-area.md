@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "Рамка выделения, которая выделяет перетаскиваемые элементы, которых касается, — потащите один из них, и поедет всё выделение."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -27,7 +27,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 ```
 
 Нажатие на пустом месте области начинает рамку. См.
-[мульти-драг и выделение](https://zizigy.github.io/docs/guides/multi-drag).
+[мульти-драг и выделение](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 <example height="27rem" hint="Нарисуйте рамку на пустом месте, затем перетащите выделенную фигуру" name="api-selection-area">
 
@@ -67,4 +67,4 @@ const { isSelecting, style } = makeSelectionArea(area);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

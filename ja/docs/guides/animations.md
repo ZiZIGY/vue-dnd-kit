@@ -1,10 +1,10 @@
 ---
 title: "アニメーション"
 description: "並べ替え中はアイテムがスライドし、ドロップは枠に着地し、データの変化もアニメーションできます。それぞれを調整し、オーバーレイ・枠・リストを CSS でアニメーションしたり、motion や GSAP を使ったりできます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 自動でアニメーションするものは 3 つあります：並べ替え中にスライドするアイテム、ドロップ時に着地するオーバーレイ、そしてオンにした場合の、ドラッグ以外によるデータの変化です。どれも同じ値を、プロバイダー、またはアニメーションする対象により近い場所で受け取ります。
 
@@ -108,7 +108,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/animations"
 >
 ```
 
-リストやツリー自身の `animation` と `animateChanges` は、プロバイダーのものより優先されます。`dropAnimation` については[アイテムごと、ターゲットごと](#per-item-and-per-target)を参照してください。それ以外の動きはあなた次第です。オーバーレイ、枠、リストは [data 属性と ref](https://zizigy.github.io/docs/guides/styling) を持つ要素なので、CSS やアニメーションライブラリで動かせます。
+リストやツリー自身の `animation` と `animateChanges` は、プロバイダーのものより優先されます。`dropAnimation` については[アイテムごと、ターゲットごと](#per-item-and-per-target)を参照してください。それ以外の動きはあなた次第です。オーバーレイ、枠、リストは [data 属性と ref](https://vue-dnd-kit.dev/docs/guides/styling) を持つ要素なので、CSS やアニメーションライブラリで動かせます。
 
 ## 並べ替え
 
@@ -182,12 +182,12 @@ const toss: DropAnimation = ({ overlay, from, to, reducedMotion }) => {
 
 - ボックスは位置（`transform`）とサイズ（`width`、`height`）で着地します。中身は枠のサイズで再レイアウトされ、拡大縮小されることはありません。
 - ドロップ後にアイテムの見える枠がない場合（スクロールで見えなくなった、フォルダーやゴミ箱ゾーンにドロップされた）、`to` は `null` です。そのときデフォルトではオーバーレイをフェードアウトさせ、ドロップされたゾーン（`into`）の中へ縮めるか、その場で消します。
-- マルチドラッグでは、ほかのアイテムのクローンはそれぞれの枠に自動で着地します。`dropAnimation` が関数のときは、デフォルトのタイミングを使います。ゾーンへは 1 つずつ順に入り、ボックスはその後に入ります（[ファイルとフォルダー](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder)を参照）。
+- マルチドラッグでは、ほかのアイテムのクローンはそれぞれの枠に自動で着地します。`dropAnimation` が関数のときは、デフォルトのタイミングを使います。ゾーンへは 1 つずつ順に入り、ボックスはその後に入ります（[ファイルとフォルダー](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder)を参照）。
 - `dropAnimation` はドロップのたびに読み取られます：手札のように ref で次のドロップから切り替えられ、ref にバインドしたプロバイダーの prop でも同じです。
 - 着地中にスクロールしても、行き先がずれることはありません。ボックスは `position: fixed` なので、着地先（枠、ゾーン、なければドロップされたターゲット）に CSS の `translate` で追従し、それがアニメーションの動かす `transform` に重なります。独自のアニメーションでは、上の例のように `translate` ではなく `transform` をアニメーションしてください。
 - 次のドラッグは待ちません：新しいドラッグが実行されている間も、各ドロップはそれぞれ自分のボックスで着地します。着地中のボックスを押すと、飛んでいる途中で捕まえられ、ドラッグはその位置から続きます。ドラッグのオーバーレイが落ち着いたことは `onDragSettle` が知らせます：下のゴミ箱はそのときにふたを閉じます。
 
-オーバーレイはドラッグ中にも着地する枠のサイズを取るので（`overlayFit: 'slot'`、デフォルト）、ドロップでサイズ変更が必要になることはまれです。[オーバーレイ](https://zizigy.github.io/docs/guides/overlay#size-overlayfit)を参照してください。
+オーバーレイはドラッグ中にも着地する枠のサイズを取るので（`overlayFit: 'slot'`、デフォルト）、ドロップでサイズ変更が必要になることはまれです。[オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit)を参照してください。
 
 ### アイテムごと、ターゲットごと
 
@@ -423,8 +423,8 @@ animateChanges: { duration: 250, move: true, enter: true, leave: { duration: 150
 
 - `overlay-class` は、このプロバイダーのオーバーレイコンテンツにクラスを付けます：現在のドラッグのものと、まだ着地中のものです。Tailwind でも使えます（`starting:` が `@starting-style` を書き出します）。
 - トランジションには開始点が必要ですが、ボックスは最初から `dragging` の状態で現れます：`@starting-style` が持ち上げの「前」を与えます。ボックスが `dropping` になるとトランジションが逆向きに再生され、ドロップはその終了を待ちます。
-- 中身もそれ自身のコンポーネントの中で同じようにアニメーションできます：[ボード](https://zizigy.github.io/docs/examples/board)では、手に持ったカードとカラムが持ち上げられると傾きます（`[data-dnd-overlay='dragging'] .column` と `@starting-style`）。キーフレームも使えます：状態の開始から再生されます。
-- **オーバーレイコンポーネント**は `status` を prop として受け取るので、そのトランジションは `status` に追従できます。[プロバイダーのスロットのデモ](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot)のメモは、`status` が `'dropping'` になると `transition: rotate 0.25s` でまっすぐに戻ります。
+- 中身もそれ自身のコンポーネントの中で同じようにアニメーションできます：[ボード](https://vue-dnd-kit.dev/docs/examples/board)では、手に持ったカードとカラムが持ち上げられると傾きます（`[data-dnd-overlay='dragging'] .column` と `@starting-style`）。キーフレームも使えます：状態の開始から再生されます。
+- **オーバーレイコンポーネント**は `status` を prop として受け取るので、そのトランジションは `status` に追従できます。[プロバイダーのスロットのデモ](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot)のメモは、`status` が `'dropping'` になると `transition: rotate 0.25s` でまっすぐに戻ります。
 - ボックス自体（`[data-dnd-overlay]`）には触れないでください：トランジションを付けるとポインターから遅れますし、その `transform` とサイズはライブラリが書き込みます。
 
 ## 枠とリスト
@@ -611,7 +611,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-オプションの完全な型は[アニメーション](https://zizigy.github.io/docs/api/animations)にあります。
+オプションの完全な型は[アニメーション](https://vue-dnd-kit.dev/docs/api/animations)にあります。
 
 ## モーションの軽減
 
@@ -621,8 +621,8 @@ CSS はあなた自身が対処してください。このページのデモの�
 
 ## ライブラリによらないレイアウトの変化
 
-ドラッグ中にほかの何かが行を動かすとき——仮想化ライブラリの再測定、画像の読み込み——変化が描画される直前にリストの `captureLayout()` を呼んでください。現在の位置で行を測定し、次の描画の後で新しい位置へアニメーションします。ドラッグ中でなければ何もしません。[仮想リスト](https://zizigy.github.io/docs/guides/virtual-lists)を参照してください。
+ドラッグ中にほかの何かが行を動かすとき——仮想化ライブラリの再測定、画像の読み込み——変化が描画される直前にリストの `captureLayout()` を呼んでください。現在の位置で行を測定し、次の描画の後で新しい位置へアニメーションします。ドラッグ中でなければ何もしません。[仮想リスト](https://vue-dnd-kit.dev/docs/guides/virtual-lists)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Modificadores e colisão"
 description: "Funções que mudam para onde vai o item arrastado, e as que escolhem o alvo sob ele."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/modifiers"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/modifiers"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="35rem" hint="Ligue ou desligue modificadores, depois arraste a ficha verde" name="api-modifiers">
 
@@ -24,7 +24,7 @@ makeDragArea(board, { modifiers: [snapToGrid({ x: 24, y: 24, smooth: true })] })
 Um modificador recebe o deslocamento do arraste e retorna um novo. Eles rodam em ordem: os
 `modifiers` do provider, os de uma área de arraste, os do próprio draggable (ou da lista dele),
 depois os limites da área (`restrictToArea`), e a trava de `axis` por último. Veja
-[Eixos, limites e grades](https://zizigy.github.io/docs/guides/constraints).
+[Eixos, limites e grades](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 <api-signature names="restrictToVerticalAxis, restrictToHorizontalAxis, restrictToWindowEdges, restrictToParent, restrictToElement, restrictToFirstScrollableAncestor, snapToGrid, snapCenterToCursor">
 
@@ -88,4 +88,4 @@ O `collision` do provider escolhe o alvo; o melhor candidato vem primeiro.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "ファイルマネージャー"
 description: "クラウドドライブ。グリッド表示とリスト表示、範囲選択、どこでもドロップを受け入れホバーで開くフォルダー、Alt でコピー、Undo 付きのゴミ箱、そしてデスクトップからドロップされるファイル。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="ファイルを枠で囲み、フォルダーにドロップしてみましょう。Alt でコピーです" name="file-manager" title="ファイルマネージャー">
 
@@ -166,8 +166,8 @@ const dragover = (event: DragEvent) => {
 - `ContextMenu.vue`（右クリック、Shift+F10、または「⋯」ボタン）は、選択中のもの、または開いているフォルダーに対して動作します：その場で名前を変更、複製、お気に入りに追加、ゴミ箱へ移動、ゴミ箱を空にする。
 - 展開するとウィンドウがステージいっぱいに広がり、ファイルの隣に情報ペインが開きます。スマートフォンではサイドバーはドロワーになり、タップでフォルダーを開き、長押しでファイルを持ち上げます。
 
-さらに読む：[マルチドラッグと選択](https://zizigy.github.io/docs/guides/multi-drag) · [並べ替え可能なアイテムへのドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) · [`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [データの変化：`animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[マルチドラッグと選択](https://vue-dnd-kit.dev/docs/guides/multi-drag) · [並べ替え可能なアイテムへのドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) · [`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [データの変化：`animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

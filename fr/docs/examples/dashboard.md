@@ -1,10 +1,10 @@
 ---
 title: "Tableau de bord"
 description: "Des widgets sur une grille — déplacés par leur en-tête, redimensionnés par leur coin une cellule à la fois, dans des lignes aussi hautes que leur contenu, avec moins de colonnes sur les écrans étroits."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="Faites glisser un widget par son en-tête, redimensionnez-le par son coin, écrivez dans les notes" name="dashboard" title="Tableau de bord">
 
@@ -129,12 +129,12 @@ remet à sa place. L'en-tête ayant le focus, <kbd value="Shift">
  et les flèches redimensionnent le
 widget une cellule à la fois, et les lecteurs d'écran entendent sa nouvelle taille.
 
-En savoir plus : [Stratégies](https://zizigy.github.io/docs/guides/sortable-lists#strategies) ·
-[Poignées](https://zizigy.github.io/docs/guides/sortable-lists#handles) ·
-[Sans overlay](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
-[Calendrier de la semaine](https://zizigy.github.io/docs/examples/calendar)
+En savoir plus : [Stratégies](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) ·
+[Poignées](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) ·
+[Sans overlay](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
+[Calendrier de la semaine](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

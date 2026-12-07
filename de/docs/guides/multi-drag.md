@@ -1,10 +1,10 @@
 ---
 title: "Multi-Drag und Auswahl"
 description: "Wähle mehrere Elemente per Klick oder Auswahlrahmen aus und ziehe sie gemeinsam – als Block, mit Lücken oder im Overlay gestapelt –, nimm beim Drop nur einige davon an und zeige sie in einem eigenen Overlay."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Wähle ein paar Dateien aus und ziehe dann eine davon: Die anderen kommen mit. Schalte `multiple`
 um, um zu sehen, was sie unterwegs tun, und das Layout, um das Overlay eines Rasters zu sehen.
@@ -544,7 +544,7 @@ Listen so, wie der teilweise Drop sie hinterlässt.
 - Solange der Drop wartet, zeigen die Listen jeden gezogenen Post weiter dort, wo er landen
 würde: Die Antwort entscheidet. Für eine Regel, die keine Frage braucht, entscheidet
 `group.put` schon beim Darüberziehen (siehe [Gemischte Typen](#mixed-types) unten). Mehr
-unter [Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions).
+unter [Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ### Ein Limit
 
@@ -600,8 +600,8 @@ makeSortableList(gallery, {
 ```
 
 Einfache Drop-Ziele nehmen ebenfalls `acceptMode`. Siehe
-[Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists#limits) und
-[Drag and Drop](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+[Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits) und
+[Drag and Drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ## Ein eigenes Overlay für mehrere Elemente
 
@@ -667,7 +667,7 @@ makeDroppable(archive, {
 
 Um stattdessen die echten Elemente anzuordnen, rendere ihre Klone mit `DragPreview`, wie es der
 [Desktop](#moving-them-as-they-lie) oben tut; der
-[Overlay-Leitfaden](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) fächert einen
+[Overlay-Leitfaden](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) fächert einen
 Bücherstapel auf. Klone werden beim Aufnehmen für das gegriffene Element und die anderen daneben
 in Drop-Reihenfolge angelegt, so viele wie `overlayPreviews`; für jedes andere Element rendert
 `DragPreview` seinen Standard-Slot. Beim Drop landet jede Vorschau auf ihrem eigenen Element.
@@ -676,8 +676,8 @@ in Drop-Reihenfolge angelegt, so viele wie `overlayPreviews`; für jedes andere 
 
 In einem Baum bewegen sich die ausgewählten Knoten als ein Block, jeder mit seinem Teilbaum, in
 Dokumentreihenfolge. Ein ausgewählter Knoten innerhalb eines anderen ausgewählten fährt im
-Teilbaum seines Elternknotens mit. Siehe [Bäume](https://zizigy.github.io/docs/guides/trees).
+Teilbaum seines Elternknotens mit. Siehe [Bäume](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

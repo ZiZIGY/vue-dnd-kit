@@ -1,10 +1,10 @@
 ---
 title: "动画"
 description: "排序时项会滑动，放置时落到自己的位置上，数据变化也可以有动画。逐个调整它们，用 CSS 为浮层、空位和列表添加动画，或者引入 motion 或 GSAP。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 有三样东西会自动产生动画：排序时滑动的项、放置时落位的浮层，以及开启后的、非拖拽引起的数据变化。它们都接受相同的值，可以设置在 provider 上，或更靠近它所动画的对象的地方：
 
@@ -108,7 +108,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/animations"
 >
 ```
 
-列表或树自己的 `animation` 和 `animateChanges` 优先于 provider 的；`dropAnimation` 见[按项和按目标](#per-item-and-per-target)。其余的动效由你决定：浮层、空位和列表都是带有 [data 属性和 ref](https://zizigy.github.io/docs/guides/styling) 的元素，可以用 CSS 或动画库让它们动起来。
+列表或树自己的 `animation` 和 `animateChanges` 优先于 provider 的；`dropAnimation` 见[按项和按目标](#per-item-and-per-target)。其余的动效由你决定：浮层、空位和列表都是带有 [data 属性和 ref](https://vue-dnd-kit.dev/docs/guides/styling) 的元素，可以用 CSS 或动画库让它们动起来。
 
 ## 排序
 
@@ -182,12 +182,12 @@ const toss: DropAnimation = ({ overlay, from, to, reducedMotion }) => {
 
 - 盒子以它的位置（`transform`）和尺寸（`width`、`height`）落位：内容按位置的尺寸重新布局，永远不会被缩放。
 - 如果放置后项没有可见的位置（被滚出视野，或被放进文件夹或回收区），`to` 为 `null`。此时默认动画会让浮层淡出，缩小进它被放入的区域（`into`），或在原地淡出。
-- 在多项拖拽中，其他项的克隆会自行落到各自的位置上；`dropAnimation` 是函数时，它们使用默认时间。放进区域时，它们一个接一个进去，盒子在它们之后进去（见[文件和文件夹](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder)）。
+- 在多项拖拽中，其他项的克隆会自行落到各自的位置上；`dropAnimation` 是函数时，它们使用默认时间。放进区域时，它们一个接一个进去，盒子在它们之后进去（见[文件和文件夹](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder)）。
 - `dropAnimation` 在每次放置时读取：用 ref 就能为下一次放置切换它，就像那手牌那样；绑定到 ref 的 provider prop 也可以。
 - 落位时滚动页面不会让它跑偏。盒子是 `position: fixed`，所以它通过自己的 CSS `translate` 跟随它要落到的东西（位置、区域，否则是它被放下时所在的目标），叠加在动画移动的 `transform` 之上。在你自己的动画里，像上面那样为 `transform` 添加动画，而不是 `translate`。
 - 下一次拖拽不会等待：每次放置都在自己的盒子里落位，同时新的拖拽照常进行。在正在落位的盒子上按下，就能在半空中接住它，拖拽从它所在的位置继续。`onDragSettle` 告诉你一次拖拽的浮层何时落定：下面的垃圾桶就在那时合上盖子。
 
-拖拽时，浮层还会取它将落入的位置的尺寸（`overlayFit: 'slot'`，默认值），所以放置很少需要改变尺寸。见[浮层](https://zizigy.github.io/docs/guides/overlay#size-overlayfit)。
+拖拽时，浮层还会取它将落入的位置的尺寸（`overlayFit: 'slot'`，默认值），所以放置很少需要改变尺寸。见[浮层](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit)。
 
 ### 按项和按目标
 
@@ -423,8 +423,8 @@ animateChanges: { duration: 250, move: true, enter: true, leave: { duration: 150
 
 - `overlay-class` 把你的类加到这个 provider 的浮层内容上：当前拖拽的，以及仍在落位的。Tailwind 也可以用（`starting:` 写出的就是 `@starting-style`）。
 - 过渡需要一个起点，而盒子出现时就已经是 `dragging`：`@starting-style` 为抬起提供了“之前”的状态。盒子变为 `dropping` 时，过渡反向运行，放置会等它结束。
-- 内容本身也以同样的方式添加动画，在它自己的组件中：[看板](https://zizigy.github.io/docs/examples/board)中手里的卡片和它的列在被拿起时会倾斜（`[data-dnd-overlay='dragging'] .column` 配合 `@starting-style`）。关键帧也可以：它们从状态开始时播放。
-- **浮层组件**以 prop 的形式获得 `status`：它的过渡可以跟随它。[provider 插槽演示](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot)中的便签在 `status` 变为 `'dropping'` 时，通过 `transition: rotate 0.25s` 摆正。
+- 内容本身也以同样的方式添加动画，在它自己的组件中：[看板](https://vue-dnd-kit.dev/docs/examples/board)中手里的卡片和它的列在被拿起时会倾斜（`[data-dnd-overlay='dragging'] .column` 配合 `@starting-style`）。关键帧也可以：它们从状态开始时播放。
+- **浮层组件**以 prop 的形式获得 `status`：它的过渡可以跟随它。[provider 插槽演示](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot)中的便签在 `status` 变为 `'dropping'` 时，通过 `transition: rotate 0.25s` 摆正。
 - 不要动盒子本身（`[data-dnd-overlay]`）：给它加过渡会让它落后于指针，而且它的 `transform` 和尺寸由库来写入。
 
 ## 空位与列表
@@ -611,7 +611,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-完整的选项类型见[动画](https://zizigy.github.io/docs/api/animations)。
+完整的选项类型见[动画](https://vue-dnd-kit.dev/docs/api/animations)。
 
 ## 减少动态效果
 
@@ -621,8 +621,8 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 
 ## 不是由库引起的布局变化
 
-当拖拽期间有别的东西移动了行——虚拟化器重新测量、图片加载完成——在变化渲染之前调用列表的 `captureLayout()`。它在行当前的位置测量它们，并在下一次渲染后以动画把它们移到新位置。在拖拽之外它什么都不做。见[虚拟列表](https://zizigy.github.io/docs/guides/virtual-lists)。
+当拖拽期间有别的东西移动了行——虚拟化器重新测量、图片加载完成——在变化渲染之前调用列表的 `captureLayout()`。它在行当前的位置测量它们，并在下一次渲染后以动画把它们移到新位置。在拖拽之外它什么都不做。见[虚拟列表](https://vue-dnd-kit.dev/docs/guides/virtual-lists)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

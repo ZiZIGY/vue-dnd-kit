@@ -1,16 +1,16 @@
 ---
 title: "Анимации"
 description: "Опции и хуки анимаций — сортировка, бросок и изменения, сделанные не драгом."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/animations"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `animation` провайдера (перемещения раскладки при сортировке), `dropAnimation` (приземление
 оверлея) и `animateChanges` (изменения данных, сделанные не драгом) принимают `false`, опции или
 вашу собственную функцию — для GSAP или motion. Списки и деревья могут переопределять `animation` и
 `animateChanges`; перетаскиваемые элементы, сортируемые элементы и списки могут задавать
-собственную `dropAnimation`, а цели — `overDropAnimation`. См. [анимации](https://zizigy.github.io/docs/guides/animations).
+собственную `dropAnimation`, а цели — `overDropAnimation`. См. [анимации](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ```vue
 <DnDProvider :animation="{ duration: 180, easing: 'ease-out' }" :drop-animation="false" />
@@ -101,4 +101,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/animations"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

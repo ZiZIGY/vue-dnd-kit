@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "选中它所碰到的可拖拽元素的选框——拖动其中一个，整个选中集合就会一起移动。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -26,7 +26,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 </template>
 ```
 
-在区域的空白处按下会开始画选框。参见[多项拖拽与选择](https://zizigy.github.io/docs/guides/multi-drag)。
+在区域的空白处按下会开始画选框。参见[多项拖拽与选择](https://vue-dnd-kit.dev/docs/guides/multi-drag)。
 
 <example height="27rem" hint="在空白处画框，然后拖动一个选中的形状" name="api-selection-area">
 
@@ -66,4 +66,4 @@ const { isSelecting, style } = makeSelectionArea(area);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

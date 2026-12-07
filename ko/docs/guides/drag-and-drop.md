@@ -1,10 +1,10 @@
 ---
 title: "드래그 앤 드롭"
 description: "makeDraggable로 자유롭게 드래그하고 makeDroppable로 드롭 대상을 만듭니다. 어떤 드래그는 받고 어떤 드래그는 거부하는 타입별 대상, 평면도, 휴지통, 리스트 안의 폴더, 리스트가 받아들이는 일반 항목까지."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 정렬 가능한 리스트가 아닌 모든 것에는 `makeDraggable`과 `makeDroppable`을 쓰세요. 분리수거함에
 넣는 쓰레기, 평면도 위의 가구, 폴더로 옮기는 파일, 휴지통, 체스판 같은 것입니다.
@@ -298,7 +298,7 @@ ref를 넘기면 항상 최신 값이 유지됩니다.
 </table>
 
 버튼, 입력 필드 등 상호작용하는 자식 요소는 포인터 드래그를 시작하지 않으므로, draggable 안에서도
-그대로 동작합니다. 모든 옵션은 [makeDraggable API](https://zizigy.github.io/docs/api/make-draggable)에 있습니다.
+그대로 동작합니다. 모든 옵션은 [makeDraggable API](https://vue-dnd-kit.dev/docs/api/make-draggable)에 있습니다.
 
 ## 드롭 대상
 
@@ -393,7 +393,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isAccepting` 없이 `isOver`만 참이면 드래그가 자신을 거부하는 대상 위에 있다는 뜻입니다. 위의
 수거함처럼 이를 표시하세요. 그곳에 드롭하면 취소되고 항목은 원래 자리로 돌아갑니다. 항목을 받을 수
 없는 수거함은 항목이 이동하는 동안 흐려집니다. 다른 표현 방법은
-[스타일링](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no)에 있습니다.
+[스타일링](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no)에 있습니다.
 
 <table>
 <thead>
@@ -604,7 +604,7 @@ draggable의 `type`을 대상의 `accept`와 비교합니다.
 
 여러 항목을 한 번에 드래그할 때 `acceptMode`는 몇 개가 맞아야 하는지 정합니다. `'all'`(기본값)
 또는 `'some'`입니다. `'some'`이면 `onBeforeDrop`에서 남길 id를 반환하세요. 나머지는 원래 자리로
-돌아갑니다. [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)를 참고하세요.
+돌아갑니다. [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)를 참고하세요.
 
 ## 드롭
 
@@ -758,8 +758,8 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 
 `active.ids`에는 드래그 중인 모든 id가 들어 있으며, 집은 항목이 처음입니다. 순서는
 `onBeforeDrop`(결정), `onDrop`(적용), 그다음 프로바이더의 `drag-end`입니다. 페이지의 모든 드래그를
-한곳에서 들으려면 `useDnDMonitor`를 쓰세요([프로바이더](https://zizigy.github.io/docs/guides/provider) 참고). 드롭 전에
-확인을 묻거나, 드래그를 계속하거나, 일부 항목만 받으려면 [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)를
+한곳에서 들으려면 `useDnDMonitor`를 쓰세요([프로바이더](https://vue-dnd-kit.dev/docs/guides/provider) 참고). 드롭 전에
+확인을 묻거나, 드래그를 계속하거나, 일부 항목만 받으려면 [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)를
 참고하세요.
 
 ## 놓은 자리에 그대로 두기
@@ -799,7 +799,7 @@ makeDroppable(room, {
 <tip>
 
 위치를 `active.rect`와 `delta`로 계산하지 마세요. 그러면 대상의 테두리와 스크롤이 빠집니다. 이런
-보드를 위한 그리드, 경계, 축 고정은 [제약](https://zizigy.github.io/docs/guides/constraints)에 있습니다.
+보드를 위한 그리드, 경계, 축 고정은 [제약](https://vue-dnd-kit.dev/docs/guides/constraints)에 있습니다.
 
 </tip>
 
@@ -831,7 +831,7 @@ const style = computed(() => ({
 - 요소는 자기 컨테이너 안에서 움직입니다. `overflow: hidden`인 부모가 요소를 자르고, 쌓임 맥락이
 무엇 위를 지나갈지 결정합니다. 오버레이에는 두 문제 모두 없습니다.
 
-복사본 대신 커스텀 미리보기를 쓰려면 [오버레이](https://zizigy.github.io/docs/guides/overlay)를 참고하세요.
+복사본 대신 커스텀 미리보기를 쓰려면 [오버레이](https://vue-dnd-kit.dev/docs/guides/overlay)를 참고하세요.
 
 ## 휴지통 영역
 
@@ -860,7 +860,7 @@ makeDroppable(trashZone, { id: 'trash', onDrop: triage('deleted') });
 리스트가 들어 있습니다.
 - 항목이 더 이상 어디에도 표시되지 않으므로 오버레이는 영역 안으로 줄어들며 사라집니다.
 - 리스트는 모든 대상 밖에 드롭된 것을 제거할 수도 있습니다.
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside)를 참고하세요.
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside)를 참고하세요.
 
 <note>
 
@@ -911,7 +911,7 @@ const { isOver } = makeDroppable(el, {
 밀리지 않습니다. 이때 그 자리에는 `data-dnd-placeholder="into"`가 붙습니다. 드롭은 그 자리로 가지
 않으므로, 원하면 숨기세요(`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-[파일 관리자](https://zizigy.github.io/docs/examples/file-manager)는 중첩된 폴더가 있는 그리드에서 같은 일을 합니다.
+[파일 관리자](https://vue-dnd-kit.dev/docs/examples/file-manager)는 중첩된 폴더가 있는 그리드에서 같은 일을 합니다.
 
 ## 일반 draggable을 리스트로
 
@@ -969,7 +969,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 파일을 드래그할 때 거부됩니다.
 
 리스트도 파일, 링크, 텍스트를 받으며, 드래그하는 동안 그것들을 위한 자리를 만듭니다. 항목은 페이지를
-떠나 다른 앱이나 여러분 앱의 다른 창으로 갈 수도 있습니다. [파일과 다른 앱](https://zizigy.github.io/docs/guides/native)을
+떠나 다른 앱이나 여러분 앱의 다른 창으로 갈 수도 있습니다. [파일과 다른 앱](https://vue-dnd-kit.dev/docs/guides/native)을
 참고하세요.
 
 <tip>
@@ -1058,9 +1058,9 @@ const { isOver, isAccepting } = makeDroppable(el, {
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-키는 프로바이더에서 다시 지정할 수 있습니다. 자세한 내용은 [접근성](https://zizigy.github.io/docs/guides/accessibility)에
+키는 프로바이더에서 다시 지정할 수 있습니다. 자세한 내용은 [접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)에
 있습니다.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Achsen, Grenzen und Raster"
 description: "Sperre Drags auf eine Achse, halte sie in einer Box, lass sie an einem Raster oder an eigenen Hilfslinien einrasten – für ein Element, eine Liste oder einen ganzen Teil der Seite."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Ein Drag lässt sich auf einer Achse halten, in einer Box halten, an einem Raster einrasten oder
 durch eine eigene Regel beugen. Die Regeln sind **Modifier**: Sie passen in jedem Frame den
@@ -457,7 +457,7 @@ brauchen kann:
 
 Modifier laufen in jedem Frame: Halte sie schnell und frei von Seiteneffekten. Die Hilfslinien
 oben werden aus dem `delta` des Drags im `onDragMove` eines Monitors gezeichnet, das der Versatz
-nach allen Modifiern ist. Typen unter [Modifier](https://zizigy.github.io/docs/api/modifiers).
+nach allen Modifiern ist. Typen unter [Modifier](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## Die Reihenfolge
 
@@ -643,7 +643,7 @@ Feed einen eigenen Bereich.
 Jede Option nimmt einen Wert, ein Ref oder einen Getter, gelesen, wenn ein Drücken oder ein Drag
 startet. Der Bereich gibt `isDragging` zurück (ein Drag, der hier gestartet ist, läuft, wie der
 leuchtende Rahmen oben zeigt) und `isAutoScrolling` (Auto-Scroll bewegt seinen Container).
-Vollständige Referenz: [makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+Vollständige Referenz: [makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### Wie Bereiche zusammenspielen
 
@@ -659,7 +659,7 @@ Ausnahme und wird vererbt: Ein abgeschalteter Bereich schaltet auch die Bereiche
 Warum kein zweiter `DnDProvider` um das Board? Provider sind unabhängig: Ein Drag wechselt nie von
 einem zum anderen, die Elemente des Boards könnten es also nie verlassen. Verschachtle einen
 Provider nur, wenn ein Teil der Seite eigene providerweite Einstellungen braucht und seine
-Elemente darin bleiben. Siehe [Der Provider](https://zizigy.github.io/docs/guides/provider).
+Elemente darin bleiben. Siehe [Der Provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -683,8 +683,8 @@ useDnDMonitor({
 });
 ```
 
-Mehr zu freiem Ziehen und Drop-Zielen unter [Drag and Drop](https://zizigy.github.io/docs/guides/drag-and-drop).
+Mehr zu freiem Ziehen und Drop-Zielen unter [Drag and Drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

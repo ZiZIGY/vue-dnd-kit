@@ -1,10 +1,10 @@
 ---
 title: "파일 관리자"
 description: "클라우드 드라이브. 그리드 보기와 목록 보기, 선택 사각형, 어디서나 드롭을 받고 위에 머물면 열리는 폴더, Alt로 복사, 실행 취소가 있는 휴지통, 그리고 데스크톱에서 드롭하는 파일."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="파일을 사각형으로 둘러싸서 폴더에 놓으세요. Alt를 누르면 복사합니다" name="file-manager" title="파일 관리자">
 
@@ -206,12 +206,12 @@ const dragover = (event: DragEvent) => {
 - 펼치면 창이 스테이지를 채우고, 파일 옆에 정보 창이 열립니다. 휴대폰에서는 사이드바가 서랍이
 되며, 탭하면 폴더가 열리고 길게 누르면 파일을 집습니다.
 
-더 읽어 보기: [멀티 드래그와 선택](https://zizigy.github.io/docs/guides/multi-drag) ·
-[정렬 가능한 항목 안으로 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
-[`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[데이터 변경: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [멀티 드래그와 선택](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[정렬 가능한 항목 안으로 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
+[`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[데이터 변경: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

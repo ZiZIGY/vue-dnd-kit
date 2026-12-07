@@ -1,10 +1,10 @@
 ---
 title: "デザインキャンバス"
 description: "Figma 風のエディター。ズームできるキャンバス上のフレームとレイヤー、スマートガイド、範囲選択、Alt で複製、そしてデザインのツリーそのものであるレイヤーパネル。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="レイヤーをもう一方のフレームへドラッグしてみましょう。枠を描いたり Shift クリックしたり、Alt を押してコピーをドロップしたりできます" name="design-canvas" title="デザインキャンバス">
 
@@ -136,8 +136,8 @@ makeSortableTree(tree, {
 
 Tab でレイヤーに移り（そのレイヤーが選択されます）、:kbd{value="Enter"} で持ち上げ、矢印キーで 10 ピクセル（:kbd{value="Shift"} で 40）動かし、:kbd{value="Enter"} でその下のフレームにドロップします。ドラッグしていないときは、矢印キーで選択を 1 ピクセルずつ動かします。ツールも同じように持ち上げ、その矢印キーはキャンバスとフレームの間をジャンプします（`keyboardMode: 'droppables'`）。そのほかのショートカットは、何も選択されていないときに Design パネルに一覧があります。
 
-さらに読む：[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [独自のモディファイア](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) · [ページの一部に対するルール](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) · [範囲選択](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) · [ツリー](https://zizigy.github.io/docs/guides/trees)
+さらに読む：[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [独自のモディファイア](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) · [ページの一部に対するルール](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) · [範囲選択](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) · [ツリー](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

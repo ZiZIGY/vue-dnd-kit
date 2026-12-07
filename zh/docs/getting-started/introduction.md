@@ -1,10 +1,10 @@
 ---
 title: "简介"
 description: "Vue DnD Kit 是为 Vue 3 打造的拖放库——可排序列表、看板、树、多项拖拽和放置区，开箱即带动画与无障碍支持。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit 是为 Vue 3 打造的拖放库。可排序列表、看板、树、多项拖拽、复制和放置区——开箱即带动画、支持键盘并向屏幕阅读器播报，全部使用你自己的标记。
 
@@ -180,7 +180,7 @@ const { items } = makeSortableList(listRef, { items: toRef(props.day, 'stops'), 
 
 <tip>
 
-从 v2 迁移过来？API 有变化：`useDnDProvider` 变成了 `useDnD`，`makeConstraintArea` 和 `makeAutoScroll` 合并成了 `makeDragArea`。可排序列表现在是内置的。参见[从 v2 迁移](https://zizigy.github.io/docs/getting-started/migrating-from-v2)。
+从 v2 迁移过来？API 有变化：`useDnDProvider` 变成了 `useDnD`，`makeConstraintArea` 和 `makeAutoScroll` 合并成了 `makeDragArea`。可排序列表现在是内置的。参见[从 v2 迁移](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2)。
 
 </tip>
 
@@ -190,8 +190,8 @@ const { items } = makeSortableList(listRef, { items: toRef(props.day, 'stops'), 
 - 现代浏览器：Chrome 和 Edge 104+、Safari 15.4+、Firefox 104+。
 - 支持 SSR 和 Nuxt：浮层和实时区域只在客户端挂载。
 
-下一步：[安装它](https://zizigy.github.io/docs/getting-started/installation)，然后在[快速上手](https://zizigy.github.io/docs/getting-started/quick-start)中构建第一个列表。
+下一步：[安装它](https://vue-dnd-kit.dev/docs/getting-started/installation)，然后在[快速上手](https://vue-dnd-kit.dev/docs/getting-started/quick-start)中构建第一个列表。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

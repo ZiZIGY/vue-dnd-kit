@@ -1,10 +1,10 @@
 ---
 title: "makeSortableList"
 description: "Macht einen Container zu einer sortierbaren Liste – ein Entwurf, der sich während des Ziehens neu ordnet und beim Drop zurückgeschrieben wird."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/make-sortable-list"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/make-sortable-list"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableList">
 
@@ -17,8 +17,8 @@ const list = useTemplateRef<HTMLElement>('list');
 const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 ```
 
-Ihre Zeilen rufen [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) auf. Siehe
-[Sortierbare Listen](https://zizigy.github.io/docs/guides/sortable-lists) und [Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists).
+Ihre Zeilen rufen [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) auf. Siehe
+[Sortierbare Listen](https://vue-dnd-kit.dev/docs/guides/sortable-lists) und [Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 <example height="34rem" hint="Schalte die Optionen um, dann ziehe eine Kachel" name="sortable-options">
 
@@ -116,4 +116,4 @@ Was `indicator` im Modus `placeholder: 'indicator'` enthält.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

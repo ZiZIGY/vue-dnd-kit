@@ -1,10 +1,10 @@
 ---
 title: "Installation"
 description: "Add the core package to a Vue or Nuxt project, plus the optional packages for programmatic drags and the DevTools."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/getting-started/installation"
+canonical_url: "https://vue-dnd-kit.dev/docs/getting-started/installation"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## The core
 
@@ -111,4 +111,4 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "从 v2 迁移"
 description: "把 v2 应用迁移到 v3——改了什么以及为什么、升级步骤、每个 v2 API 到 v3 替代项的对照、常见场景的前后代码，以及容易踩的坑。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 是对 v2 的重写。模型保持不变：一个 provider，加上在你自己的元素上调用的组合式函数。但大多数名称和选项都变了，排序移进了库里，你为每个列表写的放置处理函数也不再需要。本页把 v2 的每个部分对应到 v3，然后展示常见场景的前后对比。
 
@@ -623,7 +623,7 @@ bun add @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-在 v2 中没有对应项的新 props：`activation`、`modifiers`、`sensors`、`animation`、`dropAnimation`、`animateChanges`、`haptics`、`copyModifier`、`overlayFit`、`overlayClass`、`overlayTransition`、`overlayPreviews`、`announcements`、`screenReaderInstructions` 和 `defaultStyles`。provider 还会触发 `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume` 和 `drag-settle`。它们全都在 [provider 指南](https://zizigy.github.io/docs/guides/provider)中。
+在 v2 中没有对应项的新 props：`activation`、`modifiers`、`sensors`、`animation`、`dropAnimation`、`animateChanges`、`haptics`、`copyModifier`、`overlayFit`、`overlayClass`、`overlayTransition`、`overlayPreviews`、`announcements`、`screenReaderInstructions` 和 `defaultStyles`。provider 还会触发 `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume` 和 `drag-settle`。它们全都在 [provider 指南](https://vue-dnd-kit.dev/docs/guides/provider)中。
 
 ### 读取状态：`useDnD`
 
@@ -981,7 +981,7 @@ bun add @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-事件移到了 `useDnDMonitor`：见[事件与放置决定](#events-and-drop-decisions)。完整结构见 [useDnD API](https://zizigy.github.io/docs/api/use-dnd)。
+事件移到了 `useDnDMonitor`：见[事件与放置决定](#events-and-drop-decisions)。完整结构见 [useDnD API](https://vue-dnd-kit.dev/docs/api/use-dnd)。
 
 ### `makeDraggable`
 
@@ -2361,7 +2361,7 @@ bun add @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-前后代码见[下文](#a-sortable-list)。关于列表的一切都在[可排序列表](https://zizigy.github.io/docs/guides/sortable-lists)和[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists)中。
+前后代码见[下文](#a-sortable-list)。关于列表的一切都在[可排序列表](https://vue-dnd-kit.dev/docs/guides/sortable-lists)和[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists)中。
 
 ### 分组
 
@@ -2529,7 +2529,7 @@ v2 用一个 `groups` 选项处理所有情况。v3 把它拆成两个：
 </tbody>
 </table>
 
-没有 `group` 的列表自成一组，不与任何其他列表交换项。在 v2 中，没有 groups 的放置区接受一切。见[目标接收哪些拖拽](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)。
+没有 `group` 的列表自成一组，不与任何其他列表交换项。在 v2 中，没有 groups 的放置区接受一切。见[目标接收哪些拖拽](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)。
 
 ### 浮层
 
@@ -2867,7 +2867,7 @@ v2 用一个 `groups` 选项处理所有情况。v3 把它拆成两个：
 </tbody>
 </table>
 
-更多内容见[浮层指南](https://zizigy.github.io/docs/guides/overlay)。
+更多内容见[浮层指南](https://vue-dnd-kit.dev/docs/guides/overlay)。
 
 ### 选择与多项拖拽
 
@@ -3103,7 +3103,7 @@ v2 用一个 `groups` 选项处理所有情况。v3 把它拆成两个：
 </tbody>
 </table>
 
-更多内容见[多项拖拽与选择](https://zizigy.github.io/docs/guides/multi-drag)。
+更多内容见[多项拖拽与选择](https://vue-dnd-kit.dev/docs/guides/multi-drag)。
 
 ### 轴、边界与吸附
 
@@ -3247,7 +3247,7 @@ v2 用一个 `groups` 选项处理所有情况。v3 把它拆成两个：
 </tbody>
 </table>
 
-更多内容见[轴、边界与网格](https://zizigy.github.io/docs/guides/constraints)。
+更多内容见[轴、边界与网格](https://vue-dnd-kit.dev/docs/guides/constraints)。
 
 ### 自动滚动
 
@@ -3559,7 +3559,7 @@ v2 用一个 `groups` 选项处理所有情况。v3 把它拆成两个：
 </tbody>
 </table>
 
-更多内容见[无障碍](https://zizigy.github.io/docs/guides/accessibility)。
+更多内容见[无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)。
 
 ### 事件与放置决定
 
@@ -3929,7 +3929,7 @@ v2 的 `onDrop` 可以返回一个值或一个值的 promise 来决定放置。�
 </tbody>
 </table>
 
-监听器先回答，然后是目标。接着目标的 `onDrop` 运行，列表写入它的新数组，随后是 `onDragEnd`。更多内容见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions)和[事件 API](https://zizigy.github.io/docs/api/events)。
+监听器先回答，然后是目标。接着目标的 `onDrop` 运行，列表写入它的新数组，随后是 `onDragEnd`。更多内容见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions)和[事件 API](https://vue-dnd-kit.dev/docs/api/events)。
 
 ### 类型
 
@@ -4427,7 +4427,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-`nuxt.config.ts` 中的 `modules: ['@vue-dnd-kit/nuxt']` 保持不变。见[安装](https://zizigy.github.io/docs/getting-started/installation#nuxt)。
+`nuxt.config.ts` 中的 `modules: ['@vue-dnd-kit/nuxt']` 保持不变。见[安装](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)。
 
 ## 前后对比
 
@@ -4696,7 +4696,7 @@ makeSortableList(el, {
 });
 ```
 
-对于 Pinia store 或其他你不直接写入的状态，把 `items` 写成 getter，在 `onDrop` 中调用 `e.preventDefault()` 并应用 `e.result`：见[受控列表](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)。
+对于 Pinia store 或其他你不直接写入的状态，把 `items` 写成 getter，在 `onDrop` 中调用 `e.preventDefault()` 并应用 `e.result`：见[受控列表](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)。
 
 ### 自定义浮层
 
@@ -4785,7 +4785,7 @@ provider 的插槽也以同样的方式改变，你的组件不再需要自己�
 </DnDProvider>
 ```
 
-把 `DragPreview` 包在 `<Transition>` 中实现的弹出效果，改为 `overlay-class` 配合 `@starting-style`：见[抬起、倾斜、落定](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)。
+把 `DragPreview` 包在 `<Transition>` 中实现的弹出效果，改为 `overlay-class` 配合 `@starting-style`：见[抬起、倾斜、落定](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)。
 
 ### 需要确认的放置
 
@@ -4874,4 +4874,4 @@ makeDroppable(el, {
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "センサーとプログラムによるドラッグ"
 description: "入力がどのようにドラッグになるか——ポインターとキーボードのセンサー、アクティベーション制約、canDrag、独自のセンサー、@vue-dnd-kit/actions でスクリプトするドラッグ。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 センサーは入力をドラッグに変換します。センサーがプロバイダーに伝えるのは「このアイテムをここからドラッグする」ということと、その後の入力の移動先、そしてドロップしたかキャンセルしたかだけです。残りはプロバイダーが、どのセンサーに対しても同じように行います：一度に 1 つのドラッグ、無効なアイテムの拒否、アクティベーション制約、並べ替え、自動スクロール、読み上げ、:kbd{value="Escape"}、そしてドロップ全体です。
 
@@ -64,7 +64,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/sensors"
 <DnDProvider :sensors="[pointerSensor, keyboardSensor, joystick.sensor]">
 ```
 
-キーボードドラッグをオフにするには、`keyboardSensor` を外すより `:keyboard="false"` を使ってください。キーボードセンサーは、:kbd{value="Escape"} であらゆるドラッグをキャンセルする役割も担っています。キーは `keyboard.keys` で割り当て直せます（[アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)を参照）。
+キーボードドラッグをオフにするには、`keyboardSensor` を外すより `:keyboard="false"` を使ってください。キーボードセンサーは、:kbd{value="Escape"} であらゆるドラッグをキャンセルする役割も担っています。キーは `keyboard.keys` で割り当て直せます（[アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)を参照）。
 
 ## アクティベーション制約
 
@@ -864,7 +864,7 @@ const cancel = () => drag?.cancel();
 </tbody>
 </table>
 
-もう当てはまらない呼び出し——終了後の移動、2 回目の `drop()`——は無視されます。完全な型：[センサー](https://zizigy.github.io/docs/api/sensors)。
+もう当てはまらない呼び出し——終了後の移動、2 回目の `drop()`——は無視されます。完全な型：[センサー](https://vue-dnd-kit.dev/docs/api/sensors)。
 
 <tip>
 
@@ -905,7 +905,7 @@ await moveItem('card-1', { list: 'done', index: 2 }); // to a place in another l
 - キーボードドラッグとして実行されるので、読み上げられ、フォーカスはアイテムにとどまります。
 - リスト専用です：ツリーの位置には深さもあるためです。
 
-移動ボタン付きの行については[アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging)を参照してください。
+移動ボタン付きの行については[アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging)を参照してください。
 
 ### startDrag：スクリプトによるドラッグ
 
@@ -976,4 +976,4 @@ export const tourSensor = defineSensor({
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

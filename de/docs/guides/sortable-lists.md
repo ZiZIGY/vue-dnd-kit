@@ -1,10 +1,10 @@
 ---
 title: "Sortierbare Listen"
 description: "Listen, Tab-Leisten und Raster, die sich beim Ziehen neu ordnen – makeSortableList rendert einen Entwurf, makeSortableItem macht die Zeilen, und der Drop schreibt die neue Reihenfolge in dein Ref. Handles, eine Drop-Linie, Tauschen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="Ziehe eine Ebene am Griff: Das Panel bewegt sich sofort, die Zeichenfläche beim Drop" name="layers-panel">
 
@@ -84,7 +84,7 @@ makeSortableList(list, {
 Ein Store, Serverzustand oder unveränderliche Daten? Übergib einen Getter oder ein `computed`
 statt eines Refs. In eine schreibgeschützte Quelle schreibt die Bibliothek nicht: Ruf
 `e.preventDefault()` auf und wende `e.result` selbst an. Siehe
-[kontrollierte Listen](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[kontrollierte Listen](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 </tip>
 
@@ -227,7 +227,7 @@ const { items } = makeSortableList(strip, {
 Der Schließen-Button des Tabs funktioniert im ziehbaren Tab weiter, und ein Klick, der einen
 Drag beendet, wählt keinen Tab aus. Zeilen gleiten beim Ziehen von selbst; `animateChanges` ergänzt
 dasselbe für Änderungen, die kein Drag gemacht hat, hier die der Buttons (siehe
-[Animationen](https://zizigy.github.io/docs/guides/animations)).
+[Animationen](https://vue-dnd-kit.dev/docs/guides/animations)).
 
 Ein Raster sortiert in zwei Dimensionen, mit Kacheln jeder Größe:
 
@@ -259,7 +259,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 `axis: 'y'` hält den Drag auf der vertikalen Achse, `'x'` auf der horizontalen: Die Ebenen und
 die Tabs oben nutzen das. Die eigene `axis` eines Elements gewinnt gegen die seiner Liste. Um
 den Drag zusätzlich in der Liste zu halten, füge den Modifier `restrictToParent` hinzu. Mehr
-unter [Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constraints).
+unter [Achsen, Grenzen und Raster](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ## Den Slot stylen
 
@@ -362,7 +362,7 @@ gewinnt jede deiner Regeln:
 
 Die Liste gibt `isOver` und `isAccepting` für ihre eigene Hervorhebung zurück, außerdem
 `activeKey` und `activeIndex`, das gezogene Element und seinen Platz im Entwurf dieser Liste.
-Jeder Zustand, mit Live-Demos, steht unter [Styling](https://zizigy.github.io/docs/guides/styling).
+Jeder Zustand, mit Live-Demos, steht unter [Styling](https://vue-dnd-kit.dev/docs/guides/styling).
 
 ## Dinge abschalten
 
@@ -663,7 +663,7 @@ Das Drop-Event hat `mode: 'swap'` und `partner`, das Element, mit dem getauscht 
 `key`, `item` und sein eigenes `from` und `to`. Zwei Listen einer Gruppe tauschen untereinander,
 wenn beide `behavior: 'swap'` haben, wie die zwei Spalten. Das überfahrene Element wandert dann
 in die andere Liste, es muss also hinaus (`group.pull`) und hinein (`group.put`) dürfen: siehe
-[Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists). Ein Multi-Drag sortiert, statt zu
+[Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists). Ein Multi-Drag sortiert, statt zu
 tauschen.
 
 ## Tastatur
@@ -705,7 +705,7 @@ Drücke erneut <kbd value="Space">
 </kbd>
 
 , um sie zurückzustellen. Jede Demo auf dieser Seite funktioniert so. Die
-Screenreader-Texte stehen unter [Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility).
+Screenreader-Texte stehen unter [Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Animationen
 
@@ -715,12 +715,12 @@ Die Liste selbst wächst oder schrumpft auf ihre neue Größe, wenn Zeilen hinzu
 `<TransitionGroup>`: Bewegungen würden doppelt animiert. Setz auch keine CSS-`transition` auf das
 `transform` der Zeilen. Für Änderungen, die kein Drag gemacht hat (Hinzufügen, Entfernen,
 Mischen), schalte die Option `animateChanges` der Liste ein, wie es die Tabs tun. Siehe
-[Animationen](https://zizigy.github.io/docs/guides/animations).
+[Animationen](https://vue-dnd-kit.dev/docs/guides/animations).
 
 Die vollständige Liste der Optionen steht in der API von
-[makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) und
-[makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item).
+[makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) und
+[makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Виртуальные списки"
 description: "Сортируйте тысячи строк с TanStack Virtual или useVirtualList из VueUse — передайте виртуализатору черновик, задайте строкам ключи по id и держите перетаскиваемую строку смонтированной."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Сортировка управляется данными: черновик `items` — новый массив при каждой перестановке, у строк
 ключи по элементу, а анимациям нужны только смонтированные строки. Поэтому подходит любой
@@ -415,8 +415,8 @@ const virtualizer = useVirtualizer(
 
 `makeSortableTree` возвращает плоский `items` из видимых строк, так что дерево виртуализируется
 как список: ключи по `node.key`, а `activeIndex` и `activeKey` называют строку, которую нужно
-держать смонтированной. См. [Деревья](https://zizigy.github.io/docs/guides/trees).
+держать смонтированной. См. [Деревья](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

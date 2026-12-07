@@ -1,10 +1,10 @@
 ---
 title: "makeDroppable"
 description: "Fait d'un élément une cible de dépôt, avec des règles pour ce qu'elle accepte et des hooks pour le dépôt."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/make-droppable"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/make-droppable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDroppable">
 
@@ -20,7 +20,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 });
 ```
 
-Voir [Glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop) et [Décider d'un dépôt](https://zizigy.github.io/docs/guides/drop-decisions).
+Voir [Glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop) et [Décider d'un dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 <example height="26rem" hint="Déposez les fichiers sur les zones qui les acceptent" name="droppable">
 
@@ -67,7 +67,7 @@ Voir [Glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop) et [
 ## Depuis l'extérieur de la page
 
 Ce que `external` accepte des glissements venus de l'extérieur de la page, et ce que transporte
-un tel glissement (`e.external`). Voir [fichiers et autres applications](https://zizigy.github.io/docs/guides/native).
+un tel glissement (`e.external`). Voir [fichiers et autres applications](https://vue-dnd-kit.dev/docs/guides/native).
 
 <api-table name="ExternalAccept">
 
@@ -97,4 +97,4 @@ un tel glissement (`e.external`). Voir [fichiers et autres applications](https:/
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

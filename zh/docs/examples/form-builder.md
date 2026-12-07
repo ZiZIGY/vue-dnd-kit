@@ -1,10 +1,10 @@
 ---
 title: "表单构建器"
 description: "一个用 Nuxt UI 制作的表单构建器——从面板拖出字段，在行中并排摆放，在面板中编辑，然后在带校验的实时预览中填写，并导出为 Vue 代码。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/form-builder"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/form-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="把字段拖进表单，放到另一个字段旁边就成为多列" name="form-builder" title="表单构建器">
 
@@ -94,7 +94,7 @@ const { isOver, isAccepting } = makeSortableList(el, {
 
 ## 一个 store，一个 Undo：从不写入的列表
 
-构建器的每个列表都从 getter 获取它的项，所以库从不写入它们（[受控列表](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)）。它们的 `onDrop` 是 `form.drop`：它取消写入，把 `event.result`（这次放置改变的每个列表的新数组）交给表单。列表的 id 说明每个数组是什么：某一行的字段、各行的顺序，或要创建的一行。
+构建器的每个列表都从 getter 获取它的项，所以库从不写入它们（[受控列表](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)）。它们的 `onDrop` 是 `form.drop`：它取消写入，把 `event.result`（这次放置改变的每个列表的新数组）交给表单。列表的 id 说明每个数组是什么：某一行的字段、各行的顺序，或要创建的一行。
 
 ```ts [form.ts]
 function apply(result: ReadonlyMap<Key, unknown[]>) {
@@ -213,8 +213,8 @@ StackBlitz 按钮会在一个按 Nuxt UI 文档中 Vue 用法配置好的 Vite �
 
 provider 的 `announcements` 使用构建器自己的说法：“Work email: row 2, column 2 of 2”“New date field: a new row above row 3”。`form.describe` 把库给出的位置（列表 id 和索引）转换成这些说法。
 
-延伸阅读：[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists) · [插入线](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) · [浮层](https://zizigy.github.io/docs/guides/overlay) · [样式：Tailwind 和 UI 库](https://zizigy.github.io/docs/guides/styling#tailwind-css) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [插入线](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) · [浮层](https://vue-dnd-kit.dev/docs/guides/overlay) · [样式：Tailwind 和 UI 库](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

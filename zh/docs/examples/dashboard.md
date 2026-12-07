@@ -1,10 +1,10 @@
 ---
 title: "仪表盘"
 description: "网格上的小组件——通过标题移动，拖动角落按格调整大小，所在的行与内容一样高，窄屏上列数更少。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="拖动小组件的标题来移动它，拖动它的角落来调整大小，在便签里输入文字" name="dashboard" title="仪表盘">
 
@@ -86,8 +86,8 @@ const { items } = makeSortableList(grid, {
 
  拿起这个小组件。方向键在其他小组件之间移动它，:kbd{value="Space"} 放下它，:kbd{value="Escape"} 把它放回原处。标题获得焦点时，:kbd{value="Shift"} 加方向键每次按一格调整小组件的大小，屏幕阅读器会听到它的新尺寸。
 
-延伸阅读：[策略](https://zizigy.github.io/docs/guides/sortable-lists#strategies) · [手柄](https://zizigy.github.io/docs/guides/sortable-lists#handles) · [不使用浮层](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) · [useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) · [周日历](https://zizigy.github.io/docs/examples/calendar)
+延伸阅读：[策略](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) · [手柄](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) · [不使用浮层](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) · [useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) · [周日历](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

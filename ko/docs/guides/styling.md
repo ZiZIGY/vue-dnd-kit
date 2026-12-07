@@ -1,10 +1,10 @@
 ---
 title: "스타일링"
 description: "드래그의 모든 상태를 스타일링합니다. 일반 CSS를 위한 data 속성, 클래스를 위한 ref, 받거나 거부하는 대상, 드래그 중의 오버레이와 페이지, 기본 스타일, Tailwind와 UI 키트까지."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 라이브러리는 거의 아무것도 스타일링하지 않습니다. 드래그의 각 상태는 두 가지 방법으로 전달됩니다.
 일반 CSS를 위한 `data-dnd-*` 속성, 그리고 클래스와 조건부 마크업을 위해 컴포저블이 반환하는 ref입니다.
@@ -463,7 +463,7 @@ const { items, isOver, isAccepting } = makeSortableList(el, { items, group });
 강조하세요.
 - `isOver`: 드래그가 이 대상 위에 있습니다. 받든 안 받든 마찬가지입니다. `isOver && !isAccepting`은
 거부이므로 표시하세요.
-- `indicator`: [인디케이터 모드](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line)에서 드롭 선이 들어갈
+- `indicator`: [인디케이터 모드](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line)에서 드롭 선이 들어갈
 위치.
 - `activation.progress`: 터치 길게 누르기나 `delay`가 진행되는 동안 0에서 1까지. 링을 채우는 데
 쓰세요.
@@ -513,7 +513,7 @@ const state = computed(() => {
 ```
 
 오버레이 밖에서는 `useDnD().over.value?.accepted`가 같은 것을 알려 줍니다. 오버레이 컴포넌트는
-[오버레이](https://zizigy.github.io/docs/guides/overlay)에서 자세히 다룹니다.
+[오버레이](https://vue-dnd-kit.dev/docs/guides/overlay)에서 자세히 다룹니다.
 
 ## 오버레이와 페이지
 
@@ -553,10 +553,10 @@ html[data-dnd-dragging='keyboard'] .bar .keyboard { display: inline; }
 - 박스 **안의** 내용을 스타일링하세요. 박스 자체는 라이브러리가 `transform`으로 움직이고 `width`와
 `height`로 크기를 정합니다. 그 콘텐츠 요소인 `[data-dnd-overlay-content]`는 박스를 채우며 자유롭게
 다룰 수 있습니다. 오버레이 전체를 들어 올리고 기울이는 것은 여기서 하세요
-([애니메이션](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle) 참고).
+([애니메이션](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle) 참고).
 - 복사본의 루트에는 `transform: none`이 인라인으로 있습니다. 회전이나 확대는 `rotate`와 `scale`로
 하세요. 트랜지션과 키프레임 모두 동작합니다.
-[애니메이션](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)을 참고하세요.
+[애니메이션](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)을 참고하세요.
 - 복사본은 요소를 있는 그대로 보여 주며 배경을 추측하지 않습니다. 리스트가 배경을 칠하는 행(흰
 `<ul>` 안의 `<li>`, 표의 행)에는 배경이 필요합니다: `[data-dnd-overlay] .row { background: Canvas; }`.
 - 복사본은 요소가 상속받던 사용자 정의 속성(테마 색상, `--tw-*`)을 지닌 `<div>` 안에 놓이므로, 오버레이
@@ -776,4 +776,4 @@ Vue의 scoped CSS에서 `:global()`은 선택자 전체를 가져갑니다. `:gl
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

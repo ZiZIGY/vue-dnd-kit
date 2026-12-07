@@ -1,10 +1,10 @@
 ---
 title: "디자인 캔버스"
 description: "Figma 같은 에디터. 확대·축소되는 캔버스 위의 프레임과 레이어, 스마트 가이드, 선택 사각형, Alt로 복제, 그리고 디자인의 트리 그 자체인 레이어 패널."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="레이어를 다른 프레임으로 드래그하세요. 사각형을 그리거나 Shift-클릭하고, Alt를 누른 채 복사본을 드롭할 수 있습니다" name="design-canvas" title="디자인 캔버스">
 
@@ -223,12 +223,12 @@ Tab으로 레이어에 가서(그 레이어가 선택됩니다) <kbd value="Ente
 프레임 사이를 건너뜁니다(`keyboardMode: 'droppables'`). 다른 단축키는 아무것도 선택하지 않았을 때 Design
 패널에 나옵니다.
 
-더 읽어 보기: [드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[직접 만든 모디파이어](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[페이지 일부를 위한 규칙](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[사각형 선택](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[트리](https://zizigy.github.io/docs/guides/trees)
+더 읽어 보기: [드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[직접 만든 모디파이어](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[페이지 일부를 위한 규칙](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[사각형 선택](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[트리](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

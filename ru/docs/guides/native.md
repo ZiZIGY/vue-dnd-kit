@@ -1,10 +1,10 @@
 ---
 title: "Файлы и другие приложения"
 description: "Собственный drag and drop браузера как драги библиотеки — файлы, ссылки и текст из других приложений в цели и списки, которые освобождают для них место, элементы, вытащенные за пределы страницы, и перетаскивание между окнами вашего приложения."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Драги библиотеки живут внутри страницы. У браузера есть собственный drag and drop, который
 пересекает границы страницы: файлы с рабочего стола, ссылка из другой вкладки, текст из другого
@@ -132,7 +132,7 @@ const { items } = makeSortableList(grid, {
 </table>
 
 `makeDroppable` принимает ту же опцию: зона, которая принимает изображение для аватара, есть в
-руководстве [drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer).
+руководстве [drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer).
 
 ### Что несёт драг
 
@@ -381,9 +381,9 @@ case 'note':
 - Элемент, чей JSON больше 16 КБ, всё равно попадает в другое окно, но это окно показывает его
 только при броске.
 
-API — в [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) и
-[makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page).
+API — в [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) и
+[makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "항목을 공유하는 리스트"
 description: "같은 그룹의 리스트는 항목을 옮기고, 복사하고, 맞바꿉니다. 컬럼 전체가 드롭을 받고, pull과 put이 들어오고 나가는 것을 정하며, 팔레트는 복사하고, 제어 리스트는 각 드롭을 실행 취소 기록이 있는 스토어에 적용합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="리스트 사이에서 스토리를 옮기세요. 드롭 영역을 껐다 켜 보세요" name="sprint-planning">
 
@@ -223,7 +223,7 @@ const shortlist = reactive({
 
 타입이 다른 여러 선택 항목을 드래그할 때 `acceptMode`는 그중 `'all'`(기본값)이 `put`을 통과해야
 하는지, `'some'`만 통과하면 되는지 정합니다. `'some'`이면 통과한 항목은 안착하고 나머지는 원래
-자리로 돌아갑니다. [멀티 드래그](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some)를 참고하세요.
+자리로 돌아갑니다. [멀티 드래그](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some)를 참고하세요.
 
 ### 리스트마다 그룹 하나
 
@@ -289,21 +289,21 @@ makeSortableList(list, {
 - 어느 쪽이든 항목이 출발하는 리스트에 `clone`이 있어야 합니다. `clone`은 **새 key**를 가진
 복사본을 반환해야 합니다. `clone`이 없으면 아무것도 복사되지 않습니다.
 - 드롭 이벤트에는 `mode: 'copy'`가 있고, `e.items`는 복사본입니다. 오버레이 컴포넌트도 `mode`를
-받으므로 복사 중에 "+"를 표시할 수 있습니다([오버레이](https://zizigy.github.io/docs/guides/overlay) 참고).
+받으므로 복사 중에 "+"를 표시할 수 있습니다([오버레이](https://vue-dnd-kit.dev/docs/guides/overlay) 참고).
 
 ## 리스트 사이에서 자리 맞바꾸기
 
 같은 그룹의 두 리스트가 모두 `behavior: 'swap'`이면 서로 항목을 맞바꿉니다. 드래그 중인 항목이
 포인터 아래 항목의 자리를 차지하고, 포인터 아래 항목은 드래그 중인 항목의 리스트로 옮겨갑니다.
 그 항목은 자기 리스트에서 나가는 것(`pull: true`)과 다른 리스트로 들어가는 것(`put`)이 허용되어야
-합니다. [정렬 가능한 리스트](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)의 당직 순번표는 두
+합니다. [정렬 가능한 리스트](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)의 당직 순번표는 두
 컬럼 사이에서 자리를 맞바꿉니다.
 
 ## 일반 draggable
 
 리스트에 `createItem`이 있으면 `makeDraggable`로 드래그한 항목(칩, 템플릿, 트리의 파일)을
 받습니다. `group.put`은 이런 항목에 대해서도 `from: null`로 결정합니다.
-[일반 draggable을 리스트로](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list)를 참고하세요.
+[일반 draggable을 리스트로](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list)를 참고하세요.
 
 ## 밖에 드롭하기
 
@@ -371,7 +371,7 @@ makeSortableList(list, {
 
 `'remove'`는 먼저 리스트의 `onBeforeDrop`에 묻습니다. 그다음 리스트의 `onDrop`이
 `to.index === -1`로 실행되고, `e.result`에는 항목이 빠진 리스트가 들어 있습니다. 드롭을 받는
-휴지통도 같은 방식으로 동작합니다. [휴지통 영역](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones)을
+휴지통도 같은 방식으로 동작합니다. [휴지통 영역](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones)을
 참고하세요.
 
 ## 제어 리스트
@@ -421,9 +421,9 @@ const undo = () => {
 않을 것이기 때문입니다.
 
 드롭이 안착하기 전에 서버에 저장하거나 먼저 사용자에게 물어보려면
-[드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)를 참고하세요. 모든 리스트 옵션은
-[makeSortableList API](https://zizigy.github.io/docs/api/make-sortable-list)에 있습니다.
+[드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)를 참고하세요. 모든 리스트 옵션은
+[makeSortableList API](https://vue-dnd-kit.dev/docs/api/make-sortable-list)에 있습니다.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

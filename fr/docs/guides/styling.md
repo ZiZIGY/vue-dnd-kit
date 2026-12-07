@@ -1,10 +1,10 @@
 ---
 title: "Style"
 description: "Chaque état d'un glissement, stylisé — des attributs data pour le CSS simple, des refs pour les classes, des cibles qui disent oui ou non, l'overlay et la page pendant le glissement, les styles par défaut, Tailwind et les kits d'UI."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 La bibliothèque ne stylise presque rien. Chaque état d'un glissement vous parvient de deux
 façons : sous forme d'attribut `data-dnd-*`, pour le CSS simple, et sous forme de ref renvoyée
@@ -467,7 +467,7 @@ valeur les endroits où un dépôt est possible.
 - `isOver` : le glissement est au-dessus de cette cible, qu'elle l'accepte ou non.
 `isOver && !isAccepting` est un refus : montrez-le.
 - `indicator` : l'endroit où va la ligne de dépôt en
-[mode indicateur](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line).
+[mode indicateur](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line).
 - `activation.progress` : de 0 à 1 pendant un appui long tactile ou un `delay`. Remplissez un
 anneau avec.
 
@@ -517,7 +517,7 @@ La pastille glissée est le slot `#overlay` du provider. Il reçoit `over` et `a
 ```
 
 En dehors de l'overlay, `useDnD().over.value?.accepted` dit la même chose. Plus de détails sur
-les composants d'overlay dans [l'overlay](https://zizigy.github.io/docs/guides/overlay).
+les composants d'overlay dans [l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## L'overlay et la page
 
@@ -558,10 +558,10 @@ sont revenus, et une boîte de dialogue de confirmation fonctionne donc normalem
 - Stylisez ce qui est **à l'intérieur** de la boîte. La bibliothèque déplace la boîte elle-même
 avec `transform` et la dimensionne avec `width` et `height`. Son élément de contenu,
 `[data-dnd-overlay-content]`, la remplit et vous appartient : soulevez et inclinez-y l'overlay
-entier (voir les [animations](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)).
+entier (voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)).
 - La racine de la copie a `transform: none` en ligne : faites-la tourner ou grandir avec `rotate`
 et `scale`. Les transitions comme les keyframes s'y exécutent : voir les
-[animations](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+[animations](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 - La copie montre l'élément tel qu'il est et ne devine aucun fond. Une ligne que la liste peint
 (un `<li>` dans un `<ul>` blanc, une ligne de tableau) en a besoin :
 `[data-dnd-overlay] .row { background: Canvas; }`.
@@ -784,4 +784,4 @@ autour des glissements. La bibliothèque arrête déjà les siennes.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

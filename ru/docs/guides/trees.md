@@ -1,10 +1,10 @@
 ---
 title: "Деревья"
 description: "Оглавления, меню, оргструктуры и бэклоги на makeSortableTree — рендерятся плоско с глубинами, вкладываются драгом вбок или наведением на строку, с правилами, свёрнутыми узлами, линией вставки и списками в той же группе."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Дерево — это сортируемый список, у строк которого есть глубина. Перетащите раздел влево или
 вправо, чтобы сменить его уровень, или задержите его над серединой другого раздела, чтобы
@@ -538,7 +538,7 @@ makeSortableTree(root, {
 });
 ```
 
-Про группы, копирование и `createItem` см. [списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists).
+Про группы, копирование и `createItem` см. [списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Бросок
 
@@ -560,7 +560,7 @@ makeSortableTree(root, {
 `e.result.get(treeId)` — новое дерево в виде нового массива корней: узлы на изменённых путях —
 копии, нетронутые поддеревья общие, а ваши узлы остаются как есть. Для стора или
 иммутабельных данных передайте геттер, вызовите `e.preventDefault()` и сохраните `e.result`
-(см. [решение о броске](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
+(см. [решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
 Копии делаются через `withChildren(node, children)`, по умолчанию `{ ...node }` с новыми
 потомками; для экземпляров классов передайте свою функцию.
 
@@ -651,11 +651,11 @@ makeSortableTree(root, {
 
 Выделенные узлы перемещаются вместе одним блоком, каждый со своим поддеревом, в порядке
 документа. Выделенный узел внутри другого выделенного едет в поддереве своего родителя. См.
-[мульти-драг](https://zizigy.github.io/docs/guides/multi-drag).
+[мульти-драг](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-Все опции — в [API makeSortableTree](https://zizigy.github.io/docs/api/make-sortable-tree). Для деревьев на тысячи
-строк см. [виртуальные списки](https://zizigy.github.io/docs/guides/virtual-lists).
+Все опции — в [API makeSortableTree](https://vue-dnd-kit.dev/docs/api/make-sortable-tree). Для деревьев на тысячи
+строк см. [виртуальные списки](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

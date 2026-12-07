@@ -1,10 +1,10 @@
 ---
 title: "无障碍"
 description: "键盘拖拽、屏幕阅读器播报和 ARIA 属性都是内置的。本页介绍它们的作用、如何用任何语言编写播报文本，以及如何提供无需拖拽的移动方式。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 本页的所有功能都默认开启。用 Tab 键移到一个日程项上，按 <kbd value="Space">
 
@@ -599,18 +599,18 @@ const move = async (direction: 'up' | 'down') => {
 
 <tip>
 
-`@vue-dnd-kit/actions` 则会把每个按钮变成真正的键盘拖拽：`moveItem(id, { index })` 会被播报，经过 `onBeforeDrop` 和 `onDrop`，带有动画，并把焦点保持在项上。见[程序化拖拽](https://zizigy.github.io/docs/guides/sensors#programmatic-drags)。
+`@vue-dnd-kit/actions` 则会把每个按钮变成真正的键盘拖拽：`moveItem(id, { index })` 会被播报，经过 `onBeforeDrop` 和 `onDrop`，带有动画，并把焦点保持在项上。见[程序化拖拽](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags)。
 
 </tip>
 
 ## 触摸
 
-触摸拖拽在 200 ms 长按之后开始。在此之前移动超过 5 px 会改为滚动页面，所以列表仍然可以滚动。用 provider 的 `activation` 调整这两个值，并根据 `useDnD().activation.progress` 画出长按圆环：见 [provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag)。触摸拖拽开始时会短暂振动；`:haptics="false"` 关闭它。
+触摸拖拽在 200 ms 长按之后开始。在此之前移动超过 5 px 会改为滚动页面，所以列表仍然可以滚动。用 provider 的 `activation` 调整这两个值，并根据 `useDnD().activation.progress` 画出长按圆环：见 [provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag)。触摸拖拽开始时会短暂振动；`:haptics="false"` 关闭它。
 
 ## 减少动态效果
 
-在 `prefers-reduced-motion: reduce` 下，库自己的动画不会运行：排序时项直接跳到它们的位置，放置时浮层不会飞行，`animateChanges` 的变化立即出现。你自己的动画函数仍会运行，并带有 `reducedMotion: true`，所以由你决定：跳过它们，或保留一个短暂的淡入淡出。见[动画](https://zizigy.github.io/docs/guides/animations)。
+在 `prefers-reduced-motion: reduce` 下，库自己的动画不会运行：排序时项直接跳到它们的位置，放置时浮层不会飞行，`animateChanges` 的变化立即出现。你自己的动画函数仍会运行，并带有 `reducedMotion: true`，所以由你决定：跳过它们，或保留一个短暂的淡入淡出。见[动画](https://vue-dnd-kit.dev/docs/guides/animations)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

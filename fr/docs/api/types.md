@@ -1,10 +1,10 @@
 ---
 title: "Types communs"
 description: "Les petits types auxquels renvoient toutes les pages de l'API — clés, coordonnées, rectangles, refs d'éléments et options réactives."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Options réactives
 
@@ -92,4 +92,4 @@ signalent par **valeur · ref · getter**.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

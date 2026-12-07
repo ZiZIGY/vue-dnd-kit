@@ -1,10 +1,10 @@
 ---
 title: "DragPreview et props de l'overlay"
 description: "Le clone d'un item glissé, pour les overlays personnalisés qui disposent eux-mêmes plusieurs items — et les props que reçoivent les composants d'overlay."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/drag-preview"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/drag-preview"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="29rem" hint="Sélectionnez des tuiles, faites-en glisser une. Alt copie" name="api-drag-preview">
 
@@ -38,7 +38,7 @@ Les clones sont pris à la saisie : celui de l'item saisi et ceux des autres, v
 du dépôt, autant que l'indique l'option `overlayPreviews` du provider (5 par défaut). Pour tout
 autre item, `DragPreview` rend son slot par défaut, ou rien. Au dépôt, chaque aperçu vole vers son
 propre item ; déposés dans une zone (un dossier, une corbeille), les aperçus y entrent l'un après l'autre. Voir le
-[guide de l'overlay](https://zizigy.github.io/docs/guides/overlay).
+[guide de l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 <api-table name="DragPreviewProps">
 
@@ -71,4 +71,4 @@ triables, des listes et des arbres) et le slot `#overlay` du provider.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

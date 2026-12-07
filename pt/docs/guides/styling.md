@@ -1,10 +1,10 @@
 ---
 title: "Estilização"
 description: "Cada estado de um arraste, estilizado — atributos data para CSS puro, refs para classes, alvos que dizem sim ou não, o overlay e a página durante o arraste, os estilos padrão, Tailwind e UI kits."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 A biblioteca estiliza quase nada. Cada estado de um arraste chega até você de duas formas: como
 um atributo `data-dnd-*`, para CSS puro, e como um ref que o composable retorna, para classes e
@@ -463,7 +463,7 @@ no modo `'group'`, as posições dos itens que viajam junto também são placeho
 é possível.
 - `isOver`: o arraste está sobre este alvo, aceitando-o ou não. `isOver && !isAccepting` é uma
 recusa: mostre-a.
-- `indicator`: onde fica a linha de drop no [modo indicador](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line).
+- `indicator`: onde fica a linha de drop no [modo indicador](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line).
 - `activation.progress`: de 0 a 1 enquanto corre um toque longo ou um `delay`. Preencha um anel
 com ele.
 
@@ -513,7 +513,7 @@ A amostra arrastada é o slot `#overlay` do provider. Ele recebe `over` e `accep
 ```
 
 Fora do overlay, `useDnD().over.value?.accepted` diz o mesmo. Mais sobre componentes de overlay em
-[o overlay](https://zizigy.github.io/docs/guides/overlay).
+[o overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## O overlay e a página
 
@@ -553,10 +553,10 @@ de confirmação funciona como sempre.
 - Estilize o que está **dentro** da caixa. A biblioteca move a própria caixa com `transform` e a
 dimensiona com `width` e `height`. O elemento de conteúdo dela, `[data-dnd-overlay-content]`, a
 preenche e é seu: erga e incline o overlay inteiro ali (veja
-[animações](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)).
+[animações](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)).
 - A raiz da cópia tem `transform: none` inline: gire-a ou aumente-a com `rotate` e `scale`.
 Transições e keyframes rodam nela: veja
-[animações](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+[animações](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 - A cópia mostra o elemento como ele é e não adivinha fundo nenhum. Uma linha que a lista pinta
 (um `<li>` em um `<ul>` branco, uma linha de tabela) precisa de um:
 `[data-dnd-overlay] .row { background: Canvas; }`.
@@ -778,4 +778,4 @@ Use o `animateChanges` da lista.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

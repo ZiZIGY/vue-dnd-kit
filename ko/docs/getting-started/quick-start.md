@@ -1,10 +1,10 @@
 ---
 title: "빠른 시작"
 description: "파일 세 개로 만드는 정렬 가능한 리스트 — 프로바이더, 리스트, 그리고 그 행."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 전체가 실제로 동작하는 모습입니다. 행을 드래그하거나, Tab으로 행에 이동해 <kbd value="Space">
 
@@ -60,4 +60,4 @@ Pinia, 서버, 불변 데이터를 사용한다면 ref 대신 getter를 넘기�
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

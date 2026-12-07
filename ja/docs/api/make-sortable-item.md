@@ -1,10 +1,10 @@
 ---
 title: "makeSortableItem"
 description: "並べ替え可能なリストまたはツリーの行を登録します。ドラッグでき、ほかのアイテムのために場所を空け、自分の位置に着地します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-sortable-item"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-sortable-item"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableItem">
 
@@ -17,7 +17,7 @@ const el = useTemplateRef<HTMLElement>('el');
 const { isPlaceholder, index } = makeSortableItem(el, { item: () => props.task, handle: '.grip' });
 ```
 
-[並べ替え可能なリスト](https://zizigy.github.io/docs/guides/sortable-lists)を参照してください。
+[並べ替え可能なリスト](https://vue-dnd-kit.dev/docs/guides/sortable-lists)を参照してください。
 
 <example height="24rem" hint="グリップで行をドラッグしてみましょう：チェックボックスはそのまま使えます" name="todo-list">
 
@@ -43,4 +43,4 @@ const { isPlaceholder, index } = makeSortableItem(el, { item: () => props.task, 
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

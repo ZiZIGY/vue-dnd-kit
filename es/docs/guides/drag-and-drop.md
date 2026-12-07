@@ -1,10 +1,10 @@
 ---
 title: "Arrastrar y soltar"
 description: "Arrastre libre con makeDraggable y destinos de drop con makeDroppable — destinos con tipo que aceptan unos arrastres y rechazan otros, un plano de planta, zonas de papelera, carpetas dentro de una lista e ítems sueltos que una lista acoge."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Usa `makeDraggable` y `makeDroppable` para todo lo que no sea una lista ordenable: residuos en
 contenedores, muebles en un plano, archivos en carpetas, una papelera, un tablero de ajedrez.
@@ -299,7 +299,7 @@ leen cuando hacen falta, así que un getter o una ref las mantiene al día.
 
 Los botones, los inputs y los demás hijos interactivos no inician un arrastre de puntero, así que
 siguen funcionando dentro de un elemento arrastrable. Todas las opciones están en la
-[API de makeDraggable](https://zizigy.github.io/docs/api/make-draggable).
+[API de makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## Un destino de drop
 
@@ -394,7 +394,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isOver` sin `isAccepting` significa que el arrastre está sobre un destino que lo rechaza.
 Muéstralo, como hacen los contenedores de arriba: un drop ahí se cancela y el ítem vuelve a su
 sitio. Los contenedores que no pueden aceptar el ítem se atenúan mientras viaja; más ideas en
-[estilos](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+[estilos](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -606,7 +606,7 @@ su tipo:
 
 Cuando se arrastran varios ítems a la vez, `acceptMode` indica cuántos deben encajar: `'all'`
 (por defecto) o `'some'`. Con `'some'`, devuelve desde `onBeforeDrop` los ids que quieres
-conservar, y los demás vuelven a su sitio. Consulta [decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions).
+conservar, y los demás vuelven a su sitio. Consulta [decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## El drop
 
@@ -761,8 +761,8 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 `active.ids` contiene todos los ids arrastrados, empezando por el que se agarró. El orden es
 `onBeforeDrop` (decidir), `onDrop` (aplicar) y luego el `drag-end` del provider. Para escuchar
 todos los arrastres de la página en un solo sitio, usa `useDnDMonitor` (consulta
-[el provider](https://zizigy.github.io/docs/guides/provider)). Para preguntar antes de un drop, mantener el arrastre o
-aceptar solo algunos ítems, consulta [decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions).
+[el provider](https://vue-dnd-kit.dev/docs/guides/provider)). Para preguntar antes de un drop, mantener el arrastre o
+aceptar solo algunos ítems, consulta [decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Dejarlo donde se soltó
 
@@ -802,7 +802,7 @@ Es `null` cuando no hay nada debajo.
 
 No calcules el sitio a partir de `active.rect` y `delta`: así se pierden el borde y el scroll del
 destino. Las cuadrículas, los límites y el bloqueo de eje para este tipo de tableros están en
-[restricciones](https://zizigy.github.io/docs/guides/constraints).
+[restricciones](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -835,7 +835,7 @@ movido desde que empezó el arrastre, así que sigue bajo el puntero cuando la p
 contexto de apilamiento decide por encima de qué pasa. El overlay no tiene ninguno de los dos
 problemas.
 
-Para una vista previa propia en lugar de la copia, consulta [el overlay](https://zizigy.github.io/docs/guides/overlay).
+Para una vista previa propia en lugar de la copia, consulta [el overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Zonas de papelera
 
@@ -864,7 +864,7 @@ donde estaba.
 la lista sin los ítems.
 - El overlay se encoge dentro de la zona, ya que el ítem no se muestra en ningún sitio.
 - Una lista también puede quitar lo que se suelta fuera de todo: consulta
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -918,7 +918,7 @@ lugar de volver a su sitio.
 se mueve bajo el puntero. El hueco recibe entonces `data-dnd-placeholder="into"`: el drop no va
 ahí, así que ocúltalo si quieres (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-El [gestor de archivos](https://zizigy.github.io/docs/examples/file-manager) hace lo mismo en una cuadrícula, con carpetas
+El [gestor de archivos](https://vue-dnd-kit.dev/docs/examples/file-manager) hace lo mismo en una cuadrícula, con carpetas
 anidadas.
 
 ## Elementos arrastrables simples en una lista
@@ -981,7 +981,7 @@ arrastre de varios archivos se rechaza.
 
 Las listas también aceptan archivos, enlaces y texto, y les hacen sitio mientras se mantienen.
 Los ítems también pueden salir de la página, a otra app o a otra ventana tuya: consulta
-[archivos y otras apps](https://zizigy.github.io/docs/guides/native).
+[archivos y otras apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1069,8 +1069,8 @@ suelta con las mismas teclas y <kbd value="Escape">
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-Las teclas se pueden reasignar en el provider. Más en [accesibilidad](https://zizigy.github.io/docs/guides/accessibility).
+Las teclas se pueden reasignar en el provider. Más en [accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "useDnD et moniteurs"
 description: "L'état du glissement et ses événements, n'importe où sous le provider — et le provider lui-même, transmis à une autre application Vue."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/use-dnd"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/use-dnd"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="32rem" hint="Sélectionnez des jetons, maintenez le jeton c enfoncé, glissez au-dessus du pavé verrouillé" name="api-use-dnd">
 
@@ -27,7 +27,7 @@ const dragging = computed(() => status.value === 'dragging');
 
 L'état réactif du glissement du provider. `active` et `over` sont vidés dès que le dépôt est décidé,
 pendant que l'overlay atterrit encore. `addWindow(popup)` permet au provider de fonctionner dans une
-autre fenêtre de l'application (voir [le guide du provider](https://zizigy.github.io/docs/guides/provider#other-windows-of-the-app)).
+autre fenêtre de l'application (voir [le guide du provider](https://vue-dnd-kit.dev/docs/guides/provider#other-windows-of-the-app)).
 
 <api-table name="DnDState">
 
@@ -59,7 +59,7 @@ useDnDMonitor({
 ```
 
 Vos moniteurs sont consultés sur un dépôt (`onBeforeDrop`) avant la cible. Les payloads sont
-décrits sur [la page des événements](https://zizigy.github.io/docs/api/events).
+décrits sur [la page des événements](https://vue-dnd-kit.dev/docs/api/events).
 
 <api-table name="DnDMonitor">
 
@@ -103,4 +103,4 @@ provideDnDContext(widget, context);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

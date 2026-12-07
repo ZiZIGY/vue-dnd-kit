@@ -1,10 +1,10 @@
 ---
 title: "Доступность"
 description: "Перетаскивание с клавиатуры, объявления для скринридеров и ARIA-атрибуты встроены. Что они делают, как сформулировать их на любом языке и как дать возможность перемещать без перетаскивания."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Всё на этой странице включено по умолчанию. Перейдите клавишей Tab к пункту повестки, нажмите
 <kbd value="Space">
@@ -664,7 +664,7 @@ const move = async (direction: 'up' | 'down') => {
 `@vue-dnd-kit/actions` вместо этого превращает каждую кнопку в настоящее перетаскивание с
 клавиатуры: `moveItem(id, { index })` озвучивается, проходит через `onBeforeDrop` и `onDrop`,
 анимируется и сохраняет фокус на элементе. См.
-[программное перетаскивание](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+[программное перетаскивание](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -673,7 +673,7 @@ const move = async (direction: 'up' | 'down') => {
 Драг касанием начинается после долгого нажатия в 200 ms. Сдвиг больше чем на 5 px до этого
 прокручивает страницу, так что списки остаются прокручиваемыми. Настройте оба значения через
 `activation` провайдера и нарисуйте кольцо долгого нажатия по `useDnD().activation.progress`:
-см. [провайдер](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag). Драг касанием коротко
+см. [провайдер](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag). Драг касанием коротко
 вибрирует при старте; `:haptics="false"` это отключает.
 
 ## Уменьшение движения
@@ -682,8 +682,8 @@ const move = async (direction: 'up' | 'down') => {
 при сортировке сразу прыгают на места, оверлей не летит при броске, а изменения `animateChanges`
 появляются мгновенно. Ваши собственные функции анимации по-прежнему выполняются, с
 `reducedMotion: true`, так что решаете вы: пропустить их или оставить короткое затухание. См.
-[анимации](https://zizigy.github.io/docs/guides/animations).
+[анимации](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

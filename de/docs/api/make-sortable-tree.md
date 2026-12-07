@@ -1,10 +1,10 @@
 ---
 title: "makeSortableTree"
 description: "Macht einen Container zu einem sortierbaren Baum, flach gerendert mit Tiefen – Verschachtelung durch Ziehen zur Seite oder durch Hovern über einem Knoten."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/make-sortable-tree"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/make-sortable-tree"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableTree">
 
@@ -17,8 +17,8 @@ const root = useTemplateRef<HTMLElement>('root');
 const { items } = makeSortableTree(root, { items: files, indentation: 20, collapsed });
 ```
 
-Jede Zeile ruft [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) mit `id: () => node.key` auf.
-Siehe [Bäume](https://zizigy.github.io/docs/guides/trees).
+Jede Zeile ruft [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) mit `id: () => node.key` auf.
+Siehe [Bäume](https://vue-dnd-kit.dev/docs/guides/trees).
 
 <example height="26rem" hint="Schalte eine Option um, dann ziehe eine Zeile seitwärts" name="api-tree-options">
 
@@ -74,4 +74,4 @@ Siehe [Bäume](https://zizigy.github.io/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

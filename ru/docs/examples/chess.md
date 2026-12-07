@@ -1,10 +1,10 @@
 ---
 title: "Шахматы"
 description: "Шахматная доска — допустимые ходы подсвечиваются, фигура в руке говорит, почему поле отклонено, пешка спрашивает, кем ей стать, а бот отвечает настоящими драгами."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="Перетащите белую фигуру или используйте Tab и Space; бот играет чёрными" name="chess" title="Шахматы">
 
@@ -131,12 +131,12 @@ Undo и New game меняют позицию без драга, поэтому *
 каждая фигура летит оттуда, где была — с поля или из лотка, — туда, где она сейчас. Против бота
 Undo отменяет ваш ход вместе с его ответом.
 
-Подробнее: [решение о броске](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[оверлей](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[программные драги](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[изменения данных: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[оверлей](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[программные драги](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[изменения данных: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

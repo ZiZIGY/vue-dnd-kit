@@ -1,10 +1,10 @@
 ---
 title: "ファイルとほかのアプリ"
 description: "ブラウザー自身のドラッグ＆ドロップを、ライブラリのドラッグとして——ほかのアプリからのファイル、リンク、テキストをドロップターゲットや場所を空けるリストへ、ページの外へドラッグされるアイテム、そしてアプリのウィンドウ間で。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ライブラリのドラッグはページの中で起こります。ブラウザーには、ページの端を越える独自のドラッグ＆ドロップがあります：デスクトップからのファイル、別のタブからのリンク、別のアプリからのテキスト、そしてそのすべてへドラッグして出ていくあなたのアイテム。ライブラリはこうしたドラッグも、プロバイダーのドラッグとして実行します：ターゲットは強調表示され、リストは場所を空け、イベントもスクリーンリーダー向けのテキストもいつもどおりです。
 
@@ -126,7 +126,7 @@ const { items } = makeSortableList(grid, {
 </tbody>
 </table>
 
-`makeDroppable` も同じオプションを受け付けます：アバター画像を受け取るゾーンは[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer)にあります。
+`makeDroppable` も同じオプションを受け付けます：アバター画像を受け取るゾーンは[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer)にあります。
 
 ### ドラッグが運ぶもの
 
@@ -346,8 +346,8 @@ case 'note':
 - Firefox では、ドラッグ中に別のリストへ移されたあと、別のウィンドウでドロップされたアイテムは、そのドロップを知ることができません：こちらでは元の場所に残ります。
 - JSON が 16 KB を超えるアイテムも別のウィンドウへ行けますが、そのウィンドウはドロップ時にしかアイテムを表示しません。
 
-API は [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) と [makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page) にあります。
+API は [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) と [makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page) にあります。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

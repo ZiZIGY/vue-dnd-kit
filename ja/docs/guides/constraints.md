@@ -1,10 +1,10 @@
 ---
 title: "軸、境界、グリッド"
 description: "ドラッグを 1 つの軸に固定し、ボックスの中に収め、グリッドや独自のガイドにスナップします——1 つのアイテム、1 つのリスト、ページの一部全体に対して。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ドラッグは 1 つの軸に固定したり、ボックスの中に収めたり、グリッドにスナップしたり、独自のルールで曲げたりできます。こうしたルールが**モディファイア**で、毎フレーム、ドラッグのオフセットを調整します。1 つのドラッグ可能な要素、リスト、ページの一部のいずれかに設定すると、オーバーレイ、ドロップターゲット、ドロップのすべてがそれに従います。
 
@@ -428,7 +428,7 @@ const modifiers = [magnet, restrictToParent];
 </tbody>
 </table>
 
-モディファイアは毎フレーム実行されます。高速で副作用のないものにしてください。上のガイドは、モニターの `onDragMove` でドラッグの `delta`（すべてのモディファイア適用後のオフセット）から描いています。型は[モディファイア](https://zizigy.github.io/docs/api/modifiers)にあります。
+モディファイアは毎フレーム実行されます。高速で副作用のないものにしてください。上のガイドは、モニターの `onDragMove` でドラッグの `delta`（すべてのモディファイア適用後のオフセット）から描いています。型は[モディファイア](https://vue-dnd-kit.dev/docs/api/modifiers)にあります。
 
 ## 順序
 
@@ -596,7 +596,7 @@ const { isDragging } = makeDragArea(area, {
 </tbody>
 </table>
 
-どのオプションも値、ref、ゲッターを受け取り、押下やドラッグの開始時に読み取られます。エリアは `isDragging`（ここで始まったドラッグが実行中。上で枠が光っているのがそれです）と `isAutoScrolling`（自動スクロールがコンテナーを動かしている）を返します。完全なリファレンス：[makeDragArea](https://zizigy.github.io/docs/api/make-drag-area)。
+どのオプションも値、ref、ゲッターを受け取り、押下やドラッグの開始時に読み取られます。エリアは `isDragging`（ここで始まったドラッグが実行中。上で枠が光っているのがそれです）と `isAutoScrolling`（自動スクロールがコンテナーを動かしている）を返します。完全なリファレンス：[makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area)。
 
 ### エリアの組み合わせ方
 
@@ -606,7 +606,7 @@ const { isDragging } = makeDragArea(area, {
 
 <note>
 
-ボードを 2 つ目の `DnDProvider` で囲まないのはなぜでしょうか？ プロバイダーは互いに独立していて、ドラッグが一方から他方へ渡ることはないので、ボードのアイテムはそこから出られなくなります。プロバイダーをネストするのは、ページの一部がプロバイダー全体に関わる独自の設定を必要とし、かつそのアイテムがその中にとどまる場合だけにしてください。[プロバイダー](https://zizigy.github.io/docs/guides/provider)を参照。
+ボードを 2 つ目の `DnDProvider` で囲まないのはなぜでしょうか？ プロバイダーは互いに独立していて、ドラッグが一方から他方へ渡ることはないので、ボードのアイテムはそこから出られなくなります。プロバイダーをネストするのは、ページの一部がプロバイダー全体に関わる独自の設定を必要とし、かつそのアイテムがその中にとどまる場合だけにしてください。[プロバイダー](https://vue-dnd-kit.dev/docs/guides/provider)を参照。
 
 </note>
 
@@ -626,8 +626,8 @@ useDnDMonitor({
 });
 ```
 
-自由なドラッグとドロップターゲットについて詳しくは[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop)を参照してください。
+自由なドラッグとドロップターゲットについて詳しくは[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Tabela de dados"
 description: "Uma tabela do Nuxt UI com 2.000 tarefas, virtualizada e pesquisável, ordenada arrastando as linhas pelas alças."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="Arraste uma tarefa pela alça; pesquise, depois arraste: as tarefas ocultas mantêm os seus lugares" name="ui-table" title="Tabela de dados">
 
@@ -88,7 +88,7 @@ dele (`deep: false`).
 - Role para longe da linha que você está segurando, e ela sai do intervalo renderizado e é
 desmontada. O arraste continua: o overlay ainda a mostra, e ela pousa onde o rascunho a coloca. Uma
 lista virtual sua pode mantê-la montada com `rangeExtractor` (veja
-[Listas virtuais](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual)). Uma tabela dispõe as linhas entre
+[Listas virtuais](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual)). Uma tabela dispõe as linhas entre
 linhas espaçadoras, onde uma linha renderizada longe das outras as empurraria para o lado, então
 esta a deixa ir.
 
@@ -179,11 +179,11 @@ Chegue com Tab à alça de uma tarefa e pressione <kbd value="Space">
  a devolve ao lugar. As linhas têm um `label`, e a lista também: os leitores de
 tela ouvem "Fix the login form dropped at position 3 of 2000 in Tasks.", não keys.
 
-Leia mais: [Listas virtuais](https://zizigy.github.io/docs/guides/virtual-lists) ·
-[Mostrar parte dos itens](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) ·
-[Estilização: Tailwind e kits de UI](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[Acessibilidade](https://zizigy.github.io/docs/guides/accessibility)
+Leia mais: [Listas virtuais](https://vue-dnd-kit.dev/docs/guides/virtual-lists) ·
+[Mostrar parte dos itens](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) ·
+[Estilização: Tailwind e kits de UI](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

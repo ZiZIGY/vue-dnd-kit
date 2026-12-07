@@ -1,10 +1,10 @@
 ---
 title: "useDnD und Monitore"
 description: "Der Zustand des Drags und seine Events, überall unterhalb des Providers – und der Provider selbst, übergeben an eine andere Vue-App."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/use-dnd"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/use-dnd"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="32rem" hint="Wähle Tokens aus, halte das Token c gedrückt, ziehe über das gesperrte Pad" name="api-use-dnd">
 
@@ -28,7 +28,7 @@ const dragging = computed(() => status.value === 'dragging');
 Der Zustand des Drags im Provider, reaktiv. `active` und `over` werden geleert, sobald über den
 Drop entschieden ist, während das Overlay noch landet. `addWindow(popup)` lässt den Provider in
 einem anderen Fenster der App arbeiten (siehe den Leitfaden
-[Der Provider](https://zizigy.github.io/docs/guides/provider#other-windows-of-the-app)).
+[Der Provider](https://vue-dnd-kit.dev/docs/guides/provider#other-windows-of-the-app)).
 
 <api-table name="DnDState">
 
@@ -60,7 +60,7 @@ useDnDMonitor({
 ```
 
 Deine Monitore werden vor dem Ziel zu einem Drop befragt (`onBeforeDrop`). Die Payloads findest
-du unter [Events](https://zizigy.github.io/docs/api/events).
+du unter [Events](https://vue-dnd-kit.dev/docs/api/events).
 
 <api-table name="DnDMonitor">
 
@@ -104,4 +104,4 @@ provideDnDContext(widget, context);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

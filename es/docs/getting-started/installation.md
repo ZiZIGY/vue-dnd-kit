@@ -1,10 +1,10 @@
 ---
 title: "Instalación"
 description: "Añade el paquete principal a un proyecto Vue o Nuxt, más los paquetes opcionales para arrastres programáticos y las DevTools."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/getting-started/installation"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/getting-started/installation"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## El paquete principal
 
@@ -111,4 +111,4 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

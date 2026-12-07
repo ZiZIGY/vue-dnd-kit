@@ -1,10 +1,10 @@
 ---
 title: "Capteurs"
 description: "Ce qui transforme les entrées en glissements — les capteurs pointeur et clavier intégrés, et l'API pour écrire les vôtres."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -18,7 +18,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 Un capteur dit seulement « fais glisser cet item depuis ici », puis où il s'est déplacé et qu'il a
 déposé ou a été annulé ; le provider vérifie le reste (ce qui peut être glissé, l'activation, un
-glissement à la fois). Voir [Capteurs et glissements programmatiques](https://zizigy.github.io/docs/guides/sensors).
+glissement à la fois). Voir [Capteurs et glissements programmatiques](https://vue-dnd-kit.dev/docs/guides/sensors).
 
 Ci-dessous, un petit capteur personnalisé (lancé avec `useSensor`) fait glisser les pièces du
 plateau depuis sa mini-carte, à côté des capteurs propres au provider.
@@ -97,4 +97,4 @@ plateau depuis sa mini-carte, à côté des capteurs propres au provider.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

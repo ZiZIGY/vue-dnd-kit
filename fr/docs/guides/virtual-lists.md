@@ -1,10 +1,10 @@
 ---
 title: "Listes virtuelles"
 description: "Triez des milliers de lignes avec TanStack Virtual ou le useVirtualList de VueUse — donnez le brouillon au virtualiseur, utilisez l'id des lignes comme clé, et gardez la ligne glissée montée."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Le tri est piloté par les données : le brouillon `items` est un nouveau tableau à chaque
 réordonnancement, les lignes ont pour clé leur item, et les animations n'ont besoin que des
@@ -415,8 +415,8 @@ recette TanStack avec `rangeExtractor`. La liste vous dit de quelle ligne il s'a
 
 `makeSortableTree` renvoie un `items` à plat des lignes visibles : un arbre se virtualise donc
 comme une liste, avec `node.key` comme clé, et `activeIndex` et `activeKey` qui désignent la
-ligne à garder montée. Voir les [arbres](https://zizigy.github.io/docs/guides/trees).
+ligne à garder montée. Voir les [arbres](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

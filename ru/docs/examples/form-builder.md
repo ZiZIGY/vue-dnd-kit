@@ -1,10 +1,10 @@
 ---
 title: "Конструктор форм"
 description: "Конструктор форм на Nuxt UI — поля перетаскиваются из палитры, ставятся рядом в строках, редактируются в панели, затем заполняются в живом превью с валидацией и экспортируются как код Vue."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/form-builder"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/form-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="Перетащите поле в форму, рядом с другим — для колонок" name="form-builder" title="Конструктор форм">
 
@@ -120,7 +120,7 @@ const { isOver, isAccepting } = makeSortableList(el, {
 ## Один стор, один Undo: списки, которые никогда не записывают
 
 Каждый список конструктора получает элементы из геттера, поэтому библиотека никогда их не
-записывает ([управляемый список](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)). Их `onDrop` — это
+записывает ([управляемый список](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)). Их `onDrop` — это
 `form.drop`: он отменяет запись и передаёт форме `event.result` — новые массивы каждого списка,
 который меняет бросок. Id списков говорят, что такое каждый массив: поля строки, порядок строк или
 строка, которую нужно создать.
@@ -332,12 +332,12 @@ Zod, состояние `reactive` и строки как сетки, котор
 «New date field: a new row above row 3». `form.describe` превращает позицию, которую даёт
 библиотека (id списка и индекс), в эти слова.
 
-Подробнее: [списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists) ·
-[линия вставки](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[оверлей](https://zizigy.github.io/docs/guides/overlay) ·
-[стилизация: Tailwind и UI-киты](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists) ·
+[линия вставки](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[оверлей](https://vue-dnd-kit.dev/docs/guides/overlay) ·
+[стилизация: Tailwind и UI-киты](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

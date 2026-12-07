@@ -1,10 +1,10 @@
 ---
 title: "Allgemeine Typen"
 description: "Die kleinen Typen, auf die jede API-Seite verweist – Schlüssel, Koordinaten, Rechtecke, Element-Refs und reaktive Optionen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Reaktive Optionen
 
@@ -92,4 +92,4 @@ kennzeichnen sie mit **Wert · Ref · Getter**.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

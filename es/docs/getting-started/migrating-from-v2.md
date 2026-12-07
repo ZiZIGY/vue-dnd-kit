@@ -1,10 +1,10 @@
 ---
 title: "Migrar desde la v2"
 description: "Pasa una app de la v2 a la v3 — qué cambió y por qué, la actualización, un mapa de cada API de la v2 a su sustituta en la v3, código de antes y después para los casos habituales, y los escollos."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 La v3 es una reescritura de la v2. El modelo se mantiene: un provider, y composables que llamas sobre
 tus propios elementos. Pero la mayoría de los nombres y de las opciones cambiaron, la ordenación pasó
@@ -657,7 +657,7 @@ Props nuevas sin equivalente en la v2: `activation`, `modifiers`, `sensors`, `an
 `dropAnimation`, `animateChanges`, `haptics`, `copyModifier`, `overlayFit`, `overlayClass`,
 `overlayTransition`, `overlayPreviews`, `announcements`, `screenReaderInstructions` y
 `defaultStyles`. El provider también emite `drag-start`, `drag-move`, `drag-over`, `drag-end`,
-`drag-cancel`, `drag-resume` y `drag-settle`. Todo está en [la guía del provider](https://zizigy.github.io/docs/guides/provider).
+`drag-cancel`, `drag-resume` y `drag-settle`. Todo está en [la guía del provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 ### Leer el estado: `useDnD`
 
@@ -1014,7 +1014,7 @@ Props nuevas sin equivalente en la v2: `activation`, `modifiers`, `sensors`, `an
 </table>
 
 Los eventos pasaron a `useDnDMonitor`: consulta [eventos y decisiones de drop](#events-and-drop-decisions).
-Las formas completas están en la [API de useDnD](https://zizigy.github.io/docs/api/use-dnd).
+Las formas completas están en la [API de useDnD](https://vue-dnd-kit.dev/docs/api/use-dnd).
 
 ### `makeDraggable`
 
@@ -2395,7 +2395,7 @@ Las formas completas están en la [API de useDnD](https://zizigy.github.io/docs/
 </table>
 
 El código de antes y después está [más abajo](#a-sortable-list). Todo sobre las listas está en
-[listas ordenables](https://zizigy.github.io/docs/guides/sortable-lists) y [listas que comparten ítems](https://zizigy.github.io/docs/guides/shared-lists).
+[listas ordenables](https://vue-dnd-kit.dev/docs/guides/sortable-lists) y [listas que comparten ítems](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ### Grupos
 
@@ -2568,7 +2568,7 @@ La v2 tenía una sola opción `groups` para todo. La v3 la divide en dos:
 </table>
 
 Una lista sin `group` es un grupo propio y no intercambia con ninguna otra lista. En la v2, una zona
-sin grupos lo aceptaba todo. Consulta [qué arrastres acepta un destino](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+sin grupos lo aceptaba todo. Consulta [qué arrastres acepta un destino](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ### El overlay
 
@@ -2902,7 +2902,7 @@ sin grupos lo aceptaba todo. Consulta [qué arrastres acepta un destino](https:/
 </tbody>
 </table>
 
-Más en [la guía del overlay](https://zizigy.github.io/docs/guides/overlay).
+Más en [la guía del overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ### Selección y multi-drag
 
@@ -3138,7 +3138,7 @@ Más en [la guía del overlay](https://zizigy.github.io/docs/guides/overlay).
 </tbody>
 </table>
 
-Más en [multi-drag y selección](https://zizigy.github.io/docs/guides/multi-drag).
+Más en [multi-drag y selección](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 ### Ejes, límites y ajuste
 
@@ -3282,7 +3282,7 @@ Más en [multi-drag y selección](https://zizigy.github.io/docs/guides/multi-dra
 </tbody>
 </table>
 
-Más en [ejes, límites y cuadrículas](https://zizigy.github.io/docs/guides/constraints).
+Más en [ejes, límites y cuadrículas](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ### Desplazamiento automático
 
@@ -3592,7 +3592,7 @@ Más en [ejes, límites y cuadrículas](https://zizigy.github.io/docs/guides/con
 </tbody>
 </table>
 
-Más en [accesibilidad](https://zizigy.github.io/docs/guides/accessibility).
+Más en [accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ### Eventos y decisiones de drop
 
@@ -3970,8 +3970,8 @@ esa es la tarea de `onBeforeDrop`, en listas, árboles, destinos de drop y monit
 </table>
 
 Los monitores responden primero, luego el destino. Después se ejecuta el `onDrop` del destino, una
-lista escribe sus nuevos arrays y le sigue `onDragEnd`. Más en [decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions)
-y en la [API de eventos](https://zizigy.github.io/docs/api/events).
+lista escribe sus nuevos arrays y le sigue `onDragEnd`. Más en [decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions)
+y en la [API de eventos](https://vue-dnd-kit.dev/docs/api/events).
 
 ### Tipos
 
@@ -4470,7 +4470,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </table>
 
 `modules: ['@vue-dnd-kit/nuxt']` en `nuxt.config.ts` se queda como estaba. Consulta
-[instalación](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[instalación](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Antes y después
 
@@ -4747,7 +4747,7 @@ makeSortableList(el, {
 
 Para un store de Pinia u otro estado que no escribes directamente, pasa `items` como getter, llama a
 `e.preventDefault()` en `onDrop` y aplica `e.result`: consulta
-[listas controladas](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[listas controladas](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 ### Un overlay personalizado
 
@@ -4839,7 +4839,7 @@ El slot del provider cambia de la misma forma, y tu componente ya no se posicion
 ```
 
 Una aparición que envolvía `DragPreview` en un `<Transition>` pasa a ser `overlay-class` con
-`@starting-style`: consulta [levantar, inclinar, asentar](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+`@starting-style`: consulta [levantar, inclinar, asentar](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ### Un drop que confirmas
 
@@ -4949,4 +4949,4 @@ payload.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Construtor de páginas"
 description: "Uma landing page montada com arrastar e soltar — seções de uma paleta que viram a coisa real sobre a página, elementos movidos entre colunas, uma árvore de camadas sobre os mesmos dados, edição inline, larguras de dispositivo e desfazer."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="Arraste uma seção ou um elemento para a página; clique duas vezes em um texto para editá-lo" name="page-builder" title="Construtor de páginas">
 
@@ -254,11 +254,11 @@ O desfazer coloca um snapshot de volta. As listas têm `animateChanges` ligado, 
 moveu desliza até lá, assim como as seções que a barra de ferramentas move para cima e para baixo;
 as seções adicionadas aparecem esmaecendo e as apagadas somem.
 
-Leia mais: [Listas ordenáveis](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[Listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists) · [Árvores](https://zizigy.github.io/docs/guides/trees) ·
-[O overlay](https://zizigy.github.io/docs/guides/overlay) · [Animações](https://zizigy.github.io/docs/guides/animations) ·
-[Acessibilidade](https://zizigy.github.io/docs/guides/accessibility)
+Leia mais: [Listas ordenáveis](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[Listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [Árvores](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[O overlay](https://vue-dnd-kit.dev/docs/guides/overlay) · [Animações](https://vue-dnd-kit.dev/docs/guides/animations) ·
+[Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

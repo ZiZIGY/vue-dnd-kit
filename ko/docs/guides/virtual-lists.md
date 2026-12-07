@@ -1,10 +1,10 @@
 ---
 title: "가상 리스트"
 description: "TanStack Virtual이나 VueUse의 useVirtualList로 수천 개의 행을 정렬합니다. 가상화 도구에 초안을 넘기고, 행을 id로 식별하고, 드래그 중인 행을 마운트된 상태로 유지하세요."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 정렬은 데이터 중심입니다. 초안 `items`는 순서가 바뀔 때마다 새 배열이 되고, 행은 항목으로
 식별되며, 애니메이션에는 마운트된 행만 있으면 됩니다. 그래서 배열로 렌더링하는 가상화 도구라면 무엇이든
@@ -409,8 +409,8 @@ const virtualizer = useVirtualizer(
 
 `makeSortableTree`는 보이는 행으로 된 평평한 `items`를 반환하므로, 트리도 리스트처럼 가상화됩니다.
 `node.key`로 식별하고, `activeIndex`와 `activeKey`로 마운트를 유지할 행을 알 수 있습니다.
-[트리](https://zizigy.github.io/docs/guides/trees)를 참고하세요.
+[트리](https://vue-dnd-kit.dev/docs/guides/trees)를 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

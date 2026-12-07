@@ -1,17 +1,17 @@
 ---
 title: "Animations"
 description: "Les options et les hooks des animations — le tri, le dépôt, et les changements qui ne viennent pas d'un glissement."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/animations"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Les props `animation` (déplacements de mise en page pendant le tri), `dropAnimation`
 (l'atterrissage de l'overlay) et `animateChanges` (changements de données qui ne viennent pas d'un
 glissement) du provider acceptent `false`, des options, ou votre propre fonction — pour GSAP ou
 motion. Les listes et les arbres peuvent redéfinir `animation` et `animateChanges` ; les éléments
 déplaçables, les items et les listes peuvent apporter leur propre `dropAnimation`, et les cibles
-de dépôt une `overDropAnimation`. Voir [Animations](https://zizigy.github.io/docs/guides/animations).
+de dépôt une `overDropAnimation`. Voir [Animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ```vue
 <DnDProvider :animation="{ duration: 180, easing: 'ease-out' }" :drop-animation="false" />
@@ -102,4 +102,4 @@ Chaque couloir ci-dessous est un provider à part entière, qui donne à `animat
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "A Vue DnD Kit tab in the Vue DevTools and the Nuxt DevTools — a live mini-map, a joystick that drags for real, live option editing and a log of every drag."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` adds a **Vue DnD Kit** tab to the Vue DevTools (`vite-plugin-vue-devtools`)
 and to the Nuxt DevTools. It shows every list, tree and drop target of the page in a live
@@ -252,12 +252,12 @@ up and moves that way, faster the farther the knob is from the center. Let go an
 **Drop** and **Cancel** end the drag.
 
 It is a real pointer drag of a sensor named `devtools`, made with the public
-[sensor API](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own): lists sort under it, containers
+[sensor API](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own): lists sort under it, containers
 auto-scroll at their edges, and `onBeforeDrop` and `onDrop` run as for any drag. Disabled items
 aren't picked up. A keyboard drag the page started can be steered too.
 
 Items of sortable lists also get buttons: up, down, to the start, to the end, to another list of
-the group. Each is one keyboard drag of [`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+the group. Each is one keyboard drag of [`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 Below the joystick, a large copy of what the overlay shows.
 
 <table>
@@ -719,4 +719,4 @@ nothing but what you ask for: the drags, the selection and the option overrides.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

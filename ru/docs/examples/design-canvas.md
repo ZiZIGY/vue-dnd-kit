@@ -1,10 +1,10 @@
 ---
 title: "Холст для дизайна"
 description: "Редактор в духе Figma — фреймы и слои на масштабируемом холсте, умные направляющие, рамка выделения, Alt для дублирования и панель слоёв, которая и есть дерево дизайна."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="Перетащите слой в другой фрейм; нарисуйте рамку, Shift-кликните, удерживайте Alt, чтобы бросать копии" name="design-canvas" title="Холст для дизайна">
 
@@ -227,12 +227,12 @@ makeSortableTree(tree, {
 между холстом и фреймами (`keyboardMode: 'droppables'`). Остальные сочетания клавиш перечислены в
 панели Design, когда ничего не выделено.
 
-Подробнее: [drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[свой модификатор](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[правила для части страницы](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[выделение рамкой](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[деревья](https://zizigy.github.io/docs/guides/trees)
+Подробнее: [drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[свой модификатор](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[правила для части страницы](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[выделение рамкой](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[деревья](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

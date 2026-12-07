@@ -1,10 +1,10 @@
 ---
 title: "Сенсоры"
 description: "Что превращает ввод в драги — встроенные сенсоры указателя и клавиатуры и API для собственных."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -18,7 +18,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 Сенсор лишь говорит «тащи этот элемент отсюда», затем — куда он сдвинулся и что его бросили или
 отменили; остальное проверяет провайдер (что можно перетаскивать, активацию, один драг за раз).
-См. [сенсоры и программное перетаскивание](https://zizigy.github.io/docs/guides/sensors).
+См. [сенсоры и программное перетаскивание](https://vue-dnd-kit.dev/docs/guides/sensors).
 
 Ниже небольшой собственный сенсор (запущенный через `useSensor`) перетаскивает фигуры доски с
 миникарты, рядом с собственными сенсорами провайдера.
@@ -97,4 +97,4 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

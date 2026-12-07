@@ -1,10 +1,10 @@
 ---
 title: "useDnD e monitores"
 description: "O estado do arraste e seus eventos, em qualquer lugar sob o provider — e o próprio provider, entregue a outro app Vue."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/use-dnd"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/use-dnd"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="32rem" hint="Selecione fichas, segure a ficha c, arraste sobre o painel travado" name="api-use-dnd">
 
@@ -27,7 +27,7 @@ const dragging = computed(() => status.value === 'dragging');
 
 O estado do arraste do provider, reativo. `active` e `over` são limpos assim que o drop é
 decidido, enquanto o overlay ainda pousa. `addWindow(popup)` faz o provider funcionar em outra
-janela do app (veja [o guia do provider](https://zizigy.github.io/docs/guides/provider#other-windows-of-the-app)).
+janela do app (veja [o guia do provider](https://vue-dnd-kit.dev/docs/guides/provider#other-windows-of-the-app)).
 
 <api-table name="DnDState">
 
@@ -59,7 +59,7 @@ useDnDMonitor({
 ```
 
 Os seus monitores são consultados sobre um drop (`onBeforeDrop`) antes do alvo. Os payloads
-estão na [página de eventos](https://zizigy.github.io/docs/api/events).
+estão na [página de eventos](https://vue-dnd-kit.dev/docs/api/events).
 
 <api-table name="DnDMonitor">
 
@@ -103,4 +103,4 @@ provideDnDContext(widget, context);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

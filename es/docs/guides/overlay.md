@@ -1,10 +1,10 @@
 ---
 title: "El overlay"
 description: "Lo que sigue al puntero mientras arrastras — el clon por defecto y cómo darle estilo, componentes de overlay que cambian mientras arrastras, varios ítems a la vez, su tamaño y dónde se renderiza."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Mientras arrastras, una caja sigue al puntero: el **overlay**. El propio elemento arrastrado se
 queda donde estaba, como el hueco en el que aterrizará. Al soltar, el overlay vuela hasta ese
@@ -125,7 +125,7 @@ Un aspecto levantado mientras arrastras, que desaparece al aterrizar:
 La caja se mueve con `transform` y recibe su tamaño como `width` y `height`: da estilo a lo que
 hay dentro, no a la caja. El clon la llena, con `width: 100%`, `height: 100%` y `transform: none`
 en su raíz: gíralo o agrándalo con las propiedades `rotate` y `scale`, que animan tanto las transiciones como
-los keyframes. Recetas en [animaciones](https://zizigy.github.io/docs/guides/animations).
+los keyframes. Recetas en [animaciones](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Componentes de overlay
 
@@ -480,7 +480,7 @@ mientras aterriza se reproducen hasta el final, durante dos segundos como máxim
 
 Las carpetas también hacen aterrizar la píldora a su manera, dentro del icono de la carpeta: un
 destino también puede tener una `overDropAnimation`. Consulta
-[animaciones](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target).
+[animaciones](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target).
 
 ## Dónde iría el drop: `to`
 
@@ -528,7 +528,7 @@ arrastre está sobre él y él lo acepta. Lo que se mostraría en otro caso es s
 3. El `overlay` de su lista o de su árbol.
 4. El slot `#overlay` del provider, salvo que no renderice nada.
 5. El clon por defecto. En un multi-drag, una columna o un montón de clones: consulta
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay).
 
 Si un arrastre tiene overlay o no (`overlay: false`) se decide cuando empieza. Qué componente se
 muestra se lee en vivo: una ref cambiada a mitad del arrastre lo cambia, y lo mismo pasa al entrar
@@ -582,13 +582,13 @@ soltar en el hueco de su propio ítem. Gira sus envoltorios con `transform` (no 
 `rotate`): el aterrizaje lo deshace por el camino. Pon el aspecto del ítem (esquinas, sombra)
 en la propia vista previa, como hace `class="face"`: los envoltorios se quedan en la caja.
 
-La [guía de multi-drag](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items) tiene un
+La [guía de multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items) tiene un
 overlay que muestra un contador y los títulos en lugar de los clones.
 
 ## Tamaño: `overlayFit`
 
 Sobre una lista de otros tamaños, la caja toma el tamaño del hueco donde aterrizará. El
-`overlayFit` del provider lo cambia; la [página de DnDProvider](https://zizigy.github.io/docs/api/dnd-provider) tiene una
+`overlayFit` del provider lo cambia; la [página de DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider) tiene una
 demo con una lista estrecha y otra ancha.
 
 <table>
@@ -658,7 +658,7 @@ cambiar al aspecto de la lista sobre la que está, y llena la caja a cualquier t
 El provider teletransporta el overlay a `body`. Un `<dialog>` modal (abierto con `showModal()`)
 está en la top layer, por encima de todo lo que hay en `body`, así que un overlay ahí quedaría
 oculto debajo. Apunta `overlayTo` a un selector o a un elemento dentro del dialog. La
-[página de DnDProvider](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders) tiene un dialog para
+[página de DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders) tiene un dialog para
 probarlo con y sin él:
 
 ```vue [index.vue]
@@ -705,10 +705,10 @@ const style = computed(() =>
 );
 ```
 
-Consulta [arrastrar y soltar](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay). Cómo aterriza un
+Consulta [arrastrar y soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay). Cómo aterriza un
 arrastre con caja lo decide su `dropAnimation`: la del destino de drop (`overDropAnimation`), la del ítem (o la de su
-lista) o la del provider. Consulta [animaciones](https://zizigy.github.io/docs/guides/animations#the-drop).
+lista) o la del provider. Consulta [animaciones](https://vue-dnd-kit.dev/docs/guides/animations#the-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "ドロップの判断"
 description: "ドロップを受け入れる、拒否する、保留する——ドラッグ中または離したときのルール、マルチドラッグの一部、ダイアログ、先に同意が必要なサーバー、拒否権を持つモニター、すべてのターゲットの外へのドロップ。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/drop-decisions"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/drop-decisions"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 カードを **Done** へドラッグしてみましょう。ドロップはあなたの答えを待ちます：カードを移動する、別の場所へドラッグし続ける、キャンセルする。
 
@@ -107,7 +107,7 @@ makeSortableList(listRef, {
 </tbody>
 </table>
 
-リストとツリーは `SortableDropEvent` を渡します：`keys`、`items`、`from`、`to`、`mode`、`sameList`、そして `result`（ドロップで変わるすべてのリストの新しい配列）です。ドロップターゲットとモニターは汎用の `DnDEvent` を受け取ります：`active`、`over`、`position`、`source`。[イベント](https://zizigy.github.io/docs/api/events)を参照してください。
+リストとツリーは `SortableDropEvent` を渡します：`keys`、`items`、`from`、`to`、`mode`、`sameList`、そして `result`（ドロップで変わるすべてのリストの新しい配列）です。ドロップターゲットとモニターは汎用の `DnDEvent` を受け取ります：`active`、`over`、`position`、`source`。[イベント](https://vue-dnd-kit.dev/docs/api/events)を参照してください。
 
 ## ドラッグ中のルールか、離したときのルールか
 
@@ -293,7 +293,7 @@ makeSortableList(list, {
 });
 ```
 
-[マルチドラッグ](https://zizigy.github.io/docs/guides/multi-drag)では、返したキーのアイテムがまとめて着地し、残りは元の場所に戻ります。その後 `onDrop` はそれらを `e.accepted` と `e.rejected` で受け取り、その `e.result` が最終的な結果です。空の配列は何も受け入れないことを意味し、ドロップは拒否されます。
+[マルチドラッグ](https://vue-dnd-kit.dev/docs/guides/multi-drag)では、返したキーのアイテムがまとめて着地し、残りは元の場所に戻ります。その後 `onDrop` はそれらを `e.accepted` と `e.rejected` で受け取り、その `e.result` が最終的な結果です。空の配列は何も受け入れないことを意味し、ドロップは拒否されます。
 
 ## ドラッグを続ける：'continue'
 
@@ -565,8 +565,8 @@ const { items } = makeSortableList(dock, {
 </tbody>
 </table>
 
-ドロップ時に読み取られるので、ref やゲッターで切り替えられます。ゴミ箱ゾーンは同じことを意図的に行います：`makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`。[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop)を参照してください。
+ドロップ時に読み取られるので、ref やゲッターで切り替えられます。ゴミ箱ゾーンは同じことを意図的に行います：`makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`。[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

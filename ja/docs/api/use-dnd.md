@@ -1,10 +1,10 @@
 ---
 title: "useDnD とモニター"
 description: "ドラッグの状態とイベントを、プロバイダーの下のどこからでも。そしてプロバイダー自体を別の Vue アプリに渡す方法。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/use-dnd"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/use-dnd"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="32rem" hint="トークンを選択し、トークン c を長押しして、ロックされたパッドの上にドラッグしてみましょう" name="api-use-dnd">
 
@@ -25,7 +25,7 @@ const { status, active, over, selection, cancel } = useDnD();
 const dragging = computed(() => status.value === 'dragging');
 ```
 
-プロバイダーのドラッグの、リアクティブな状態です。`active` と `over` は、ドロップが決まった時点で、オーバーレイがまだ着地している間にクリアされます。`addWindow(popup)` を使うと、プロバイダーはアプリの別のウィンドウでも動作します（[プロバイダーのガイド](https://zizigy.github.io/docs/guides/provider#other-windows-of-the-app)を参照）。
+プロバイダーのドラッグの、リアクティブな状態です。`active` と `over` は、ドロップが決まった時点で、オーバーレイがまだ着地している間にクリアされます。`addWindow(popup)` を使うと、プロバイダーはアプリの別のウィンドウでも動作します（[プロバイダーのガイド](https://vue-dnd-kit.dev/docs/guides/provider#other-windows-of-the-app)を参照）。
 
 <api-table name="DnDState">
 
@@ -56,7 +56,7 @@ useDnDMonitor({
 });
 ```
 
-ドロップ（`onBeforeDrop`）については、ターゲットより先にあなたのモニターに問い合わせます。ペイロードは[イベントのページ](https://zizigy.github.io/docs/api/events)にあります。
+ドロップ（`onBeforeDrop`）については、ターゲットより先にあなたのモニターに問い合わせます。ペイロードは[イベントのページ](https://vue-dnd-kit.dev/docs/api/events)にあります。
 
 <api-table name="DnDMonitor">
 
@@ -100,4 +100,4 @@ provideDnDContext(widget, context);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

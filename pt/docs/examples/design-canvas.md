@@ -1,10 +1,10 @@
 ---
 title: "Canvas de design"
 description: "Um editor no estilo Figma — frames e camadas em um canvas com zoom, guias inteligentes, seleção por retângulo, Alt para duplicar e um painel de camadas que é a árvore do design."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="Arraste uma camada para o outro frame; desenhe um retângulo, use Shift-clique, segure Alt para soltar cópias" name="design-canvas" title="Canvas de design">
 
@@ -228,12 +228,12 @@ arraste, as setas empurram a seleção um pixel. Uma ferramenta é pega do mesmo
 dela pulam entre o canvas e os frames (`keyboardMode: 'droppables'`). Os outros atalhos estão listados
 no painel Design quando nada está selecionado.
 
-Leia mais: [Arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Um modificador seu](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Regras para uma parte da página](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Seleção por retângulo](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Árvores](https://zizigy.github.io/docs/guides/trees)
+Leia mais: [Arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Um modificador seu](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Regras para uma parte da página](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Seleção por retângulo](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Árvores](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

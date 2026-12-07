@@ -1,10 +1,10 @@
 ---
 title: "Form builder"
 description: "A form builder made with Nuxt UI — fields dragged from a palette, set side by side in rows, edited in a panel, then filled in a live preview with validation and exported as Vue code."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/form-builder"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/form-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="Drag a field into the form, beside another one for columns" name="form-builder" title="Form builder">
 
@@ -121,7 +121,7 @@ and the gaps between them in turn.
 ## One store, one Undo: lists that never write
 
 Every list of the builder gets its items from a getter, so the library never writes them (a
-[controlled list](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)). Their `onDrop` is `form.drop`: it
+[controlled list](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)). Their `onDrop` is `form.drop`: it
 cancels the write and hands `event.result`, the new arrays of every list the drop changes, to the
 form. The list ids say what each array is: the fields of a row, the order of the rows, or a row
 to make.
@@ -333,12 +333,12 @@ The provider's `announcements` speak the builder's words: "Work email: row 2, co
 "New date field: a new row above row 3". `form.describe` turns the position the library gives
 (a list id and an index) into those words.
 
-Read more: [Lists that share items](https://zizigy.github.io/docs/guides/shared-lists) ·
-[An insertion line](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[The overlay](https://zizigy.github.io/docs/guides/overlay) ·
-[Styling: Tailwind and UI kits](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists) ·
+[An insertion line](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[The overlay](https://vue-dnd-kit.dev/docs/guides/overlay) ·
+[Styling: Tailwind and UI kits](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

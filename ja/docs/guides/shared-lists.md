@@ -1,10 +1,10 @@
 ---
 title: "アイテムを共有するリスト"
 description: "同じグループのリストはアイテムを移動、コピー、入れ替えできます——列全体がドロップを受け入れ、pull と put が出入りを決め、パレットはコピーし、制御されたリストは各ドロップを元に戻す履歴付きのストアに適用します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="ストーリーをリスト間で動かし、ドロップ領域をオフ・オンしてみましょう" name="sprint-planning">
 
@@ -201,7 +201,7 @@ const shortlist = reactive({
 
 ドラッグから問い合わせがあると、自分のアイテムを読み取ります。いっぱいにすると次のファイルを拒否し、その理由をヘッダーに表示します。
 
-型の異なる複数の選択中アイテムをドラッグする場合、`acceptMode` は `'all'`（デフォルト）か `'some'` のどちらが `put` を通る必要があるかを指定します。`'some'` では、通ったものが着地し、それ以外は元の位置に戻ります。[マルチドラッグ](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some)を参照してください。
+型の異なる複数の選択中アイテムをドラッグする場合、`acceptMode` は `'all'`（デフォルト）か `'some'` のどちらが `put` を通る必要があるかを指定します。`'some'` では、通ったものが着地し、それ以外は元の位置に戻ります。[マルチドラッグ](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some)を参照してください。
 
 ### リストごとに 1 つのグループ
 
@@ -258,15 +258,15 @@ makeSortableList(list, {
 
  を押していてもコピーになります。`clone` 関数を持つリストならどれからでも可能で、コピーはその関数が作ります。キーはプロバイダーの `copyModifier` で変更でき、`null` でオフにできます。
 - いずれの場合も、アイテムの移動元のリストには `clone` が必要です。`clone` は**新しいキー**を持つコピーを返す必要があります。`clone` がなければ何もコピーされません。
-- ドロップイベントは `mode: 'copy'` を持ち、`e.items` はコピーです。オーバーレイコンポーネントも `mode` を受け取るので、コピー中に「+」を表示できます（[オーバーレイ](https://zizigy.github.io/docs/guides/overlay)を参照）。
+- ドロップイベントは `mode: 'copy'` を持ち、`e.items` はコピーです。オーバーレイコンポーネントも `mode` を受け取るので、コピー中に「+」を表示できます（[オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay)を参照）。
 
 ## リスト間での入れ替え
 
-同じグループの 2 つのリストがどちらも `behavior: 'swap'` を持つ場合、互いの間でアイテムを入れ替えます。ドラッグ中のアイテムがホバーされたアイテムの場所に入り、ホバーされたアイテムはドラッグ中のアイテムのリストへ移ります。ホバーされたアイテムは自分のリストから出ること（`pull: true`）と、もう一方へ入ること（`put`）が許可されている必要があります。[並べ替え可能なリスト](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)のオンコール当番表は、2 つの列の間で入れ替えを行います。
+同じグループの 2 つのリストがどちらも `behavior: 'swap'` を持つ場合、互いの間でアイテムを入れ替えます。ドラッグ中のアイテムがホバーされたアイテムの場所に入り、ホバーされたアイテムはドラッグ中のアイテムのリストへ移ります。ホバーされたアイテムは自分のリストから出ること（`pull: true`）と、もう一方へ入ること（`put`）が許可されている必要があります。[並べ替え可能なリスト](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)のオンコール当番表は、2 つの列の間で入れ替えを行います。
 
 ## 通常のドラッグ可能な要素
 
-リストは `createItem` を持っていれば、`makeDraggable` でドラッグされたアイテム（チップ、テンプレート、ツリーのファイル）を受け入れます。`group.put` はそれらについても `from: null` で判断します。[通常のドラッグ可能な要素をリストへ](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list)を参照してください。
+リストは `createItem` を持っていれば、`makeDraggable` でドラッグされたアイテム（チップ、テンプレート、ツリーのファイル）を受け入れます。`group.put` はそれらについても `from: null` で判断します。[通常のドラッグ可能な要素をリストへ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list)を参照してください。
 
 ## 外へのドロップ
 
@@ -332,7 +332,7 @@ makeSortableList(list, {
 </tbody>
 </table>
 
-`'remove'` はまずリストの `onBeforeDrop` に問い合わせます。その後、リストの `onDrop` が `to.index === -1` で実行され、`e.result` にはアイテムを除いたリストが入ります。ドロップを受け入れるゴミ箱も同じように動作します：[ゴミ箱ゾーン](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones)を参照。
+`'remove'` はまずリストの `onBeforeDrop` に問い合わせます。その後、リストの `onDrop` が `to.index === -1` で実行され、`e.result` にはアイテムを除いたリストが入ります。ドロップを受け入れるゴミ箱も同じように動作します：[ゴミ箱ゾーン](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones)を参照。
 
 ## 制御されたリスト
 
@@ -374,8 +374,8 @@ const undo = () => {
 - `preventDefault()` は `result` のすべてのリストへの書き込みをスキップします。どこにも適用しなければ、リストはそのままで、アイテムは元の位置に戻ります。
 - 読み取り専用のリストのドロップをライブラリに任せたままにすると、開発ビルドで警告が出ます：何も変わらないためです。
 
-ドロップが着地する前にサーバーへ保存する、あるいは先にユーザーに確認するには、[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)を参照してください。リストのすべてのオプションは [makeSortableList API](https://zizigy.github.io/docs/api/make-sortable-list) にあります。
+ドロップが着地する前にサーバーへ保存する、あるいは先にユーザーに確認するには、[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)を参照してください。リストのすべてのオプションは [makeSortableList API](https://vue-dnd-kit.dev/docs/api/make-sortable-list) にあります。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

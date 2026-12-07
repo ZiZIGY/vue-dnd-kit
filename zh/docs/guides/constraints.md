@@ -1,10 +1,10 @@
 ---
 title: "轴、边界与网格"
 description: "把拖拽锁定在一个轴上、限制在一个盒子内、吸附到网格或你自己的参考线——可用于单个项、一个列表或页面的整个部分。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 拖拽可以被固定在一个轴上、限制在一个盒子内、吸附到网格，或按你自己的规则调整。这些规则就是**修饰器**：它们在每一帧调整拖拽的偏移。可以把它们设置在一个可拖拽元素、一个列表或页面的一部分上，浮层、放置目标和放置都会遵循它们。
 
@@ -428,7 +428,7 @@ const modifiers = [magnet, restrictToParent];
 </tbody>
 </table>
 
-修饰器在每一帧运行：让它们保持快速、没有副作用。上面的参考线是在监听器的 `onDragMove` 中根据拖拽的 `delta` 画出的，`delta` 是经过所有修饰器之后的偏移。类型见[修饰器](https://zizigy.github.io/docs/api/modifiers)。
+修饰器在每一帧运行：让它们保持快速、没有副作用。上面的参考线是在监听器的 `onDragMove` 中根据拖拽的 `delta` 画出的，`delta` 是经过所有修饰器之后的偏移。类型见[修饰器](https://vue-dnd-kit.dev/docs/api/modifiers)。
 
 ## 顺序
 
@@ -596,7 +596,7 @@ const { isDragging } = makeDragArea(area, {
 </tbody>
 </table>
 
-每个选项都接受值、ref 或 getter，在按下或拖拽开始时读取。区域返回 `isDragging`（一个从这里开始的拖拽正在进行，就像上面高亮的边框显示的那样）和 `isAutoScrolling`（自动滚动正在滚动它的容器）。完整参考：[makeDragArea](https://zizigy.github.io/docs/api/make-drag-area)。
+每个选项都接受值、ref 或 getter，在按下或拖拽开始时读取。区域返回 `isDragging`（一个从这里开始的拖拽正在进行，就像上面高亮的边框显示的那样）和 `isAutoScrolling`（自动滚动正在滚动它的容器）。完整参考：[makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area)。
 
 ### 区域如何组合
 
@@ -606,7 +606,7 @@ const { isDragging } = makeDragArea(area, {
 
 <note>
 
-为什么不在画板外面再包一个 `DnDProvider`？provider 之间相互独立：拖拽永远不会从一个跨到另一个，所以画板中的项永远无法离开它。只有当页面的某一部分需要自己的 provider 级设置，并且其中的项留在其内时，才嵌套 provider。见 [provider](https://zizigy.github.io/docs/guides/provider)。
+为什么不在画板外面再包一个 `DnDProvider`？provider 之间相互独立：拖拽永远不会从一个跨到另一个，所以画板中的项永远无法离开它。只有当页面的某一部分需要自己的 provider 级设置，并且其中的项留在其内时，才嵌套 provider。见 [provider](https://vue-dnd-kit.dev/docs/guides/provider)。
 
 </note>
 
@@ -626,8 +626,8 @@ useDnDMonitor({
 });
 ```
 
-更多关于自由拖拽和放置目标的内容，见[拖放](https://zizigy.github.io/docs/guides/drag-and-drop)。
+更多关于自由拖拽和放置目标的内容，见[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

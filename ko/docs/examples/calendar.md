@@ -1,10 +1,10 @@
 ---
 title: "주간 캘린더"
 description: "주간 일정표. 일정을 요일과 15분 단위로 옮기고, 가장자리로 늘리고, 빈 시간에 그리고, 종일 일정으로 만들고, 작업 목록에서 계획하며, 실행 취소할 수 있습니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/calendar"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/calendar"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="일정을 옮기거나 늘리거나, 빈 시간에 새로 그려 보세요" name="calendar" title="주간 캘린더">
 
@@ -181,13 +181,13 @@ useDnDMonitor({
 주간은 화살표 키로 바뀐 시간을 읽어 주고("Tuesday, 10:30 to 11:15"), 토스트는 드롭이 무엇을
 바꿨는지 알려 줍니다. 포커스된 일정에서 Delete를 누르면 삭제되고, Ctrl+Z는 어떤 변경이든 되돌립니다.
 
-더 읽어 보기: [직접 만든 모디파이어](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[페이지 일부를 위한 규칙](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[놓은 자리에 그대로 두기](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[오버레이 없이](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[오버레이 컴포넌트](https://zizigy.github.io/docs/guides/overlay#overlay-components) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [직접 만든 모디파이어](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[페이지 일부를 위한 규칙](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[놓은 자리에 그대로 두기](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[오버레이 없이](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[오버레이 컴포넌트](https://vue-dnd-kit.dev/docs/guides/overlay#overlay-components) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

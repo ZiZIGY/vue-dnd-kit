@@ -1,10 +1,10 @@
 ---
 title: "Ajedrez"
 description: "Un tablero de ajedrez — los movimientos legales se iluminan, la pieza en la mano dice por qué se rechaza una casilla, un peón pregunta en qué se convierte, y un bot responde con arrastres reales."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="Arrastra una pieza blanca, o Tab y Espacio; el bot juega con negras" name="chess" title="Ajedrez">
 
@@ -137,12 +137,12 @@ Undo y New game cambian la posición sin arrastre, así que **glide.ts** los ani
 cada pieza vuela desde donde estaba, en una casilla o en una bandeja, hasta donde está ahora.
 Contra el bot, Undo deshace tu movimiento junto con su respuesta.
 
-Más información: [Decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[El overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Arrastres programáticos](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Cambios de datos: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Accesibilidad](https://zizigy.github.io/docs/guides/accessibility)
+Más información: [Decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[El overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Arrastres programáticos](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Cambios de datos: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

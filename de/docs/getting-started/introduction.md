@@ -1,10 +1,10 @@
 ---
 title: "Einführung"
 description: "Vue DnD Kit ist Drag and Drop für Vue 3 – sortierbare Listen, Kanban-Boards, Bäume, Multi-Drag und Drop-Zonen, von Haus aus animiert und barrierefrei."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit ist Drag and Drop für Vue 3. Sortierbare Listen, Kanban-Boards, Bäume, Multi-Drag,
 Kopieren und Drop-Zonen – von Haus aus animiert, per Tastatur bedienbar und für Screenreader
@@ -213,7 +213,7 @@ ein Gamepad oder einen Sprachbefehl, oder verschiebe Elemente per Code mit
 
 Kommst du von v2? Die API hat sich geändert: Aus `useDnDProvider` wurde `useDnD`, aus
 `makeConstraintArea` und `makeAutoScroll` wurde `makeDragArea`. Sortierbare Listen sind jetzt
-eingebaut. Siehe [Migration von v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+eingebaut. Siehe [Migration von v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 </tip>
 
@@ -223,9 +223,9 @@ eingebaut. Siehe [Migration von v2](https://zizigy.github.io/docs/getting-starte
 - Moderne Browser: Chrome und Edge 104+, Safari 15.4+, Firefox 104+.
 - Funktioniert mit SSR und Nuxt: Das Overlay und die Live-Region werden auf dem Client gemountet.
 
-Weiter: [Installiere es](https://zizigy.github.io/docs/getting-started/installation) und baue dann im
-[Schnellstart](https://zizigy.github.io/docs/getting-started/quick-start) eine erste Liste.
+Weiter: [Installiere es](https://vue-dnd-kit.dev/docs/getting-started/installation) und baue dann im
+[Schnellstart](https://vue-dnd-kit.dev/docs/getting-started/quick-start) eine erste Liste.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

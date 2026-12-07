@@ -1,10 +1,10 @@
 ---
 title: "サンプル"
 description: "コード付きのライブデモ。表示されているファイルはすべて、このページ上で動いています。コピーするか、StackBlitz で開いてください。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 各サンプルは小さな Vue アプリです：`DnDProvider` を持つ `index.vue` と、それが必要とするコンポーネントで構成されています。デモの下にあるコードタブは、そのデモを実際に動かしているファイルそのものです。
 
@@ -76,4 +76,4 @@ Notion 風のブロック。ハンドルで動かし、ネストし、「/」メ
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

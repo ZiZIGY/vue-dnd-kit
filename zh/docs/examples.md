@@ -1,10 +1,10 @@
 ---
 title: "示例"
 description: "附带代码的在线演示——你看到的每个文件都在页面上运行。可以直接复制，或在 StackBlitz 中打开。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 每个示例都是一个小型 Vue 应用：一个带有 `DnDProvider` 的 `index.vue`，以及它需要的组件。演示下方的代码标签页正是运行它的那些文件。
 
@@ -76,4 +76,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

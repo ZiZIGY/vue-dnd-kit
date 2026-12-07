@@ -1,10 +1,10 @@
 ---
 title: "Listas que comparten ítems"
 description: "Las listas de un mismo grupo mueven, copian e intercambian ítems — toda la columna acepta drops, pull y put deciden qué entra y qué sale, las paletas copian y las listas controladas aplican cada drop a un store con historial para deshacer."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="Mueve historias entre las listas; desactiva y vuelve a activar la zona de drop" name="sprint-planning">
 
@@ -229,7 +229,7 @@ motivo en su cabecera.
 
 Cuando se arrastran varios ítems seleccionados de distintos tipos, `acceptMode` indica si deben
 pasar `put` `'all'` (por defecto) o `'some'`. Con `'some'`, los que pasan aterrizan y los demás
-vuelven a su sitio. Consulta [multi-drag](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some).
+vuelven a su sitio. Consulta [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some).
 
 ### Un grupo por lista
 
@@ -297,21 +297,21 @@ desactívala con `null`.
 - En ambos casos, la lista de la que sale el ítem necesita `clone`. Debe devolver la copia con una
 **clave nueva**. Sin `clone`, no se copia nada.
 - El evento de drop tiene `mode: 'copy'`, y `e.items` son las copias. Un componente de overlay
-también recibe `mode`, para mostrar un «+» al copiar (consulta [el overlay](https://zizigy.github.io/docs/guides/overlay)).
+también recibe `mode`, para mostrar un «+» al copiar (consulta [el overlay](https://vue-dnd-kit.dev/docs/guides/overlay)).
 
 ## Intercambiar entre listas
 
 Dos listas de un mismo grupo que tienen ambas `behavior: 'swap'` intercambian ítems entre sí: el
 ítem arrastrado ocupa el sitio del que tiene debajo, y este pasa a la lista del arrastrado. Debe
 poder salir de su lista (`pull: true`) y entrar en la otra (`put`). La rotación de guardias de
-[listas ordenables](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift) intercambia entre sus dos
+[listas ordenables](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift) intercambia entre sus dos
 columnas.
 
 ## Elementos arrastrables simples
 
 Una lista acoge ítems arrastrados con `makeDraggable` (un chip, una plantilla, un archivo de un
 árbol) cuando tiene `createItem`. `group.put` también decide sobre ellos, con `from: null`.
-Consulta [elementos arrastrables simples en una lista](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list).
+Consulta [elementos arrastrables simples en una lista](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list).
 
 ## Soltar fuera
 
@@ -380,7 +380,7 @@ lista:
 
 `'remove'` pregunta primero al `onBeforeDrop` de la lista. Después se ejecuta el `onDrop` de la
 lista con `to.index === -1`, y `e.result` contiene la lista sin los ítems. Una papelera que acepta
-drops funciona igual: consulta [zonas de papelera](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones).
+drops funciona igual: consulta [zonas de papelera](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones).
 
 ## Listas controladas
 
@@ -430,9 +430,9 @@ ningún sitio, las listas se quedan como estaban y los ítems vuelven a su sitio
 biblioteca: no cambiaría nada.
 
 Para guardar en un servidor antes de que el drop aterrice, o para preguntar antes al usuario,
-consulta [decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions). Todas las opciones de las listas están
-en la [API de makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list).
+consulta [decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions). Todas las opciones de las listas están
+en la [API de makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

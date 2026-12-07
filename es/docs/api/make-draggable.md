@@ -1,10 +1,10 @@
 ---
 title: "makeDraggable"
 description: "Hace que un elemento se pueda arrastrar — arrastre libre, o hacia los destinos de drop que lo aceptan."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/api/make-draggable"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/api/make-draggable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDraggable">
 
@@ -17,8 +17,8 @@ const el = useTemplateRef<HTMLElement>('el');
 const { isDragging } = makeDraggable(el, { id: 'card', type: 'card', data: { title } });
 ```
 
-Consulta [Arrastrar y soltar](https://zizigy.github.io/docs/guides/drag-and-drop). Los ítems ordenables también son
-elementos arrastrables: [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) acepta las mismas
+Consulta [Arrastrar y soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop). Los ítems ordenables también son
+elementos arrastrables: [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) acepta las mismas
 opciones y alguna más.
 
 <example height="22rem" hint="Arrastra cada tarjeta. Suéltala y volverá a su sitio" name="draggable">
@@ -45,7 +45,7 @@ opciones y alguna más.
 
 ## Fuera de la página
 
-Lo que lleva un arrastre `native` fuera de la página. Consulta [archivos y otras apps](https://zizigy.github.io/docs/guides/native#out-of-the-page).
+Lo que lleva un arrastre `native` fuera de la página. Consulta [archivos y otras apps](https://vue-dnd-kit.dev/docs/guides/native#out-of-the-page).
 
 <api-table name="NativeDragOptions">
 
@@ -55,4 +55,4 @@ Lo que lleva un arrastre `native` fuera de la página. Consulta [archivos y otra
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

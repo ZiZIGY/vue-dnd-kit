@@ -1,10 +1,10 @@
 ---
 title: "Arquivos e outros apps"
 description: "O arrastar e soltar do próprio navegador, como arrastes da biblioteca — arquivos, links e texto de outros apps para alvos de drop e listas que abrem espaço para eles, itens arrastados para fora da página, e entre janelas do seu app."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Os arrastes da biblioteca vivem dentro da página. O navegador tem um arrastar e soltar próprio que
 atravessa as bordas da página: arquivos da área de trabalho, um link de outra aba, texto de outro
@@ -131,7 +131,7 @@ const { items } = makeSortableList(grid, {
 </table>
 
 `makeDroppable` aceita a mesma opção: uma zona que aceita uma imagem de avatar está em
-[arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer).
+[arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer).
 
 ### O que o arraste carrega
 
@@ -378,9 +378,9 @@ fica sabendo desse drop: aqui ele continua onde estava.
 - Um item cujo JSON passa de 16 KB ainda vai para outra janela, mas essa janela só o mostra no
 drop.
 
-A API está em [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) e
-[makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page).
+A API está em [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) e
+[makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

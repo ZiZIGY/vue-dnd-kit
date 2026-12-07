@@ -1,10 +1,10 @@
 ---
 title: "多项拖拽与选择"
 description: "通过点击或框选选中多个项，然后一起拖拽——作为一个整体、留出空位，或叠进浮层中——放置时只接受其中一部分，并在你自己的浮层中显示它们。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 选中几个文件，然后拖动其中一个：其他文件会一起跟过来。切换 `multiple` 看看它们在途中如何表现，切换布局看看网格的浮层。
 
@@ -213,7 +213,7 @@ const { isSelecting, style } = makeSelectionArea(desktop);
 </tbody>
 </table>
 
-`strategy`、`modifier` 和 `disabled` 接受值、ref 或 getter，在按下开始选框时读取。区域嵌套时，由最内层的区域接收按下。[makeSelectionArea API](https://zizigy.github.io/docs/api/make-selection-area) 页面可以实时切换这些选项。
+`strategy`、`modifier` 和 `disabled` 接受值、ref 或 getter，在按下开始选框时读取。区域嵌套时，由最内层的区域接收按下。[makeSelectionArea API](https://vue-dnd-kit.dev/docs/api/make-selection-area) 页面可以实时切换这些选项。
 
 ### 按原有布局移动
 
@@ -434,7 +434,7 @@ const { items } = makeSortableList(list, {
 
 - `event.keys` 是被拖拽的 key，`event.items[i]` 是 `event.keys[i]` 对应的项。
 - 回答之后，`onDrop` 会收到 `accepted` 和 `rejected`，`event.result` 是部分放置之后各列表的样子。
-- 放置等待期间，各列表继续把每篇被拖拽的文章显示在它将落位的地方：由回答决定。对于不需要询问的规则，`group.put` 在悬停时就会决定（见下文的[混合类型](#mixed-types)）。更多内容见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions)。
+- 放置等待期间，各列表继续把每篇被拖拽的文章显示在它将落位的地方：由回答决定。对于不需要询问的规则，`group.put` 在悬停时就会决定（见下文的[混合类型](#mixed-types)）。更多内容见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions)。
 
 ### 上限
 
@@ -482,7 +482,7 @@ makeSortableList(gallery, {
 });
 ```
 
-普通放置目标同样接受 `acceptMode`。见[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists#limits)和[拖放](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)。
+普通放置目标同样接受 `acceptMode`。见[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits)和[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)。
 
 ## 多个项的自定义浮层
 
@@ -544,12 +544,12 @@ makeDroppable(archive, {
 });
 ```
 
-如果要排布真实的项，用 `DragPreview` 渲染它们的克隆，就像上面的[桌面](#moving-them-as-they-lie)那样；[浮层指南](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout)把一叠书扇形展开。克隆在拿起时生成，针对抓起的项以及按放置顺序紧邻它的其他项，数量为 `overlayPreviews`；对于其他任何项，`DragPreview` 渲染它的默认插槽。放置时每个预览都会落到它自己的项上。
+如果要排布真实的项，用 `DragPreview` 渲染它们的克隆，就像上面的[桌面](#moving-them-as-they-lie)那样；[浮层指南](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout)把一叠书扇形展开。克隆在拿起时生成，针对抓起的项以及按放置顺序紧邻它的其他项，数量为 `overlayPreviews`；对于其他任何项，`DragPreview` 渲染它的默认插槽。放置时每个预览都会落到它自己的项上。
 
 ## 树
 
-在树中，选中的节点作为一个整体移动，每个都带着自己的子树，按文档顺序排列。位于另一个选中节点之内的选中节点，会随父节点的子树一起移动。见[树](https://zizigy.github.io/docs/guides/trees)。
+在树中，选中的节点作为一个整体移动，每个都带着自己的子树，按文档顺序排列。位于另一个选中节点之内的选中节点，会随父节点的子树一起移动。见[树](https://vue-dnd-kit.dev/docs/guides/trees)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

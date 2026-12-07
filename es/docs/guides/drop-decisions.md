@@ -1,10 +1,10 @@
 ---
 title: "Decidir un drop"
 description: "Aceptar, rechazar o aplazar un drop — reglas durante el arrastre o al soltar, parte de un multi-drag, un diálogo, un servidor que debe estar de acuerdo primero, monitores que vetan y drops fuera de cualquier destino."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/drop-decisions"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/drop-decisions"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Arrastra una tarjeta a **Done**. El drop espera tu respuesta: mover la tarjeta, seguir
 arrastrándola a otro sitio o cancelar.
@@ -113,7 +113,7 @@ respuesta decide:
 Las listas y los árboles pasan un `SortableDropEvent`: `keys`, `items`, `from`, `to`, `mode`,
 `sameList` y `result`, los nuevos arrays de cada lista que cambia el drop. Los destinos de drop y
 los monitores reciben el `DnDEvent` genérico: `active`, `over`, `position` y `source`. Consulta
-[eventos](https://zizigy.github.io/docs/api/events).
+[eventos](https://vue-dnd-kit.dev/docs/api/events).
 
 ## Una regla durante el arrastre, o al soltar
 
@@ -305,7 +305,7 @@ makeSortableList(list, {
 });
 ```
 
-En un [multi-drag](https://zizigy.github.io/docs/guides/multi-drag), las claves que devuelves aterrizan juntas y el resto
+En un [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag), las claves que devuelves aterrizan juntas y el resto
 vuelve a su sitio. `onDrop` las ve luego en `e.accepted` y `e.rejected`, y su `e.result` es el
 definitivo. Un array vacío no acepta nada: el drop se rechaza.
 
@@ -623,8 +623,8 @@ const { items } = makeSortableList(dock, {
 
 Se lee al soltar, así que una ref o un getter puede cambiarlo. Una zona de papelera hace lo mismo
 a propósito: `makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`. Consulta
-[arrastrar y soltar](https://zizigy.github.io/docs/guides/drag-and-drop).
+[arrastrar y soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

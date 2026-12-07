@@ -1,10 +1,10 @@
 ---
 title: "设计画布"
 description: "一个类似 Figma 的编辑器——可缩放画布上的画框和图层、智能参考线、框选、按住 Alt 复制，以及作为设计树的图层面板。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="把一个图层拖进另一个画框；画一个选框，Shift 单击，按住 Alt 放下副本" name="design-canvas" title="设计画布">
 
@@ -166,8 +166,8 @@ makeSortableTree(tree, {
 
  拿起它，方向键每次移动 10 像素（:kbd{value="Shift"}：40），:kbd{value="Enter"} 把它放进它下方的画框。不拖拽时，方向键把选中集合微移一个像素。工具也以同样的方式拿起，它的方向键在画布和画框之间跳转（`keyboardMode: 'droppables'`）。没有选中任何内容时，其他快捷键列在 Design 面板中。
 
-延伸阅读：[拖放](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [自定义修饰器](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) · [页面某一部分的规则](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) · [框选](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) · [树](https://zizigy.github.io/docs/guides/trees)
+延伸阅读：[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [自定义修饰器](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) · [页面某一部分的规则](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) · [框选](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) · [树](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

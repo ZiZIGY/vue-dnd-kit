@@ -1,10 +1,10 @@
 ---
 title: "プロジェクトボード"
 description: "Linear や Trello のようなプロダクトボード。並べ替えられる列、WIP 制限、Done の前の確認、選択バー付きの複数選択、ドラッグがそのまま使えるフィルター、Undo 付きのゴミ箱、そして Status ボタンが本物のドラッグを再生するカードパネル。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="カードと列をドラッグしてみましょう。カードをクリックすると開き、Ctrl/Cmd クリックで選択できます" name="board" title="プロジェクトボード">
 
@@ -131,8 +131,8 @@ export function useMove() {
 >
 ```
 
-さらに読む：[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) · [ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions) · [マルチドラッグ](https://zizigy.github.io/docs/guides/multi-drag) · [オーバーレイ](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [プログラムによるドラッグ](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) · [ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [マルチドラッグ](https://vue-dnd-kit.dev/docs/guides/multi-drag) · [オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [プログラムによるドラッグ](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "样式"
 description: "为拖拽的每一种状态设置样式——用于纯 CSS 的 data 属性、用于 class 的 ref、表明接收与否的目标、拖拽期间的浮层和页面、默认样式、Tailwind 以及 UI 库。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 库几乎不设置任何样式。拖拽的每种状态都以两种方式提供给你：一种是 `data-dnd-*` 属性，用于纯 CSS；另一种是组合式函数返回的 ref，用于 class 和条件渲染的标记。按你的技术栈选择其一，或两者并用。
 
@@ -451,7 +451,7 @@ const { items, isOver, isAccepting } = makeSortableList(el, { items, group });
 - `isDragging`：该项是拖拽的一部分：多项拖拽中的每个被拖拽项都是。
 - `isAccepting`：有东西正被拖拽，且此目标接收它。点亮可以放置的地方。
 - `isOver`：拖拽位于此目标上方，无论它是否接收。`isOver && !isAccepting` 表示拒绝：把它显示出来。
-- `indicator`：在[指示器模式](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line)下插入线的位置。
+- `indicator`：在[指示器模式](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line)下插入线的位置。
 - `activation.progress`：触摸长按或 `delay` 进行期间从 0 到 1。用它填充一个圆环。
 
 ## 放置目标：接收与拒绝
@@ -496,7 +496,7 @@ const state = computed(() => {
 </template>
 ```
 
-在浮层之外，`useDnD().over.value?.accepted` 表达的是同样的信息。更多关于浮层组件的内容见[浮层](https://zizigy.github.io/docs/guides/overlay)。
+在浮层之外，`useDnD().over.value?.accepted` 表达的是同样的信息。更多关于浮层组件的内容见[浮层](https://vue-dnd-kit.dev/docs/guides/overlay)。
 
 ## 浮层与页面
 
@@ -528,8 +528,8 @@ html[data-dnd-dragging='keyboard'] .bar .keyboard { display: inline; }
 ```
 
 - `dropping` 涵盖落位以及异步 `onBeforeDrop` 的等待。等待期间，`<html>` 退出拖拽模式：页面的光标和文本选择恢复，所以确认对话框照常工作。
-- 为盒子**内部**的内容设置样式。盒子本身由库通过 `transform` 移动，并通过 `width` 和 `height` 设置尺寸。它的内容元素 `[data-dnd-overlay-content]` 填满盒子，归你使用：在这里抬起和倾斜整个浮层（见[动画](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)）。
-- 副本的根元素内联了 `transform: none`：用 `rotate` 和 `scale` 旋转或放大它。过渡和关键帧都能作用于它：见[动画](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)。
+- 为盒子**内部**的内容设置样式。盒子本身由库通过 `transform` 移动，并通过 `width` 和 `height` 设置尺寸。它的内容元素 `[data-dnd-overlay-content]` 填满盒子，归你使用：在这里抬起和倾斜整个浮层（见[动画](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)）。
+- 副本的根元素内联了 `transform: none`：用 `rotate` 和 `scale` 旋转或放大它。过渡和关键帧都能作用于它：见[动画](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)。
 - 副本按元素本来的样子显示，不会猜测背景。由列表绘制背景的行（白色 `<ul>` 中的 `<li>`、表格行）需要一个背景：`[data-dnd-overlay] .row { background: Canvas; }`。
 - 副本位于一个 `<div>` 中，这个 `<div>` 带有元素继承的自定义属性（主题颜色、`--tw-*`），所以它们在浮层中仍然生效，而副本自己的规则（`in-data-[dnd-overlay]:ring-2`）仍然优先于它们。按 class 选择副本，而不是按它在盒子中的层级深度。
 
@@ -727,4 +727,4 @@ provider 会在每个文档中注入一次几条规则。它们被包在 `:where
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "ドラッグ＆ドロップ"
 description: "makeDraggable による自由なドラッグと makeDroppable によるドロップターゲット——一部のドラッグを受け入れて他を拒否する型付きのターゲット、間取り図、ゴミ箱ゾーン、リスト内のフォルダー、リストが受け入れる通常のアイテム。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 並べ替え可能なリストではないものには、すべて `makeDraggable` と `makeDroppable` を使います：ゴミを分別箱へ、家具を間取り図の上へ、ファイルをフォルダーへ、ゴミ箱、チェス盤。
 
@@ -294,7 +294,7 @@ id はデータから、ゲッターとして渡します。デフォルトの i
 </tbody>
 </table>
 
-ボタン、入力欄、その他の操作可能な子要素はポインタードラッグを開始しないので、ドラッグ可能な要素の中でもそのまま動作します。すべてのオプションは [makeDraggable API](https://zizigy.github.io/docs/api/make-draggable) にあります。
+ボタン、入力欄、その他の操作可能な子要素はポインタードラッグを開始しないので、ドラッグ可能な要素の中でもそのまま動作します。すべてのオプションは [makeDraggable API](https://vue-dnd-kit.dev/docs/api/make-draggable) にあります。
 
 ## ドロップターゲット
 
@@ -386,7 +386,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 </tbody>
 </table>
 
-`isAccepting` なしの `isOver` は、ドラッグが受け入れないターゲットの上にあることを意味します。上の分別箱のように、それを表示しましょう。そこでのドロップはキャンセルされ、アイテムは元の位置に戻ります。アイテムを運んでいる間、受け入れられない箱は薄くなります。ほかの見せ方は[スタイリング](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no)にあります。
+`isAccepting` なしの `isOver` は、ドラッグが受け入れないターゲットの上にあることを意味します。上の分別箱のように、それを表示しましょう。そこでのドロップはキャンセルされ、アイテムは元の位置に戻ります。アイテムを運んでいる間、受け入れられない箱は薄くなります。ほかの見せ方は[スタイリング](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no)にあります。
 
 <table>
 <thead>
@@ -593,7 +593,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 
 `accept` は、ドラッグがターゲットを探している間にその場で読み取られます。ref を渡せば変更できます。
 
-複数のアイテムを同時にドラッグする場合、`acceptMode` はいくつ合致する必要があるかを指定します：`'all'`（デフォルト）または `'some'`。`'some'` では、残すアイテムの id を `onBeforeDrop` から返すと、それ以外は元の位置に戻ります。[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)を参照してください。
+複数のアイテムを同時にドラッグする場合、`acceptMode` はいくつ合致する必要があるかを指定します：`'all'`（デフォルト）または `'some'`。`'some'` では、残すアイテムの id を `onBeforeDrop` から返すと、それ以外は元の位置に戻ります。[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)を参照してください。
 
 ## ドロップ
 
@@ -744,7 +744,7 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 </tbody>
 </table>
 
-`active.ids` にはドラッグ中のすべての id が入り、掴んだものが先頭です。順序は `onBeforeDrop`（判断）、`onDrop`（適用）、そしてプロバイダーの `drag-end` です。ページのすべてのドラッグを 1 か所で受け取るには `useDnDMonitor` を使います（[プロバイダー](https://zizigy.github.io/docs/guides/provider)を参照）。ドロップの前に確認する、ドラッグを続ける、一部のアイテムだけを受け入れるには、[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)を参照してください。
+`active.ids` にはドラッグ中のすべての id が入り、掴んだものが先頭です。順序は `onBeforeDrop`（判断）、`onDrop`（適用）、そしてプロバイダーの `drag-end` です。ページのすべてのドラッグを 1 か所で受け取るには `useDnDMonitor` を使います（[プロバイダー](https://vue-dnd-kit.dev/docs/guides/provider)を参照）。ドロップの前に確認する、ドラッグを続ける、一部のアイテムだけを受け入れるには、[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)を参照してください。
 
 ## ドロップした場所に置く
 
@@ -779,7 +779,7 @@ makeDroppable(room, {
 
 <tip>
 
-`active.rect` と `delta` から位置を計算しないでください。ターゲットのボーダーとスクロールが抜け落ちます。こうしたボード向けのグリッド、境界、軸の固定は[制約](https://zizigy.github.io/docs/guides/constraints)にあります。
+`active.rect` と `delta` から位置を計算しないでください。ターゲットのボーダーとスクロールが抜け落ちます。こうしたボード向けのグリッド、境界、軸の固定は[制約](https://vue-dnd-kit.dev/docs/guides/constraints)にあります。
 
 </tip>
 
@@ -806,7 +806,7 @@ const style = computed(() => ({
 - 要素はページと一緒にスクロールしますが、オーバーレイはしません。`transform` はドラッグ開始以降にコンテナーが動いた分を差し引くので、ページがスクロールしても要素はポインターの下にとどまります。
 - 要素は自身のコンテナーの中で動きます。`overflow: hidden` の親に切り取られ、どの要素の上を通るかはスタッキングコンテキストで決まります。オーバーレイにはどちらの問題もありません。
 
-コピーの代わりに独自のプレビューを使うには、[オーバーレイ](https://zizigy.github.io/docs/guides/overlay)を参照してください。
+コピーの代わりに独自のプレビューを使うには、[オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay)を参照してください。
 
 ## ゴミ箱ゾーン
 
@@ -831,7 +831,7 @@ makeDroppable(trashZone, { id: 'trash', onDrop: triage('deleted') });
 - `e.active.items[i].item` はリストのアイテムそのものです。保持しておけば、元に戻すときに元の位置へ戻せます。
 - その後、リスト自身の `onDrop` が `to.index === -1` で実行され、`e.result` にはアイテムを除いたリストが入ります。
 - アイテムがもうどこにも表示されないので、オーバーレイはゾーンの中へ縮んでいきます。
-- リストは、すべての外にドロップされたものを取り除くこともできます：[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside) を参照。
+- リストは、すべての外にドロップされたものを取り除くこともできます：[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside) を参照。
 
 <note>
 
@@ -872,7 +872,7 @@ const { isOver } = makeDroppable(el, {
 - ドロップ後はアイテムが表示されなくなるので、オーバーレイは元の位置に戻る代わりにフォルダーの中へ縮んでいきます。
 - フォルダーの上では、リストはドラッグした行の位置を元の場所に保つので、ポインターの下で何もずれません。このときその位置には `data-dnd-placeholder="into"` が付きます：ドロップはそこには入らないので、必要なら隠してください（`[data-dnd-placeholder='into'] { opacity: 0 }`）。
 
-[ファイルマネージャー](https://zizigy.github.io/docs/examples/file-manager)は同じことをグリッドで、入れ子のフォルダーとともに行っています。
+[ファイルマネージャー](https://vue-dnd-kit.dev/docs/examples/file-manager)は同じことをグリッドで、入れ子のフォルダーとともに行っています。
 
 ## 通常のドラッグ可能な要素をリストへ
 
@@ -918,7 +918,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 - このドラッグはプロバイダーのドラッグとして動きます：`isOver`、`isAccepting`、イベント、読み上げは、ほかのドラッグと同じように働きます。`external` のないターゲットはこれを無視します。オーバーレイはありません：ドラッグ中の画像はブラウザーが描きます。
 - ファイルがページの上にある間、ブラウザーが教えるのはタイプだけです（`e.external.fileTypes`）。名前、サイズ、内容はドロップとともに届き、拡張子もそのときに確認されます。フォルダーは除外されます。`multiple: false` では、複数ファイルのドラッグは拒否されます。
 
-リストもファイル、リンク、テキストを受け取り、ドラッグ中にそれらのための場所を空けます。アイテムはページの外へ、ほかのアプリやあなたのアプリの別のウィンドウへ出ていくこともできます：[ファイルとほかのアプリ](https://zizigy.github.io/docs/guides/native)を参照してください。
+リストもファイル、リンク、テキストを受け取り、ドラッグ中にそれらのための場所を空けます。アイテムはページの外へ、ほかのアプリやあなたのアプリの別のウィンドウへ出ていくこともできます：[ファイルとほかのアプリ](https://vue-dnd-kit.dev/docs/guides/native)を参照してください。
 
 <tip>
 
@@ -994,8 +994,8 @@ const { isOver, isAccepting } = makeDroppable(el, {
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-キーはプロバイダーで割り当て直せます。詳しくは[アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)を参照してください。
+キーはプロバイダーで割り当て直せます。詳しくは[アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

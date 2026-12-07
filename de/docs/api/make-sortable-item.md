@@ -1,10 +1,10 @@
 ---
 title: "makeSortableItem"
 description: "Registriert eine Zeile einer sortierbaren Liste oder eines Baums – sie lässt sich ziehen, macht Platz und landet in ihrem Slot."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/make-sortable-item"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/make-sortable-item"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableItem">
 
@@ -17,7 +17,7 @@ const el = useTemplateRef<HTMLElement>('el');
 const { isPlaceholder, index } = makeSortableItem(el, { item: () => props.task, handle: '.grip' });
 ```
 
-Siehe [Sortierbare Listen](https://zizigy.github.io/docs/guides/sortable-lists).
+Siehe [Sortierbare Listen](https://vue-dnd-kit.dev/docs/guides/sortable-lists).
 
 <example height="24rem" hint="Ziehe eine Zeile an ihrem Griff: Die Checkbox funktioniert weiterhin" name="todo-list">
 
@@ -43,4 +43,4 @@ Siehe [Sortierbare Listen](https://zizigy.github.io/docs/guides/sortable-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

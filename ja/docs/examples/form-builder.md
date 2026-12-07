@@ -1,10 +1,10 @@
 ---
 title: "フォームビルダー"
 description: "Nuxt UI で作ったフォームビルダー。パレットからドラッグしたフィールドを行の中に横に並べ、パネルで編集し、検証付きのライブプレビューで入力して、Vue のコードとして書き出します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/form-builder"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/form-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="フィールドをフォームへドラッグしてみましょう。別のフィールドの横に置くと列になります" name="form-builder" title="フォームビルダー">
 
@@ -94,7 +94,7 @@ const { isOver, isAccepting } = makeSortableList(el, {
 
 ## 1 つのストア、1 つの Undo：書き込まないリスト
 
-ビルダーのすべてのリストはアイテムをゲッターから受け取るので、ライブラリがそれに書き込むことはありません（[制御されたリスト](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)）。その `onDrop` は `form.drop` です：書き込みをキャンセルし、`event.result`（ドロップで変わるすべてのリストの新しい配列）をフォームに渡します。リストの id が、各配列が何であるかを示します：行のフィールド、行の順序、または作成する行です。
+ビルダーのすべてのリストはアイテムをゲッターから受け取るので、ライブラリがそれに書き込むことはありません（[制御されたリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)）。その `onDrop` は `form.drop` です：書き込みをキャンセルし、`event.result`（ドロップで変わるすべてのリストの新しい配列）をフォームに渡します。リストの id が、各配列が何であるかを示します：行のフィールド、行の順序、または作成する行です。
 
 ```ts [form.ts]
 function apply(result: ReadonlyMap<Key, unknown[]>) {
@@ -201,8 +201,8 @@ Tab でフィールドに移り、:kbd{value="Space"} を押して持ち上げ�
 
 プロバイダーの `announcements` はビルダーの言葉で読み上げます：「Work email: row 2, column 2 of 2」、「New date field: a new row above row 3」。`form.describe` が、ライブラリから渡される位置（リストの id とインデックス）をそれらの言葉に変えます。
 
-さらに読む：[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists) · [挿入ライン](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) · [オーバーレイ](https://zizigy.github.io/docs/guides/overlay) · [スタイリング：Tailwind と UI キット](https://zizigy.github.io/docs/guides/styling#tailwind-css) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [挿入ライン](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) · [オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay) · [スタイリング：Tailwind と UI キット](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

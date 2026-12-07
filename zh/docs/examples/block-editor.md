@@ -1,10 +1,10 @@
 ---
 title: "块编辑器"
 description: "一个类似 Notion 的页面——块通过手柄拖动、横向拖动即可嵌套，选框一次移动多个块，新块可以从“/”菜单或侧边栏拖出，按住 Alt 复制，而且这一切都能 Undo。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="拖动 ⋮⋮ 移动块，横向拖动可以嵌套；输入 / 添加新块" name="block-editor" title="块编辑器">
 
@@ -166,8 +166,8 @@ const record = () => {
 
 在文本中按 Escape 会选中这个块并聚焦它的手柄。在那里，Space 拿起它，方向键移动插入线（左右键：向外或向内一级），Space 放下它；Enter 打开它的菜单，Delete 删除它。provider 的 `announcements` 用块的类型和文本来称呼块（“Picked up to-do list “Freeze the API””），顶栏的状态行会说出按钮和快捷键做了什么。
 
-延伸阅读：[树](https://zizigy.github.io/docs/guides/trees) · [多项拖拽与选择](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) · [把普通可拖拽元素拖进列表](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) · [改变浮层的目标](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) · [按下何时变成拖拽](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[树](https://vue-dnd-kit.dev/docs/guides/trees) · [多项拖拽与选择](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) · [把普通可拖拽元素拖进列表](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) · [改变浮层的目标](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) · [按下何时变成拖拽](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

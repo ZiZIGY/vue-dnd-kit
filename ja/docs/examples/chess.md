@@ -1,10 +1,10 @@
 ---
 title: "チェス"
 description: "チェス盤。合法手が光り、手に持った駒はマスを拒否する理由を伝え、ポーンは何に成るかを尋ね、ボットは本物のドラッグで指し返します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="白の駒をドラッグするか、Tab と Space を使ってみましょう。Bot が黒を指します" name="chess" title="チェス">
 
@@ -98,8 +98,8 @@ makeSortableList(tray, {
 
 Undo と New game はドラッグなしで局面を変えるので、**glide.ts** がそれらを手作業でアニメーションします（FLIP）：すべての駒が、マスの上でもトレイの中でも、元の位置から今の位置へ飛びます。ボットとの対局では、Undo はあなたの手とボットの応手をまとめて取り消します。
 
-さらに読む：[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions) · [オーバーレイ](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) · [プログラムによるドラッグ](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) · [データの変化：`animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) · [プログラムによるドラッグ](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) · [データの変化：`animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

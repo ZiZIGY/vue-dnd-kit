@@ -1,10 +1,10 @@
 ---
 title: "Arrastar e soltar"
 description: "Arraste livre com makeDraggable e alvos de drop com makeDroppable — alvos tipados que aceitam alguns arrastes e recusam outros, uma planta baixa, lixeiras, pastas dentro de uma lista e itens simples que uma lista recebe."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Use `makeDraggable` e `makeDroppable` para tudo o que não é uma lista ordenável: lixo nas
 lixeiras, móveis em uma planta baixa, arquivos em pastas, uma lixeira, um tabuleiro de xadrez.
@@ -298,7 +298,7 @@ quando são necessárias, então um getter ou um ref as mantém atualizadas.
 </table>
 
 Botões, inputs e outros filhos interativos não iniciam um arraste por ponteiro, então continuam
-funcionando dentro de um draggable. Todas as opções estão na [API do makeDraggable](https://zizigy.github.io/docs/api/make-draggable).
+funcionando dentro de um draggable. Todas as opções estão na [API do makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## Um alvo de drop
 
@@ -393,7 +393,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isOver` sem `isAccepting` significa que o arraste está sobre um alvo que o recusa. Mostre isso,
 como as lixeiras acima fazem: um drop ali é cancelado e o item volta ao lugar. As lixeiras que
 não podem aceitar o item esmaecem enquanto ele viaja; mais visuais em
-[estilização](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+[estilização](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -604,7 +604,7 @@ arraste. A lixeira de compostagem acima lê os dados dos itens, não o tipo dele
 
 Quando vários itens são arrastados de uma vez, `acceptMode` diz quantos precisam se encaixar:
 `'all'` (padrão) ou `'some'`. Com `'some'`, retorne do `onBeforeDrop` os ids que ficam, e os
-outros voltam ao lugar. Veja [decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions).
+outros voltam ao lugar. Veja [decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## O drop
 
@@ -758,9 +758,9 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 
 `active.ids` contém todos os ids arrastados, o pego primeiro. A ordem é `onBeforeDrop`
 (decidir), `onDrop` (aplicar), depois o `drag-end` do provider. Para ouvir todo arraste da página
-em um só lugar, use `useDnDMonitor` (veja [o provider](https://zizigy.github.io/docs/guides/provider)). Para perguntar
+em um só lugar, use `useDnDMonitor` (veja [o provider](https://vue-dnd-kit.dev/docs/guides/provider)). Para perguntar
 antes de um drop, manter o arraste em andamento ou aceitar só alguns itens, veja
-[decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions).
+[decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Deixar onde foi solto
 
@@ -799,7 +799,7 @@ padding dele, com a rolagem somada: a borda do cômodo, as paredes, não conta. 
 
 Não calcule o lugar a partir de `active.rect` e `delta`: isso ignora a borda e a rolagem do alvo.
 Grades, limites e travas de eixo para esses quadros estão em
-[restrições](https://zizigy.github.io/docs/guides/constraints).
+[restrições](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -832,7 +832,7 @@ desde o início do arraste, então ele continua sob o ponteiro quando a página 
 contexto de empilhamento dele decide sobre o que ele passa. O overlay não tem nenhum dos dois
 problemas.
 
-Para uma prévia personalizada em vez da cópia, veja [o overlay](https://zizigy.github.io/docs/guides/overlay).
+Para uma prévia personalizada em vez da cópia, veja [o overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Lixeiras
 
@@ -861,7 +861,7 @@ onde estava.
 os itens.
 - O overlay encolhe dentro da zona, já que o item não aparece mais em lugar nenhum.
 - Uma lista também pode remover o que é solto fora de tudo: veja
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -913,7 +913,7 @@ voltar ao lugar.
 desloque sob o ponteiro. A posição recebe então `data-dnd-placeholder="into"`: o drop não vai
 para lá, então esconda-a se quiser (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-O [gerenciador de arquivos](https://zizigy.github.io/docs/examples/file-manager) faz o mesmo em uma grade, com pastas
+O [gerenciador de arquivos](https://vue-dnd-kit.dev/docs/examples/file-manager) faz o mesmo em uma grade, com pastas
 aninhadas.
 
 ## Draggables simples em uma lista
@@ -975,7 +975,7 @@ arquivos é recusado.
 
 Listas também aceitam arquivos, links e texto, e abrem espaço para eles enquanto o arraste
 continua. Os itens também podem sair da página, para outro app ou outra janela do seu app: veja
-[arquivos e outros apps](https://zizigy.github.io/docs/guides/native).
+[arquivos e outros apps](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1063,8 +1063,8 @@ teclas, e <kbd value="Escape">
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-As teclas podem ser redefinidas no provider. Mais em [acessibilidade](https://zizigy.github.io/docs/guides/accessibility).
+As teclas podem ser redefinidas no provider. Mais em [acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

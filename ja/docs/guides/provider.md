@@ -1,10 +1,10 @@
 ---
 title: "プロバイダー"
 description: "DnDProvider は配下のすべてのドラッグを管理します。ターゲットを見つけ、ドラッグを開始し、スクロールし、起きたことをすべて useDnD と useDnDMonitor に伝えます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## アプリにプロバイダーを 1 つ
 
@@ -546,7 +546,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-すべての型を含む完全な一覧は [DnDProvider API](https://zizigy.github.io/docs/api/dnd-provider) にあります。プロバイダーは `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume`、`drag-settle` も発行します。`useDnDMonitor` が受け取るのと同じイベントです。
+すべての型を含む完全な一覧は [DnDProvider API](https://vue-dnd-kit.dev/docs/api/dnd-provider) にあります。プロバイダーは `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume`、`drag-settle` も発行します。`useDnDMonitor` が受け取るのと同じイベントです。
 
 ## ドラッグを読み取る：`useDnD()`
 
@@ -989,7 +989,7 @@ useDnDMonitor({
 </tbody>
 </table>
 
-どのイベントも `active`、`over`、`pointer`、`delta`（開始位置からのオフセット）、`position`（ドラッグ中のボックスが `over` の中のどこにあるか。[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)を参照）を持ち、並べ替え可能なリストのアイテムなら `source` も持ちます。完全な型は [イベント API](https://zizigy.github.io/docs/api/events) にあります。
+どのイベントも `active`、`over`、`pointer`、`delta`（開始位置からのオフセット）、`position`（ドラッグ中のボックスが `over` の中のどこにあるか。[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)を参照）を持ち、並べ替え可能なリストのアイテムなら `source` も持ちます。完全な型は [イベント API](https://vue-dnd-kit.dev/docs/api/events) にあります。
 
 <note>
 
@@ -1297,7 +1297,7 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 </tbody>
 </table>
 
-指定しなかった種類はデフォルトのままです。ドラッグ可能な要素自身の `activation` は[ドラッグエリア](https://zizigy.github.io/docs/guides/constraints)のものより優先され、ドラッグエリアのものはプロバイダーのものより優先されます。押下が待っている間、`useDnD().status` は `'activating'` で、`activation.progress` は `0` から `1` まで進みます。Escape または `useDnD().cancel()` で中止できます。制約をその場で試したり、進捗から長押しのリングを描いたりする方法は[センサー](https://zizigy.github.io/docs/guides/sensors#activation-constraints)にあります。
+指定しなかった種類はデフォルトのままです。ドラッグ可能な要素自身の `activation` は[ドラッグエリア](https://vue-dnd-kit.dev/docs/guides/constraints)のものより優先され、ドラッグエリアのものはプロバイダーのものより優先されます。押下が待っている間、`useDnD().status` は `'activating'` で、`activation.progress` は `0` から `1` まで進みます。Escape または `useDnD().cancel()` で中止できます。制約をその場で試したり、進捗から長押しのリングを描いたりする方法は[センサー](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints)にあります。
 
 ## 自動スクロール
 
@@ -1385,7 +1385,7 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 </tbody>
 </table>
 
-`:auto-scroll="false"` でオフになります。ある方向へのスクロールは、ポインターがその方向に動いてから始まるので、端の近くで持ち上げたアイテムが勝手にスクロールすることはありません。リスト、ツリー、[ドラッグエリア](https://zizigy.github.io/docs/guides/constraints)は、自身のコンテナー用に独自の `autoScroll` を受け取ります。
+`:auto-scroll="false"` でオフになります。ある方向へのスクロールは、ポインターがその方向に動いてから始まるので、端の近くで持ち上げたアイテムが勝手にスクロールすることはありません。リスト、ツリー、[ドラッグエリア](https://vue-dnd-kit.dev/docs/guides/constraints)は、自身のコンテナー用に独自の `autoScroll` を受け取ります。
 
 ```ts
 makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
@@ -1491,7 +1491,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 
 それぞれ `true`（デフォルトのパターン）、ms 単位の長さ、オン/オフのパターン、または `false` を受け取ります。振動するのはタッチで始まったドラッグだけで、iOS Safari はまったく振動できません。
 
-`copyModifier` は、リスト間のドラッグ中に押していると移動がコピーになるキーです。デフォルトは `'Alt'` で、任意の `KeyboardEvent.key`、またはなしにする `null` を指定できます。アイテムの移動元のリストには `clone` 関数が必要です。[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists)を参照してください。
+`copyModifier` は、リスト間のドラッグ中に押していると移動がコピーになるキーです。デフォルトは `'Alt'` で、任意の `KeyboardEvent.key`、またはなしにする `null` を指定できます。アイテムの移動元のリストには `clone` 関数が必要です。[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists)を参照してください。
 
 ## 複数のプロバイダー
 
@@ -1527,7 +1527,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay: 400 } } });
 ```
 
-そのアイテムはアプリのプロバイダーに属したままで、どこへでも移動できます。[制約](https://zizigy.github.io/docs/guides/constraints)を参照してください。
+そのアイテムはアプリのプロバイダーに属したままで、どこへでも移動できます。[制約](https://vue-dnd-kit.dev/docs/guides/constraints)を参照してください。
 
 </tip>
 
@@ -1557,17 +1557,17 @@ function detach() {
 ```
 
 - ドラッグはそのウィンドウでもページと同じように動作します：そこで始まり、並べ替え、そのウィンドウのドロップターゲットにヒットし、そのウィンドウを自動スクロールし、その `<body>` にオーバーレイを表示します。ドラッグを動かすのはそのウィンドウのフレームなので、ポップアップの後ろに隠れたページがドラッグを遅くすることはありません。
-- ポインターやキーボードのドラッグは、始まったウィンドウに留まります：ブラウザーはウィンドウの入力をそのウィンドウにしか送らないためです。[`native`](https://zizigy.github.io/docs/guides/native) を持つアイテムは、ブラウザー自身のドラッグ＆ドロップに運ばれてウィンドウ間を移動します。
+- ポインターやキーボードのドラッグは、始まったウィンドウに留まります：ブラウザーはウィンドウの入力をそのウィンドウにしか送らないためです。[`native`](https://vue-dnd-kit.dev/docs/guides/native) を持つアイテムは、ブラウザー自身のドラッグ＆ドロップに運ばれてウィンドウ間を移動します。
 - マウント時にウィンドウへ描画されるコンポーネントは自動的に見つかります。後からテレポートがそこへ移すコンテンツ（切り離されるパネル）は見つかりません：そのために `addWindow` があります。
 - プロバイダーはウィンドウに自身のスタイルを注入し、ウィンドウが閉じるとそれを手放します。
-- [独自のセンサー](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own)は、`context.onWindow((view) => useEventListener(view.document, …))` ですべてのウィンドウの入力をリッスンします。
+- [独自のセンサー](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own)は、`context.onWindow((view) => useEventListener(view.document, …))` ですべてのウィンドウの入力をリッスンします。
 
 ## SSR と Nuxt
 
 プロバイダーは SSR で安全に使えます。リストとアイテムは、ほかのマークアップと同じようにサーバーで描画されます。オーバーレイとライブリージョンはテレポートされ、クライアントでのみマウントされるため、ハイドレーションミスマッチを起こしません。デフォルトの id は Vue の `useId()` から生成され、サーバーとクライアントで一致します。
 
-Nuxt では、モジュールが `DnDProvider` をグローバルに登録し、コンポーザブルを自動インポートします。[インストール](https://zizigy.github.io/docs/getting-started/installation#nuxt)を参照してください。
+Nuxt では、モジュールが `DnDProvider` をグローバルに登録し、コンポーザブルを自動インポートします。[インストール](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

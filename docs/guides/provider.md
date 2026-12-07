@@ -1,10 +1,10 @@
 ---
 title: "The provider"
 description: "DnDProvider owns every drag under it. It finds the target, starts drags, scrolls, and tells useDnD and useDnDMonitor everything that happens."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## One provider for the app
 
@@ -552,7 +552,7 @@ reads its props when it needs them: the demos below switch `collision`, `activat
 </tbody>
 </table>
 
-The full list with every shape is in the [DnDProvider API](https://zizigy.github.io/docs/api/dnd-provider). The
+The full list with every shape is in the [DnDProvider API](https://vue-dnd-kit.dev/docs/api/dnd-provider). The
 provider also emits `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`,
 `drag-resume` and `drag-settle`, the same events `useDnDMonitor` hears.
 
@@ -1007,8 +1007,8 @@ unmounts.
 
 Every event carries `active`, `over`, `pointer`, `delta` (the offset from the start),
 `position` (where the dragged box sits in `over`, see
-[drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) and, for items
-from a sortable list, `source`. The full shapes are in the [events API](https://zizigy.github.io/docs/api/events).
+[drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) and, for items
+from a sortable list, `source`. The full shapes are in the [events API](https://vue-dnd-kit.dev/docs/api/events).
 
 <note>
 
@@ -1331,10 +1331,10 @@ which the press gives up, so the page can scroll), or whichever of the two comes
 </table>
 
 A kind you leave out keeps its default. A draggable's own `activation` wins over a
-[drag area's](https://zizigy.github.io/docs/guides/constraints), which wins over the provider's. While a press
+[drag area's](https://vue-dnd-kit.dev/docs/guides/constraints), which wins over the provider's. While a press
 waits, `useDnD().status` is `'activating'` and `activation.progress` runs from `0` to `1`;
 Escape or `useDnD().cancel()` gives it up. Try the constraints live, and draw a long-press
-ring from the progress, in [sensors](https://zizigy.github.io/docs/guides/sensors#activation-constraints).
+ring from the progress, in [sensors](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints).
 
 ## Auto-scroll
 
@@ -1427,7 +1427,7 @@ window.
 
 `:auto-scroll="false"` turns it off. A direction scrolls only once the pointer has moved
 that way, so an item picked up near an edge doesn't scroll by itself. Lists, trees and
-[drag areas](https://zizigy.github.io/docs/guides/constraints) take an `autoScroll` of their own for their
+[drag areas](https://vue-dnd-kit.dev/docs/guides/constraints) take an `autoScroll` of their own for their
 container:
 
 ```ts
@@ -1539,7 +1539,7 @@ Only drags started by touch vibrate, and iOS Safari can't vibrate at all.
 
 `copyModifier` is the key that, held during a drag between lists, turns the move into a
 copy: `'Alt'` by default, any `KeyboardEvent.key`, or `null` for none. The list the items
-come from needs a `clone` function; see [lists that share items](https://zizigy.github.io/docs/guides/shared-lists).
+come from needs a `clone` function; see [lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Several providers
 
@@ -1582,7 +1582,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 Its items stay in the app's provider and can still move anywhere. See
-[constraints](https://zizigy.github.io/docs/guides/constraints).
+[constraints](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -1620,13 +1620,13 @@ function detach() {
 auto-scroll it, and show the overlay in its `<body>`. Its frames run them, so a page
 hidden behind the popup doesn't slow them down.
 - A pointer or keyboard drag stays in the window it started in: the browser sends a window's
-input to that window only. Items with [`native`](https://zizigy.github.io/docs/guides/native) cross between the
+input to that window only. Items with [`native`](https://vue-dnd-kit.dev/docs/guides/native) cross between the
 windows, carried by the browser's own drag and drop.
 - A component rendered into the window when it mounts is found on its own. Content a
 teleport moves there later (a panel that detaches) is not: that is what `addWindow` is
 for.
 - The provider injects its styles into the window, and lets go of it when it closes.
-- A [sensor of your own](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) listens in every window
+- A [sensor of your own](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) listens in every window
 with `context.onWindow((view) => useEventListener(view.document, …))`.
 
 ## SSR and Nuxt
@@ -1637,8 +1637,8 @@ cause a hydration mismatch. Default ids come from Vue's `useId()` and match betw
 and client.
 
 In Nuxt, the module registers `DnDProvider` globally and auto-imports the composables: see
-[installation](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[installation](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "週間カレンダー"
 description: "週の予定表。予定を日と 15 分刻みの枠をまたいで動かし、端をドラッグして伸ばし、空いた時間に描き、終日にし、タスクリストから予定に入れ、元に戻せます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/calendar"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/calendar"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="予定を動かしたり伸ばしたり、空いた時間に描いたりしてみましょう" name="calendar" title="週間カレンダー">
 
@@ -151,8 +151,8 @@ useDnDMonitor({
 
 `index.vue` にあるプロバイダーの `announcements` は、何を持ち上げたか、どう動かすかを伝えます。週は矢印キーで変わった時刻を読み上げ（「Tuesday, 10:30 to 11:15」）、トーストはドロップで何が変わったかを伝えます。フォーカスした予定では Delete で削除でき、Ctrl+Z でどの変更も元に戻せます。
 
-さらに読む：[独自のモディファイア](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) · [ページの一部に対するルール](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) · [ドロップした場所に置く](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [オーバーレイなし](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) · [オーバーレイコンポーネント](https://zizigy.github.io/docs/guides/overlay#overlay-components) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[独自のモディファイア](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) · [ページの一部に対するルール](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) · [ドロップした場所に置く](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [オーバーレイなし](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) · [オーバーレイコンポーネント](https://vue-dnd-kit.dev/docs/guides/overlay#overlay-components) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

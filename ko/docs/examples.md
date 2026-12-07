@@ -1,10 +1,10 @@
 ---
 title: "예제"
 description: "코드와 함께 보는 라이브 데모. 보이는 모든 파일이 페이지에서 실제로 실행됩니다. 복사하거나 StackBlitz에서 열어 보세요."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 각 예제는 작은 Vue 앱입니다. `DnDProvider`가 들어 있는 `index.vue`와 필요한 컴포넌트로 이루어져
 있습니다. 데모 아래의 코드 탭은 그 데모를 실행하는 바로 그 파일들입니다.
@@ -82,4 +82,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,16 +1,16 @@
 ---
 title: "События"
 description: "Что несут события драга — активный драг, цель, указатель, положение элемента — и что отвечает onBeforeDrop."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/events"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/events"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Мониторы (`useDnDMonitor`), события провайдера и хуки droppable получают `DnDEvent`;
 `onDragEnd` получает `DnDEndEvent`. Сортируемые списки и деревья передают в свои `onBeforeDrop`
 и `onDrop` собственные события броска
-([`SortableDropEvent`](https://zizigy.github.io/docs/api/make-sortable-list#the-drop-event),
-[`SortableTreeDropEvent`](https://zizigy.github.io/docs/api/make-sortable-tree#the-drop-event)).
+([`SortableDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-list#the-drop-event),
+[`SortableTreeDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-tree#the-drop-event)).
 
 <example height="31rem" hint="Перетащите задачу, затем выберите событие, чтобы его прочитать" name="api-events">
 
@@ -42,7 +42,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/events"
 
 </api-table>
 
-См. [решение о броске](https://zizigy.github.io/docs/guides/drop-decisions).
+См. [решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Активный драг
 
@@ -82,4 +82,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/events"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

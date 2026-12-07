@@ -1,12 +1,12 @@
 ---
 title: "动画"
 description: "动画的选项和钩子——排序、放置，以及非拖拽引起的变化。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/animations"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
-provider 的 `animation`（排序时的布局移动）、`dropAnimation`（浮层落位）和 `animateChanges`（非拖拽引起的数据变化）接受 `false`、选项，或你自己的函数——用于 GSAP 或 motion。列表和树可以覆盖 `animation` 和 `animateChanges`；可拖拽元素、项和列表可以带上自己的 `dropAnimation`，放置目标则可以带上 `overDropAnimation`。参见[动画](https://zizigy.github.io/docs/guides/animations)。
+provider 的 `animation`（排序时的布局移动）、`dropAnimation`（浮层落位）和 `animateChanges`（非拖拽引起的数据变化）接受 `false`、选项，或你自己的函数——用于 GSAP 或 motion。列表和树可以覆盖 `animation` 和 `animateChanges`；可拖拽元素、项和列表可以带上自己的 `dropAnimation`，放置目标则可以带上 `overDropAnimation`。参见[动画](https://vue-dnd-kit.dev/docs/guides/animations)。
 
 ```vue
 <DnDProvider :animation="{ duration: 180, easing: 'ease-out' }" :drop-animation="false" />
@@ -96,4 +96,4 @@ provider 的 `animation`（排序时的布局移动）、`dropAnimation`（浮�
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

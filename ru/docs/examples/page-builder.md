@@ -1,10 +1,10 @@
 ---
 title: "Конструктор страниц"
 description: "Лендинг, собранный перетаскиванием — секции из палитры, которые над страницей превращаются в настоящие, элементы, перемещаемые между колонками, дерево слоёв на тех же данных, редактирование на месте, ширины устройств и отмена."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="Перетащите секцию или элемент на страницу; двойной клик по тексту — чтобы его редактировать" name="page-builder" title="Конструктор страниц">
 
@@ -255,11 +255,11 @@ useDnDMonitor({ onDragEnd: () => builder.commit() });
 скользит туда, как и секции, которые панель инструментов двигает вверх и вниз; добавленные
 секции проявляются, а удалённые растворяются.
 
-Подробнее: [сортируемые списки](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists) · [деревья](https://zizigy.github.io/docs/guides/trees) ·
-[оверлей](https://zizigy.github.io/docs/guides/overlay) · [анимации](https://zizigy.github.io/docs/guides/animations) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [сортируемые списки](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [деревья](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[оверлей](https://vue-dnd-kit.dev/docs/guides/overlay) · [анимации](https://vue-dnd-kit.dev/docs/guides/animations) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

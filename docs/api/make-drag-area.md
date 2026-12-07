@@ -1,10 +1,10 @@
 ---
 title: "makeDragArea"
 description: "Rules for the drags that start inside an element — an axis, bounds, a grid, auto-scroll, activation — under one app-wide provider."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/make-drag-area"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/make-drag-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDragArea">
 
@@ -18,7 +18,7 @@ makeDragArea(board, { restrictToArea: true, modifiers: [snapToGrid(24)] });
 ```
 
 Inner areas inherit `disabled`; every other rule comes from the closest area. See
-[Axes, bounds and grids](https://zizigy.github.io/docs/guides/constraints).
+[Axes, bounds and grids](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 The chips inside the area follow its rules; the one outside it drags freely.
 
@@ -46,4 +46,4 @@ The chips inside the area follow its rules; the one outside it drags freely.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Dateien und andere Apps"
 description: "Das eigene Drag and Drop des Browsers als Drags der Bibliothek – Dateien, Links und Text aus anderen Apps in Drop-Ziele und Listen, die ihnen Platz machen, Elemente, die aus der Seite gezogen werden, und zwischen Fenstern deiner App."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Die Drags der Bibliothek leben innerhalb der Seite. Der Browser hat ein eigenes Drag and Drop,
 das die Ränder der Seite überschreitet: Dateien vom Desktop, ein Link aus einem anderen Tab, Text
@@ -132,7 +132,7 @@ const { items } = makeSortableList(grid, {
 </table>
 
 `makeDroppable` nimmt dieselbe Option: Eine Zone, die ein Avatarbild annimmt, findest du unter
-[Drag and Drop](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer).
+[Drag and Drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer).
 
 ### Was der Drag trägt
 
@@ -385,9 +385,9 @@ in einem anderen Fenster abgelegt wurde, nichts von diesem Drop: Es bleibt hier,
 - Ein Element, dessen JSON 16 KB überschreitet, kommt trotzdem in ein anderes Fenster, aber
 dieses Fenster zeigt es erst beim Drop.
 
-Die API steht unter [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) und
-[makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page).
+Die API steht unter [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) und
+[makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

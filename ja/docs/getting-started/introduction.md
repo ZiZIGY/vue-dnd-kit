@@ -1,10 +1,10 @@
 ---
 title: "イントロダクション"
 description: "Vue DnD Kit は Vue 3 のためのドラッグ＆ドロップです。並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ、ドロップゾーンを、アニメーションとアクセシビリティ込みですぐに使えます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit は Vue 3 のためのドラッグ＆ドロップです。並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ、コピー、ドロップゾーンを、アニメーション付き、キーボード対応、スクリーンリーダーへの読み上げ付きで、あなた自身のマークアップのまま、すぐに使えます。
 
@@ -180,7 +180,7 @@ const { items } = makeSortableList(listRef, { items: toRef(props.day, 'stops'), 
 
 <tip>
 
-v2 から移行しますか？API が変わりました。`useDnDProvider` は `useDnD` に、`makeConstraintArea` と `makeAutoScroll` は `makeDragArea` になりました。並べ替え可能なリストは組み込みになりました。[v2 からの移行](https://zizigy.github.io/docs/getting-started/migrating-from-v2)を参照してください。
+v2 から移行しますか？API が変わりました。`useDnDProvider` は `useDnD` に、`makeConstraintArea` と `makeAutoScroll` は `makeDragArea` になりました。並べ替え可能なリストは組み込みになりました。[v2 からの移行](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2)を参照してください。
 
 </tip>
 
@@ -190,8 +190,8 @@ v2 から移行しますか？API が変わりました。`useDnDProvider` は `
 - モダンブラウザー：Chrome と Edge 104+、Safari 15.4+、Firefox 104+。
 - SSR と Nuxt に対応：オーバーレイとライブリージョンはクライアントでマウントされます。
 
-次は[インストール](https://zizigy.github.io/docs/getting-started/installation)して、[クイックスタート](https://zizigy.github.io/docs/getting-started/quick-start)で最初のリストを作りましょう。
+次は[インストール](https://vue-dnd-kit.dev/docs/getting-started/installation)して、[クイックスタート](https://vue-dnd-kit.dev/docs/getting-started/quick-start)で最初のリストを作りましょう。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

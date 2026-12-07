@@ -1,10 +1,10 @@
 ---
 title: "虚拟列表"
 description: "用 TanStack Virtual 或 VueUse 的 useVirtualList 对成千上万行进行排序——把草稿交给虚拟化器，用 id 作为行的 key，并让被拖拽的行保持挂载。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 排序是数据驱动的：每次重新排序时，草稿 `items` 都是一个新数组，行以项为 key，动画也只需要已挂载的行。所以任何根据数组渲染的虚拟化器都能用——把草稿而不是你的数组交给它。
 
@@ -383,8 +383,8 @@ const virtualizer = useVirtualizer(
 
 ## 树
 
-`makeSortableTree` 返回由可见行组成的扁平 `items`，所以树的虚拟化方式与列表相同：以 `node.key` 为 key，由 `activeIndex` 和 `activeKey` 指出需要保持挂载的行。见[树](https://zizigy.github.io/docs/guides/trees)。
+`makeSortableTree` 返回由可见行组成的扁平 `items`，所以树的虚拟化方式与列表相同：以 `node.key` 为 key，由 `activeIndex` 和 `activeKey` 指出需要保持挂载的行。见[树](https://vue-dnd-kit.dev/docs/guides/trees)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

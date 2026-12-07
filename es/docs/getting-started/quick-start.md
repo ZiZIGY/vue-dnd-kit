@@ -1,10 +1,10 @@
 ---
 title: "Inicio rápido"
 description: "Una lista ordenable en tres archivos — un provider, una lista y sus filas."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Aquí tienes todo, funcionando. Arrastra una fila, o llega a una con Tab, pulsa
 <kbd value="Space">
@@ -61,4 +61,4 @@ cambio como cualquier otro.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

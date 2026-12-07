@@ -1,10 +1,10 @@
 ---
 title: "决定放置"
 description: "接受、拒绝或推迟一次放置——拖拽中或松开时的规则、多项拖拽的一部分、对话框、必须先同意的服务器、行使否决权的监听器，以及放到所有目标之外的情况。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/drop-decisions"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/drop-decisions"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 把一张卡片拖进 **Done**。放置会等待你的回答：移动卡片、继续把它拖到别处，或取消。
 
@@ -107,7 +107,7 @@ makeSortableList(listRef, {
 </tbody>
 </table>
 
-列表和树传入 `SortableDropEvent`：`keys`、`items`、`from`、`to`、`mode`、`sameList` 和 `result`，即这次放置所改变的每个列表的新数组。放置目标和监听器收到通用的 `DnDEvent`：`active`、`over`、`position` 和 `source`。见[事件](https://zizigy.github.io/docs/api/events)。
+列表和树传入 `SortableDropEvent`：`keys`、`items`、`from`、`to`、`mode`、`sameList` 和 `result`，即这次放置所改变的每个列表的新数组。放置目标和监听器收到通用的 `DnDEvent`：`active`、`over`、`position` 和 `source`。见[事件](https://vue-dnd-kit.dev/docs/api/events)。
 
 ## 拖拽中的规则，或松开时的规则
 
@@ -293,7 +293,7 @@ makeSortableList(list, {
 });
 ```
 
-在[多项拖拽](https://zizigy.github.io/docs/guides/multi-drag)中，你返回的 key 对应的项一起落位，其余的飞回原位。随后 `onDrop` 在 `e.accepted` 和 `e.rejected` 中看到它们，它的 `e.result` 就是最终结果。空数组表示什么都不接受：放置被拒绝。
+在[多项拖拽](https://vue-dnd-kit.dev/docs/guides/multi-drag)中，你返回的 key 对应的项一起落位，其余的飞回原位。随后 `onDrop` 在 `e.accepted` 和 `e.rejected` 中看到它们，它的 `e.result` 就是最终结果。空数组表示什么都不接受：放置被拒绝。
 
 ## 继续拖拽：'continue'
 
@@ -565,8 +565,8 @@ const { items } = makeSortableList(dock, {
 </tbody>
 </table>
 
-它在放置时读取，所以 ref 或 getter 可以切换它。回收区有意做的也是同样的事：`makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`。见[拖放](https://zizigy.github.io/docs/guides/drag-and-drop)。
+它在放置时读取，所以 ref 或 getter 可以切换它。回收区有意做的也是同样的事：`makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`。见[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Virtuelle Listen"
 description: "Sortiere Tausende von Zeilen mit TanStack Virtual oder useVirtualList von VueUse – gib dem Virtualizer den Entwurf, gib Zeilen ihre ID als Schlüssel und halte die gezogene Zeile gemountet."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Sortieren ist datengetrieben: Der Entwurf `items` ist bei jeder Neuordnung ein neues Array, Zeilen
 werden über ihr Element identifiziert, und die Animationen brauchen nur die Zeilen, die gemountet
@@ -415,8 +415,8 @@ TanStack-Rezept mit `rangeExtractor` tut. Die Liste sagt dir, welche Zeile das i
 
 `makeSortableTree` gibt ein flaches `items` der sichtbaren Zeilen zurück, ein Baum wird also wie
 eine Liste virtualisiert: mit `node.key` als Schlüssel, und `activeIndex` und `activeKey` nennen
-die Zeile, die gemountet bleiben soll. Siehe [Bäume](https://zizigy.github.io/docs/guides/trees).
+die Zeile, die gemountet bleiben soll. Siehe [Bäume](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

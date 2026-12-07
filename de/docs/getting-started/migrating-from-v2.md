@@ -1,10 +1,10 @@
 ---
 title: "Migration von v2"
 description: "Bring eine v2-App auf v3 – was sich geändert hat und warum, das Upgrade, eine Zuordnung jeder v2-API zu ihrem Ersatz in v3, Code vorher und nachher für die häufigen Fälle und die Stolperfallen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 ist eine Neufassung von v2. Das Modell bleibt: ein Provider und Composables, die du auf deinen
 eigenen Elementen aufrufst. Aber die meisten Namen und Optionen haben sich geändert, das Sortieren ist
@@ -657,7 +657,7 @@ Neue Props ohne Gegenstück in v2: `activation`, `modifiers`, `sensors`, `animat
 `dropAnimation`, `animateChanges`, `haptics`, `copyModifier`, `overlayFit`, `overlayClass`,
 `overlayTransition`, `overlayPreviews`, `announcements`, `screenReaderInstructions` und
 `defaultStyles`. Der Provider emittiert außerdem `drag-start`, `drag-move`, `drag-over`, `drag-end`,
-`drag-cancel`, `drag-resume` und `drag-settle`. Alles davon steht im Leitfaden [Der Provider](https://zizigy.github.io/docs/guides/provider).
+`drag-cancel`, `drag-resume` und `drag-settle`. Alles davon steht im Leitfaden [Der Provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 ### Den Zustand lesen: `useDnD`
 
@@ -1014,7 +1014,7 @@ Neue Props ohne Gegenstück in v2: `activation`, `modifiers`, `sensors`, `animat
 </table>
 
 Die Events sind zu `useDnDMonitor` gewandert: siehe [Events und Drop-Entscheidungen](#events-and-drop-decisions).
-Die vollständigen Formen stehen in der [useDnD-API](https://zizigy.github.io/docs/api/use-dnd).
+Die vollständigen Formen stehen in der [useDnD-API](https://vue-dnd-kit.dev/docs/api/use-dnd).
 
 ### `makeDraggable`
 
@@ -2403,7 +2403,7 @@ Die vollständigen Formen stehen in der [useDnD-API](https://zizigy.github.io/do
 </table>
 
 Der Code vorher und nachher steht [unten](#a-sortable-list). Alles über Listen steht in
-[Sortierbare Listen](https://zizigy.github.io/docs/guides/sortable-lists) und [Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists).
+[Sortierbare Listen](https://vue-dnd-kit.dev/docs/guides/sortable-lists) und [Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ### Gruppen
 
@@ -2576,7 +2576,7 @@ v2 hatte eine Option `groups` für alles. v3 teilt sie in zwei:
 </table>
 
 Eine Liste ohne `group` ist eine eigene Gruppe und tauscht mit keiner anderen Liste. In v2 nahm eine
-Zone ohne Gruppen alles an. Siehe [Welche Drags ein Ziel annimmt](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+Zone ohne Gruppen alles an. Siehe [Welche Drags ein Ziel annimmt](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ### Das Overlay
 
@@ -2914,7 +2914,7 @@ Zone ohne Gruppen alles an. Siehe [Welche Drags ein Ziel annimmt](https://zizigy
 </tbody>
 </table>
 
-Mehr im Leitfaden [Das Overlay](https://zizigy.github.io/docs/guides/overlay).
+Mehr im Leitfaden [Das Overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ### Auswahl und Multi-Drag
 
@@ -3152,7 +3152,7 @@ Mehr im Leitfaden [Das Overlay](https://zizigy.github.io/docs/guides/overlay).
 </tbody>
 </table>
 
-Mehr in [Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag).
+Mehr in [Multi-Drag und Auswahl](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 ### Achsen, Grenzen und Einrasten
 
@@ -3296,7 +3296,7 @@ Mehr in [Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag
 </tbody>
 </table>
 
-Mehr in [Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constraints).
+Mehr in [Achsen, Grenzen und Raster](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ### Auto-Scroll
 
@@ -3608,7 +3608,7 @@ Mehr in [Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constr
 </tbody>
 </table>
 
-Mehr in [Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility).
+Mehr in [Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ### Events und Drop-Entscheidungen
 
@@ -3990,7 +3990,7 @@ Monitoren:
 
 Die Monitore antworten zuerst, dann das Ziel. Danach läuft das `onDrop` des Ziels, eine Liste
 schreibt ihre neuen Arrays, und `onDragEnd` folgt. Mehr in
-[Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions) und in der [Events-API](https://zizigy.github.io/docs/api/events).
+[Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions) und in der [Events-API](https://vue-dnd-kit.dev/docs/api/events).
 
 ### Typen
 
@@ -4489,7 +4489,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </table>
 
 `modules: ['@vue-dnd-kit/nuxt']` in `nuxt.config.ts` bleibt, wie es war. Siehe
-[Installation](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[Installation](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Vorher und nachher
 
@@ -4766,7 +4766,7 @@ makeSortableList(el, {
 
 Für einen Pinia-Store oder anderen Zustand, den du nicht direkt schreibst, übergib `items` als
 Getter, rufe `e.preventDefault()` in `onDrop` auf und wende `e.result` an: siehe
-[Kontrollierte Listen](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[Kontrollierte Listen](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 ### Ein eigenes Overlay
 
@@ -4858,7 +4858,7 @@ Der Slot des Providers ändert sich genauso, und deine Komponente positioniert s
 ```
 
 Ein Einblenden, das `DragPreview` in ein `<Transition>` gepackt hat, wird zu `overlay-class` mit
-`@starting-style`: siehe [Das Overlay: anheben, neigen, ablegen](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+`@starting-style`: siehe [Das Overlay: anheben, neigen, ablegen](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ### Ein Drop, den du bestätigst
 
@@ -4968,4 +4968,4 @@ Payload.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

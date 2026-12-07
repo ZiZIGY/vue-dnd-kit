@@ -1,10 +1,10 @@
 ---
 title: "仮想リスト"
 description: "TanStack Virtual や VueUse の useVirtualList で数千行を並べ替えます——仮想化ライブラリにはドラフトを渡し、行を id でキー付けし、ドラッグ中の行をマウントしたままにします。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 並べ替えはデータ駆動です。ドラフトの `items` は並べ替えのたびに新しい配列になり、行はアイテムでキー付けされ、アニメーションにはマウントされている行だけがあれば十分です。そのため、配列から描画する仮想化ライブラリなら何でも使えます——配列の代わりにドラフトを渡してください。
 
@@ -383,8 +383,8 @@ const virtualizer = useVirtualizer(
 
 ## ツリー
 
-`makeSortableTree` は表示されている行をフラットな `items` として返すので、ツリーもリストと同じように仮想化できます：`node.key` でキー付けし、`activeIndex` と `activeKey` がマウントしたままにする行を示します。[ツリー](https://zizigy.github.io/docs/guides/trees)を参照してください。
+`makeSortableTree` は表示されている行をフラットな `items` として返すので、ツリーもリストと同じように仮想化できます：`node.key` でキー付けし、`activeIndex` と `activeKey` がマウントしたままにする行を示します。[ツリー](https://vue-dnd-kit.dev/docs/guides/trees)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

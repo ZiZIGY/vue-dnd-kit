@@ -1,10 +1,10 @@
 ---
 title: "国际象棋"
 description: "一个国际象棋棋盘——合法走法会亮起，手中的棋子会说明某个格子为什么被拒绝，兵会询问要升变成什么，机器人用真实的拖拽回应。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="拖动一枚白棋，或使用 Tab 和 Space；Bot 执黑" name="chess" title="国际象棋">
 
@@ -98,8 +98,8 @@ makeSortableList(tray, {
 
 Undo 和 New game 不经拖拽就改变局面，所以 **glide.ts** 手动为它们添加动画（FLIP）：每枚棋子从原来的位置（格子上或托盘中）飞到现在的位置。与机器人对弈时，Undo 会把你的走法连同它的回应一起撤销。
 
-延伸阅读：[决定放置](https://zizigy.github.io/docs/guides/drop-decisions) · [浮层](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) · [程序化拖拽](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) · [数据变化：`animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [浮层](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) · [程序化拖拽](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) · [数据变化：`animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

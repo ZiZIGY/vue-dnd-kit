@@ -1,10 +1,10 @@
 ---
 title: "makeSortableList"
 description: "Makes a container a sortable list — a draft that reorders while you drag, written back on drop."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/make-sortable-list"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/make-sortable-list"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableList">
 
@@ -17,8 +17,8 @@ const list = useTemplateRef<HTMLElement>('list');
 const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 ```
 
-Its rows call [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item). See
-[Sortable lists](https://zizigy.github.io/docs/guides/sortable-lists) and [Lists that share items](https://zizigy.github.io/docs/guides/shared-lists).
+Its rows call [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item). See
+[Sortable lists](https://vue-dnd-kit.dev/docs/guides/sortable-lists) and [Lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 <example height="34rem" hint="Switch the options, then drag a tile" name="sortable-options">
 
@@ -116,4 +116,4 @@ What `indicator` holds in `placeholder: 'indicator'` mode.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

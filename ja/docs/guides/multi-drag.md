@@ -1,10 +1,10 @@
 ---
 title: "マルチドラッグと選択"
 description: "クリックや範囲選択で複数のアイテムを選び、まとめてドラッグします——1 つのかたまりとして、隙間を残して、またはオーバーレイに重ねて——ドロップ時にその一部だけを受け入れ、独自のオーバーレイで表示することもできます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ファイルをいくつか選んでから、その 1 つをドラッグしてみましょう。ほかのファイルも一緒についてきます。`multiple` を切り替えると途中での動きが、レイアウトを切り替えるとグリッドのオーバーレイが見られます。
 
@@ -213,7 +213,7 @@ const { isSelecting, style } = makeSelectionArea(desktop);
 </tbody>
 </table>
 
-`strategy`、`modifier`、`disabled` は値、ref、ゲッターを受け取り、押下で選択枠が始まるときに読み取られます。エリアが入れ子の場合は、最も内側のエリアが押下を受け取ります。[makeSelectionArea API](https://zizigy.github.io/docs/api/make-selection-area) のページでは、これらをライブで切り替えられます。
+`strategy`、`modifier`、`disabled` は値、ref、ゲッターを受け取り、押下で選択枠が始まるときに読み取られます。エリアが入れ子の場合は、最も内側のエリアが押下を受け取ります。[makeSelectionArea API](https://vue-dnd-kit.dev/docs/api/make-selection-area) のページでは、これらをライブで切り替えられます。
 
 ### 並んだまま動かす
 
@@ -434,7 +434,7 @@ const { items } = makeSortableList(list, {
 
 - `event.keys` はドラッグ中のキーで、`event.items[i]` は `event.keys[i]` のアイテムです。
 - 答えの後、`onDrop` は `accepted` と `rejected` を受け取り、`event.result` には部分的なドロップの後のリストが入ります。
-- ドロップが待っている間も、リストはドラッグ中のすべての投稿を着地する位置に表示し続けます：決めるのは答えです。問い合わせの要らないルールなら、`group.put` がホバー中に判断します（下の[型が混在する場合](#mixed-types)を参照）。詳しくは[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)にあります。
+- ドロップが待っている間も、リストはドラッグ中のすべての投稿を着地する位置に表示し続けます：決めるのは答えです。問い合わせの要らないルールなら、`group.put` がホバー中に判断します（下の[型が混在する場合](#mixed-types)を参照）。詳しくは[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)にあります。
 
 ### 上限
 
@@ -482,7 +482,7 @@ makeSortableList(gallery, {
 });
 ```
 
-通常のドロップターゲットも `acceptMode` を受け取ります。[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists#limits)と[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)を参照してください。
+通常のドロップターゲットも `acceptMode` を受け取ります。[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits)と[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)を参照してください。
 
 ## 複数アイテム用の独自のオーバーレイ
 
@@ -544,12 +544,12 @@ makeDroppable(archive, {
 });
 ```
 
-代わりに実際のアイテムを並べるには、上の[デスクトップ](#moving-them-as-they-lie)のように、`DragPreview` でそれらのクローンを描画します。[オーバーレイのガイド](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout)では本の山を扇状に広げています。クローンは持ち上げ時に、掴んだアイテムと、ドロップ順でその隣にあるほかのアイテムについて、`overlayPreviews` の数だけ作られます。それ以外のアイテムでは、`DragPreview` はデフォルトスロットを描画します。ドロップ時、各プレビューはそれぞれ自分のアイテムへ着地します。
+代わりに実際のアイテムを並べるには、上の[デスクトップ](#moving-them-as-they-lie)のように、`DragPreview` でそれらのクローンを描画します。[オーバーレイのガイド](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout)では本の山を扇状に広げています。クローンは持ち上げ時に、掴んだアイテムと、ドロップ順でその隣にあるほかのアイテムについて、`overlayPreviews` の数だけ作られます。それ以外のアイテムでは、`DragPreview` はデフォルトスロットを描画します。ドロップ時、各プレビューはそれぞれ自分のアイテムへ着地します。
 
 ## ツリー
 
-ツリーでは、選択されたノードはそれぞれのサブツリーとともに、ドキュメント順に 1 つのかたまりとして動きます。選択されたノードの中にある選択されたノードは、親のサブツリーに乗って一緒に動きます。[ツリー](https://zizigy.github.io/docs/guides/trees)を参照してください。
+ツリーでは、選択されたノードはそれぞれのサブツリーとともに、ドキュメント順に 1 つのかたまりとして動きます。選択されたノードの中にある選択されたノードは、親のサブツリーに乗って一緒に動きます。[ツリー](https://vue-dnd-kit.dev/docs/guides/trees)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

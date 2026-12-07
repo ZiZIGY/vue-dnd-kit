@@ -1,10 +1,10 @@
 ---
 title: "Sensors"
 description: "What turns input into drags — the built-in pointer and keyboard sensors, and the API to write your own."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -18,7 +18,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 A sensor only says "drag this item from here", then where it moved and that it dropped or
 was cancelled; the provider checks the rest (what may be dragged, activation, one drag at a
-time). See [Sensors and programmatic drags](https://zizigy.github.io/docs/guides/sensors).
+time). See [Sensors and programmatic drags](https://vue-dnd-kit.dev/docs/guides/sensors).
 
 Below, a small custom sensor (run with `useSensor`) drags the board's pieces from its minimap, next to the provider's own sensors.
 
@@ -96,4 +96,4 @@ Below, a small custom sensor (run with `useSensor`) drags the board's pieces fro
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

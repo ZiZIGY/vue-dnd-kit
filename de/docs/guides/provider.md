@@ -1,10 +1,10 @@
 ---
 title: "Der Provider"
 description: "DnDProvider ist für jeden Drag darunter zuständig. Er findet das Ziel, startet Drags, scrollt und teilt useDnD und useDnDMonitor alles mit, was passiert."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Ein Provider für die App
 
@@ -552,7 +552,7 @@ Der Provider liest seine Props dann, wenn er sie braucht: Die Demos unten schalt
 </tbody>
 </table>
 
-Die vollständige Liste mit allen Formen steht in der [DnDProvider-API](https://zizigy.github.io/docs/api/dnd-provider).
+Die vollständige Liste mit allen Formen steht in der [DnDProvider-API](https://vue-dnd-kit.dev/docs/api/dnd-provider).
 Der Provider emittiert außerdem `drag-start`, `drag-move`, `drag-over`, `drag-end`,
 `drag-cancel`, `drag-resume` und `drag-settle`, dieselben Events, die `useDnDMonitor` hört.
 
@@ -1007,9 +1007,9 @@ die ihn aufgerufen hat, unmountet wird.
 
 Jedes Event trägt `active`, `over`, `pointer`, `delta` (der Versatz zum Start),
 `position` (wo die gezogene Box in `over` sitzt, siehe
-[Drag and Drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) und, für Elemente
+[Drag and Drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) und, für Elemente
 aus einer sortierbaren Liste, `source`. Die vollständigen Formen stehen in der
-[Events-API](https://zizigy.github.io/docs/api/events).
+[Events-API](https://vue-dnd-kit.dev/docs/api/events).
 
 <note>
 
@@ -1333,11 +1333,11 @@ der das Drücken aufgibt, damit die Seite scrollen kann) oder was von beiden zue
 </table>
 
 Eine Art, die du weglässt, behält ihren Standard. Die eigene `activation` eines ziehbaren
-Elements gewinnt gegen die eines [Drag-Bereichs](https://zizigy.github.io/docs/guides/constraints), und die gewinnt
+Elements gewinnt gegen die eines [Drag-Bereichs](https://vue-dnd-kit.dev/docs/guides/constraints), und die gewinnt
 gegen die des Providers. Während ein Drücken wartet, ist `useDnD().status` `'activating'`, und
 `activation.progress` läuft von `0` bis `1`; Escape oder `useDnD().cancel()` bricht es ab.
 Probiere die Bedingungen live aus und zeichne aus dem Fortschritt einen Ring fürs lange Drücken,
-in [Sensoren und programmatisches Ziehen](https://zizigy.github.io/docs/guides/sensors#activation-constraints).
+in [Sensoren und programmatisches Ziehen](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints).
 
 ## Auto-Scroll
 
@@ -1430,7 +1430,7 @@ Fenster.
 
 `:auto-scroll="false"` schaltet es ab. Eine Richtung scrollt erst, wenn sich der Zeiger in
 diese Richtung bewegt hat, damit ein Element, das nahe an einem Rand aufgenommen wird, nicht von
-selbst scrollt. Listen, Bäume und [Drag-Bereiche](https://zizigy.github.io/docs/guides/constraints) nehmen ein eigenes
+selbst scrollt. Listen, Bäume und [Drag-Bereiche](https://vue-dnd-kit.dev/docs/guides/constraints) nehmen ein eigenes
 `autoScroll` für ihren Container:
 
 ```ts
@@ -1544,7 +1544,7 @@ Drags, die per Touch gestartet wurden, vibrieren, und iOS Safari kann überhaupt
 `copyModifier` ist die Taste, die, während eines Drags zwischen Listen gehalten, aus dem
 Verschieben ein Kopieren macht: standardmäßig `'Alt'`, jeder `KeyboardEvent.key` oder `null`
 für keine. Die Liste, aus der die Elemente kommen, braucht eine `clone`-Funktion; siehe
-[Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists).
+[Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Mehrere Provider
 
@@ -1588,7 +1588,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 Die Elemente des Bereichs bleiben im Provider der App und können sich weiterhin überallhin bewegen. Siehe
-[Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constraints).
+[Achsen, Grenzen und Raster](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -1628,13 +1628,13 @@ seine Ziele, scrollen es automatisch und zeigen das Overlay in seinem `<body>`. 
 führen sie aus, sodass eine Seite, die hinter dem Popup verborgen ist, sie nicht ausbremst.
 - Ein Drag per Zeiger oder Tastatur bleibt in dem Fenster, in dem er gestartet ist: Der Browser
 schickt die Eingaben eines Fensters nur an dieses Fenster. Elemente mit
-[`native`](https://zizigy.github.io/docs/guides/native) wechseln zwischen den Fenstern, getragen vom eigenen Drag and Drop
+[`native`](https://vue-dnd-kit.dev/docs/guides/native) wechseln zwischen den Fenstern, getragen vom eigenen Drag and Drop
 des Browsers.
 - Eine Komponente, die beim Mounten in das Fenster gerendert wird, wird von selbst gefunden. Inhalt,
 den ein Teleport später dorthin verschiebt (ein Panel, das sich ablöst), nicht: Dafür ist
 `addWindow` da.
 - Der Provider injiziert seine Styles in das Fenster und lässt es los, wenn es sich schließt.
-- Ein [eigener Sensor](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) hört in jedem Fenster mit, mit
+- Ein [eigener Sensor](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) hört in jedem Fenster mit, mit
 `context.onWindow((view) => useEventListener(view.document, …))`.
 
 ## SSR und Nuxt
@@ -1645,8 +1645,8 @@ deshalb verursachen sie nie einen Hydration-Mismatch. Standard-IDs kommen von Vu
 stimmen zwischen Server und Client überein.
 
 In Nuxt registriert das Modul `DnDProvider` global und importiert die Composables automatisch:
-siehe [Installation](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+siehe [Installation](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

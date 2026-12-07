@@ -1,10 +1,10 @@
 ---
 title: "オーバーレイ"
 description: "ドラッグ中にポインターに追従するもの——デフォルトのクローンとそのスタイル、ドラッグに合わせて変わるオーバーレイコンポーネント、複数アイテムの同時表示、サイズ、描画される場所。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ドラッグ中は、ボックスがポインターに追従します：これが**オーバーレイ**です。ドラッグされた要素自体は、着地する枠として元の場所にとどまります。ドロップすると、オーバーレイはその枠へ飛んでいき、消えます。
 
@@ -108,7 +108,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/overlay"
 }
 ```
 
-ボックスは `transform` で動き、サイズは `width` と `height` で受け取ります。ボックスではなく、その中身にスタイルを当ててください。クローンはボックスを満たし、ルートには `width: 100%`、`height: 100%`、`transform: none` が設定されています。回転や拡大には `rotate` と `scale` プロパティを使います。トランジションとキーフレームのどちらでもアニメーションできます。レシピは[アニメーション](https://zizigy.github.io/docs/guides/animations)にあります。
+ボックスは `transform` で動き、サイズは `width` と `height` で受け取ります。ボックスではなく、その中身にスタイルを当ててください。クローンはボックスを満たし、ルートには `width: 100%`、`height: 100%`、`transform: none` が設定されています。回転や拡大には `rotate` と `scale` プロパティを使います。トランジションとキーフレームのどちらでもアニメーションできます。レシピは[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations)にあります。
 
 ## オーバーレイコンポーネント
 
@@ -437,7 +437,7 @@ makeSortableList(listRef, {
 - ドロップは紙吹雪を待ちます：着地中のオーバーレイで動いている CSS アニメーションとトランジションは、最後まで再生されます（最長 2 秒）。
 - `overlay: false` のドラッグは、どのターゲットの上でもオーバーレイを持ちません。
 
-フォルダーはさらに、ピルを独自の仕方でフォルダーのアイコンの中へ着地させます：ターゲットも `overDropAnimation` を持てます。[アニメーション](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target)を参照。
+フォルダーはさらに、ピルを独自の仕方でフォルダーのアイコンの中へ着地させます：ターゲットも `overDropAnimation` を持てます。[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target)を参照。
 
 ## ドロップの行き先：`to`
 
@@ -478,7 +478,7 @@ const where = computed(() => (props.to ? pathOf(menu.value, props.to.parentKey) 
 2. アイテム自身の `overlay`（`makeSortableItem`、`makeDraggable`）。
 3. そのリストまたはツリーの `overlay`。
 4. プロバイダーの `#overlay` スロット。ただし何も描画しない場合を除きます。
-5. デフォルトのクローン。マルチドラッグでは、クローンの列または山：[マルチドラッグ](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay)を参照。
+5. デフォルトのクローン。マルチドラッグでは、クローンの列または山：[マルチドラッグ](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay)を参照。
 
 ドラッグにそもそもオーバーレイがあるかどうか（`overlay: false`）は、開始時に決まります。どのコンポーネントを表示するかはライブで読み取られます：ドラッグ中に切り替えた ref で入れ替わり、独自のオーバーレイを持つターゲットに入ったり出たりしても入れ替わります。
 
@@ -522,11 +522,11 @@ const fan = computed(() =>
 - プレビューは持ち上げ時のアイテムのサイズをインラインで持ちます。サイズは、上のように透過的に渡される `style` で変えてください（クラスでは上書きできません）。
 - 並べ替え可能なマルチドラッグ（`multiple: 'group'` または `'gaps'`）では、ドロップ時に各プレビューがそれぞれのアイテムの枠に着地します。ラッパーの回転には（`rotate` プロパティではなく）`transform` を使ってください。着地の途中で元に戻されます。アイテムの見た目（角丸、影）は、`class="face"` のようにプレビュー自体に付けてください。ラッパーはボックスの中に残ります。
 
-[マルチドラッグのガイド](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items)には、クローンの代わりに件数とタイトルを表示するオーバーレイがあります。
+[マルチドラッグのガイド](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items)には、クローンの代わりに件数とタイトルを表示するオーバーレイがあります。
 
 ## サイズ：`overlayFit`
 
-サイズの異なるリストの上では、ボックスは着地する枠のサイズを取ります。これはプロバイダーの `overlayFit` で切り替えます。[DnDProvider のページ](https://zizigy.github.io/docs/api/dnd-provider)に、幅の狭いリストと広いリストを使ったデモがあります。
+サイズの異なるリストの上では、ボックスは着地する枠のサイズを取ります。これはプロバイダーの `overlayFit` で切り替えます。[DnDProvider のページ](https://vue-dnd-kit.dev/docs/api/dnd-provider)に、幅の狭いリストと広いリストを使ったデモがあります。
 
 <table>
 <thead>
@@ -583,7 +583,7 @@ const fan = computed(() =>
 
 ## 描画先：`overlayTo`
 
-プロバイダーはオーバーレイを `body` にテレポートします。モーダルの `<dialog>`（`showModal()` で開いたもの）はトップレイヤーにあり、`body` 内のすべてより上にあるので、`body` のオーバーレイはその下に隠れてしまいます。`overlayTo` をダイアログ内のセレクターまたは要素に向けてください。[DnDProvider のページ](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders)に、これがある場合とない場合を試せるダイアログがあります。
+プロバイダーはオーバーレイを `body` にテレポートします。モーダルの `<dialog>`（`showModal()` で開いたもの）はトップレイヤーにあり、`body` 内のすべてより上にあるので、`body` のオーバーレイはその下に隠れてしまいます。`overlayTo` をダイアログ内のセレクターまたは要素に向けてください。[DnDProvider のページ](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders)に、これがある場合とない場合を試せるダイアログがあります。
 
 ```vue [index.vue]
 <script setup lang="ts">
@@ -623,8 +623,8 @@ const style = computed(() =>
 );
 ```
 
-[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay)を参照してください。ボックスのあるドラッグの着地の仕方は、その `dropAnimation` で決まります：ドロップターゲットのもの（`overDropAnimation`）、アイテムのもの（またはそのリストのもの）、またはプロバイダーのものです。[アニメーション](https://zizigy.github.io/docs/guides/animations#the-drop)を参照。
+[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay)を参照してください。ボックスのあるドラッグの着地の仕方は、その `dropAnimation` で決まります：ドロップターゲットのもの（`overDropAnimation`）、アイテムのもの（またはそのリストのもの）、またはプロバイダーのものです。[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations#the-drop)を参照。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

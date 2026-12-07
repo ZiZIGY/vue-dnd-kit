@@ -1,10 +1,10 @@
 ---
 title: "通用类型"
 description: "每个 API 页面都会引用的小类型——key、坐标、矩形、元素引用和响应式选项。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## 响应式选项
 
@@ -90,4 +90,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/types"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "makeSortableList"
 description: "Делает контейнер сортируемым списком — черновик перестраивается во время драга и записывается обратно при броске."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/make-sortable-list"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/make-sortable-list"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableList">
 
@@ -17,9 +17,9 @@ const list = useTemplateRef<HTMLElement>('list');
 const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 ```
 
-Строки списка вызывают [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item). См.
-[сортируемые списки](https://zizigy.github.io/docs/guides/sortable-lists) и
-[списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists).
+Строки списка вызывают [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item). См.
+[сортируемые списки](https://vue-dnd-kit.dev/docs/guides/sortable-lists) и
+[списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 <example height="34rem" hint="Переключите опции и перетащите плитку" name="sortable-options">
 
@@ -117,4 +117,4 @@ const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

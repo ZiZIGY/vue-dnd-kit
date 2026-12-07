@@ -1,10 +1,10 @@
 ---
 title: "Accessibilité"
 description: "Les glissements au clavier, les annonces pour lecteurs d'écran et les attributs ARIA sont intégrés. Voici ce qu'ils font, comment les formuler dans n'importe quelle langue, et comment proposer des déplacements sans glisser."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Tout ce qui figure sur cette page est activé par défaut. Atteignez un point de l'agenda avec Tab,
 appuyez sur <kbd value="Space">
@@ -673,7 +673,7 @@ de nouveau dans une autre liste.
 
 `@vue-dnd-kit/actions` transforme plutôt chaque bouton en vrai glissement au clavier :
 `moveItem(id, { index })` est annoncé, passe par `onBeforeDrop` et `onDrop`, s'anime, et garde
-le focus sur l'item. Voir les [glissements programmatiques](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+le focus sur l'item. Voir les [glissements programmatiques](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -682,7 +682,7 @@ le focus sur l'item. Voir les [glissements programmatiques](https://zizigy.githu
 Les glissements tactiles démarrent après un appui long de 200 ms. Bouger de plus de 5 px avant
 cela fait défiler la page à la place : les listes restent donc défilables. Réglez les deux avec
 l'`activation` du provider, et dessinez un anneau d'appui long à partir de
-`useDnD().activation.progress` : voir [le provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag).
+`useDnD().activation.progress` : voir [le provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag).
 Un glissement tactile vibre brièvement quand il commence ; `:haptics="false"` le désactive.
 
 ## Mouvement réduit
@@ -691,8 +691,8 @@ Avec `prefers-reduced-motion: reduce`, les animations propres à la bibliothèqu
 pas : les items sautent à leur place pendant le tri, l'overlay ne vole pas au dépôt, et les
 changements d'`animateChanges` apparaissent d'un coup. Vos propres fonctions d'animation s'exécutent
 toujours, avec `reducedMotion: true` : c'est donc vous qui décidez, les sauter ou garder un bref
-fondu. Voir les [animations](https://zizigy.github.io/docs/guides/animations).
+fondu. Voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

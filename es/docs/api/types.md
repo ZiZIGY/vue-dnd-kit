@@ -1,10 +1,10 @@
 ---
 title: "Tipos comunes"
 description: "Los tipos pequeños a los que remiten todas las páginas de la API — claves, coordenadas, rectángulos, refs de elementos y opciones reactivas."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Opciones reactivas
 
@@ -92,4 +92,4 @@ cambio se aplica, como muy tarde, en el siguiente arrastre. Las tablas las marca
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

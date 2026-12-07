@@ -1,10 +1,10 @@
 ---
 title: "3.0.0-beta.1"
 description: "The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/changelog/v3-0-0-beta-1"
+canonical_url: "https://vue-dnd-kit.dev/docs/changelog/v3-0-0-beta-1"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 is a rewrite. One package, `@vue-dnd-kit/core`, does drag and drop, sortable lists and
 trees; `@vue-dnd-kit/actions` scripts drags from code, `@vue-dnd-kit/devtools` adds a tab to
@@ -31,9 +31,9 @@ reorders while you drag, and the drop writes the new order into your ref (or han
 of the page, under one provider.
 - **Virtual lists**, **sensors** of your own, and **DevTools**.
 
-Start with the [introduction](https://zizigy.github.io/docs/getting-started/introduction). Coming from v2, see
-[migrating from v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+Start with the [introduction](https://vue-dnd-kit.dev/docs/getting-started/introduction). Coming from v2, see
+[migrating from v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Início rápido"
 description: "Uma lista ordenável em três arquivos — um provider, uma lista e as linhas dela."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Aqui está tudo, funcionando. Arraste uma linha, ou chegue a ela com Tab, pressione
 <kbd value="Space">
@@ -61,4 +61,4 @@ Usa Pinia, um servidor ou dados imutáveis? Passe um getter em vez de um ref, de
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "축, 경계, 그리드"
 description: "드래그를 한 축에 고정하고, 박스 안에 가두고, 그리드나 직접 만든 가이드에 스냅합니다. 항목 하나, 리스트 하나, 또는 페이지의 한 부분 전체에 적용할 수 있습니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 드래그는 한 축에 묶어 두거나, 박스 안에 가두거나, 그리드에 스냅하거나, 직접 만든 규칙으로 휘게 할
 수 있습니다. 이런 규칙이 **모디파이어**입니다. 모디파이어는 매 프레임 드래그의 오프셋을 조정합니다.
@@ -448,7 +448,7 @@ const modifiers = [magnet, restrictToParent];
 
 모디파이어는 매 프레임 실행되므로 빠르고 부수 효과가 없게 하세요. 위의 가이드는 모니터의
 `onDragMove`에서 드래그의 `delta`, 즉 모든 모디파이어를 적용한 뒤의 오프셋으로 그립니다. 타입은
-[모디파이어](https://zizigy.github.io/docs/api/modifiers)에 있습니다.
+[모디파이어](https://vue-dnd-kit.dev/docs/api/modifiers)에 있습니다.
 
 ## 순서
 
@@ -630,7 +630,7 @@ const { isDragging } = makeDragArea(area, {
 모든 옵션은 값, ref, getter를 받으며, 누르기나 드래그가 시작될 때 읽습니다. 영역은
 `isDragging`(여기서 시작한 드래그가 진행 중. 위의 강조된 테두리가 이를 보여 줍니다)과
 `isAutoScrolling`(자동 스크롤이 컨테이너를 움직이는 중)을 반환합니다. 전체 레퍼런스는
-[makeDragArea](https://zizigy.github.io/docs/api/make-drag-area)에 있습니다.
+[makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area)에 있습니다.
 
 ### 영역의 결합
 
@@ -645,7 +645,7 @@ const { isDragging } = makeDragArea(area, {
 보드를 두 번째 `DnDProvider`로 감싸면 어떨까요? 프로바이더는 서로 독립적입니다. 드래그는 한
 프로바이더에서 다른 프로바이더로 넘어가지 않으므로, 보드의 항목은 보드를 벗어날 수 없게 됩니다.
 프로바이더는 페이지의 한 부분이 프로바이더 전체에 걸친 설정을 따로 가져야 하고 그 항목이 그 안에
-머물 때만 중첩하세요. [프로바이더](https://zizigy.github.io/docs/guides/provider)를 참고하세요.
+머물 때만 중첩하세요. [프로바이더](https://vue-dnd-kit.dev/docs/guides/provider)를 참고하세요.
 
 </note>
 
@@ -668,8 +668,8 @@ useDnDMonitor({
 });
 ```
 
-자유로운 드래그와 드롭 대상에 대해서는 [드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop)을 참고하세요.
+자유로운 드래그와 드롭 대상에 대해서는 [드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)을 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

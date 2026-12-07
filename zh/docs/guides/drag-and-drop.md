@@ -1,10 +1,10 @@
 ---
 title: "拖放"
 description: "用 makeDraggable 实现自由拖拽，用 makeDroppable 创建放置目标——按类型接收部分拖拽、拒绝其他拖拽的目标，平面布置图，回收区，列表中的文件夹，以及被列表接收的普通项。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 凡是不属于可排序列表的场景，都用 `makeDraggable` 和 `makeDroppable`：把垃圾放进回收箱、在平面图上摆家具、把文件放进文件夹、垃圾桶、棋盘。
 
@@ -294,7 +294,7 @@ const { isDragging } = makeDraggable(el, {
 </tbody>
 </table>
 
-按钮、输入框和其他可交互的子元素不会开始指针拖拽，所以它们在可拖拽元素内部照常工作。所有选项见 [makeDraggable API](https://zizigy.github.io/docs/api/make-draggable)。
+按钮、输入框和其他可交互的子元素不会开始指针拖拽，所以它们在可拖拽元素内部照常工作。所有选项见 [makeDraggable API](https://vue-dnd-kit.dev/docs/api/make-draggable)。
 
 ## 放置目标
 
@@ -386,7 +386,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 </tbody>
 </table>
 
-有 `isOver` 而没有 `isAccepting`，表示拖拽位于拒绝它的目标上方。像上面的回收箱那样把它显示出来：在那里放置会被取消，项飞回原处。项移动时，不能接收它的回收箱会淡出；更多样式见[样式](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no)。
+有 `isOver` 而没有 `isAccepting`，表示拖拽位于拒绝它的目标上方。像上面的回收箱那样把它显示出来：在那里放置会被取消，项飞回原处。项移动时，不能接收它的回收箱会淡出；更多样式见[样式](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no)。
 
 <table>
 <thead>
@@ -593,7 +593,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 
 `accept` 是在拖拽寻找目标时实时读取的：传入一个 ref 就能改变它。
 
-同时拖拽多个项时，`acceptMode` 规定需要有多少项符合：`'all'`（默认）或 `'some'`。使用 `'some'` 时，从 `onBeforeDrop` 返回要保留的 id，其余的飞回原处。见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions)。
+同时拖拽多个项时，`acceptMode` 规定需要有多少项符合：`'all'`（默认）或 `'some'`。使用 `'some'` 时，从 `onBeforeDrop` 返回要保留的 id，其余的飞回原处。见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions)。
 
 ## 放置
 
@@ -744,7 +744,7 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 </tbody>
 </table>
 
-`active.ids` 包含所有被拖拽的 id，抓起的那个在最前。顺序是 `onBeforeDrop`（决定）、`onDrop`（应用），然后是 provider 的 `drag-end`。要在一个地方监听页面上的每一次拖拽，使用 `useDnDMonitor`（见 [provider](https://zizigy.github.io/docs/guides/provider)）。要在放置前询问、让拖拽继续，或只接受部分项，见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions)。
+`active.ids` 包含所有被拖拽的 id，抓起的那个在最前。顺序是 `onBeforeDrop`（决定）、`onDrop`（应用），然后是 provider 的 `drag-end`。要在一个地方监听页面上的每一次拖拽，使用 `useDnDMonitor`（见 [provider](https://vue-dnd-kit.dev/docs/guides/provider)）。要在放置前询问、让拖拽继续，或只接受部分项，见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions)。
 
 ## 放在哪就留在哪
 
@@ -779,7 +779,7 @@ makeDroppable(room, {
 
 <tip>
 
-不要用 `active.rect` 和 `delta` 计算位置：那样会漏掉目标的边框和滚动。这类画板所需的网格、边界和轴锁定见[约束](https://zizigy.github.io/docs/guides/constraints)。
+不要用 `active.rect` 和 `delta` 计算位置：那样会漏掉目标的边框和滚动。这类画板所需的网格、边界和轴锁定见[约束](https://vue-dnd-kit.dev/docs/guides/constraints)。
 
 </tip>
 
@@ -806,7 +806,7 @@ const style = computed(() => ({
 - 它随页面滚动，浮层则不会：`transform` 会减去拖拽开始以来它的容器移动的距离，所以页面滚动时它仍停在指针下方。
 - 它在自己的容器内移动：`overflow: hidden` 的父元素会裁剪它，它的层叠上下文决定它会经过哪些元素的上方。浮层没有这两个问题。
 
-要用自定义预览代替副本，见[浮层](https://zizigy.github.io/docs/guides/overlay)。
+要用自定义预览代替副本，见[浮层](https://vue-dnd-kit.dev/docs/guides/overlay)。
 
 ## 回收区
 
@@ -831,7 +831,7 @@ makeDroppable(trashZone, { id: 'trash', onDrop: triage('deleted') });
 - `e.active.items[i].item` 就是列表中的项本身。保留它，撤销时就能把它放回原来的位置。
 - 随后列表自己的 `onDrop` 以 `to.index === -1` 运行，`e.result` 是去掉这些项之后的列表。
 - 浮层缩小进区域中，因为项已不再显示在任何地方。
-- 列表也可以移除放到所有目标之外的项：见 [`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside)。
+- 列表也可以移除放到所有目标之外的项：见 [`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside)。
 
 <note>
 
@@ -872,7 +872,7 @@ const { isOver } = makeDroppable(el, {
 - 放置后该项不再显示，所以浮层会缩小进文件夹，而不是飞回原处。
 - 在文件夹上方时，列表把被拖拽行的位置留在原处，指针下的内容就不会移动。这时该位置带有 `data-dnd-placeholder="into"`：放置不会落到那里，所以可以把它隐藏（`[data-dnd-placeholder='into'] { opacity: 0 }`）。
 
-[文件管理器](https://zizigy.github.io/docs/examples/file-manager)在网格中做了同样的事，并带有嵌套文件夹。
+[文件管理器](https://vue-dnd-kit.dev/docs/examples/file-manager)在网格中做了同样的事，并带有嵌套文件夹。
 
 ## 把普通可拖拽元素拖进列表
 
@@ -918,7 +918,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 - 这次拖拽作为 provider 的拖拽运行：`isOver`、`isAccepting`、各个事件和播报都和其他拖拽一样工作。没有 `external` 的目标会忽略它。没有浮层：拖拽的图像由浏览器绘制。
 - 文件悬停在页面上方时，浏览器只告知它们的类型（`e.external.fileTypes`）。文件名、大小和内容随放置一起到来，扩展名也在那时检查。文件夹会被排除；使用 `multiple: false` 时，拖入多个文件会被拒绝。
 
-列表也接收文件、链接和文本，并在拖拽进行时为它们腾出位置。项也可以离开页面，进入另一个应用或你的应用的另一个窗口：见[文件与其他应用](https://zizigy.github.io/docs/guides/native)。
+列表也接收文件、链接和文本，并在拖拽进行时为它们腾出位置。项也可以离开页面，进入另一个应用或你的应用的另一个窗口：见[文件与其他应用](https://vue-dnd-kit.dev/docs/guides/native)。
 
 <tip>
 
@@ -998,8 +998,8 @@ const { isOver, isAccepting } = makeDroppable(el, {
 makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyboardMode: 'droppables' });
 ```
 
-按键可以在 provider 上重新绑定。更多内容见[无障碍](https://zizigy.github.io/docs/guides/accessibility)。
+按键可以在 provider 上重新绑定。更多内容见[无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

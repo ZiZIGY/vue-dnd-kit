@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Un onglet Vue DnD Kit dans les Vue DevTools et les Nuxt DevTools — une mini-carte en direct, un joystick qui fait vraiment glisser, l'édition des options en direct et un journal de chaque glissement."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` ajoute un onglet **Vue DnD Kit** aux Vue DevTools
 (`vite-plugin-vue-devtools`) et aux Nuxt DevTools. Il montre chaque liste, arbre et cible de
@@ -261,14 +261,14 @@ joystick. L'item est saisi et se déplace dans ce sens, d'autant plus vite que l
 du centre. Relâchez et il s'arrête ; **Drop** et **Cancel** terminent le glissement.
 
 C'est un vrai glissement au pointeur d'un capteur nommé `devtools`, fait avec
-l'[API publique des capteurs](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) : les listes se trient
+l'[API publique des capteurs](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) : les listes se trient
 en dessous, les conteneurs défilent automatiquement à leurs bords, et `onBeforeDrop` et `onDrop`
 s'exécutent comme pour n'importe quel glissement. Les items désactivés ne sont pas saisis. Un
 glissement au clavier démarré par la page peut aussi être dirigé.
 
 Les items des listes triables ont aussi des boutons : vers le haut, vers le bas, au début, à la
 fin, vers une autre liste du groupe. Chacun est un glissement au clavier de
-[`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags). Sous le joystick, une grande copie de ce
+[`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags). Sous le joystick, une grande copie de ce
 que montre l'overlay.
 
 <table>
@@ -738,4 +738,4 @@ vous demandez : les glissements, la sélection et les options remplacées.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

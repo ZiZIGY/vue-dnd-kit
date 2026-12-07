@@ -1,10 +1,10 @@
 ---
 title: "Dateimanager"
 description: "Ein Cloud-Speicher – Raster- und Listenansicht, ein Auswahlrahmen, Ordner, die überall Drops annehmen und sich beim Darüberhalten öffnen, Alt zum Kopieren, ein Papierkorb mit Undo und Dateien, die vom Desktop hereingezogen werden."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/file-manager"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/file-manager"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Zieh einen Rahmen um Dateien und lege sie auf einem Ordner ab; Alt kopiert" name="file-manager" title="Dateimanager">
 
@@ -219,12 +219,12 @@ Trash, Empty Trash.
 Dateien. Auf einem Handy ist die Seitenleiste eine Schublade; ein Tippen öffnet einen Ordner,
 und ein langes Drücken nimmt eine Datei auf.
 
-Mehr dazu: [Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag) ·
-[In ein sortierbares Element ablegen](https://zizigy.github.io/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
-[`DragPreview`](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[Datenänderungen: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility)
+Mehr dazu: [Multi-Drag und Auswahl](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[In ein sortierbares Element ablegen](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#drop-into-a-sortable-item) ·
+[`DragPreview`](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[Datenänderungen: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

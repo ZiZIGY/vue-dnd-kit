@@ -1,10 +1,10 @@
 ---
 title: "Schach"
 description: "Ein Schachbrett – gültige Züge leuchten auf, die Figur in der Hand sagt, warum ein Feld abgelehnt wird, ein Bauer fragt, was er wird, und ein Bot spielt mit echten Drags zurück."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="Ziehe eine weiße Figur oder nimm Tab und Space; der Bot spielt Schwarz" name="chess" title="Schach">
 
@@ -135,12 +135,12 @@ Undo und New game ändern die Stellung ohne Drag, also animiert **glide.ts** sie
 (FLIP): Jede Figur fliegt von dort, wo sie war, auf einem Feld oder in einer Ablage, dorthin, wo
 sie jetzt ist. Gegen den Bot nimmt Undo deinen Zug zusammen mit seiner Antwort zurück.
 
-Mehr dazu: [Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[Das Overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Programmatisches Ziehen](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Datenänderungen: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Barrierefreiheit](https://zizigy.github.io/docs/guides/accessibility)
+Mehr dazu: [Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[Das Overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Programmatisches Ziehen](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Datenänderungen: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Barrierefreiheit](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "프로바이더"
 description: "DnDProvider는 그 아래의 모든 드래그를 관리합니다. 대상을 찾고, 드래그를 시작하고, 스크롤하며, 일어나는 모든 일을 useDnD와 useDnDMonitor에 알립니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## 앱에 프로바이더 하나
 
@@ -552,7 +552,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-모든 형태가 담긴 전체 목록은 [DnDProvider API](https://zizigy.github.io/docs/api/dnd-provider)에 있습니다. 프로바이더는
+모든 형태가 담긴 전체 목록은 [DnDProvider API](https://vue-dnd-kit.dev/docs/api/dnd-provider)에 있습니다. 프로바이더는
 `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`, `drag-resume`, `drag-settle` 이벤트도
 내보냅니다.
 `useDnDMonitor`가 듣는 것과 같은 이벤트입니다.
@@ -1008,8 +1008,8 @@ import하지 않고도 리스트의 드래그를 기록합니다. 모니터는 �
 
 모든 이벤트에는 `active`, `over`, `pointer`, `delta`(시작점으로부터의 오프셋),
 `position`(드래그 중인 박스가 `over` 안에서 놓인 위치,
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) 참고)이 들어 있고,
-정렬 가능한 리스트의 항목이라면 `source`도 들어 있습니다. 전체 형태는 [이벤트 API](https://zizigy.github.io/docs/api/events)에
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) 참고)이 들어 있고,
+정렬 가능한 리스트의 항목이라면 `source`도 들어 있습니다. 전체 형태는 [이벤트 API](https://vue-dnd-kit.dev/docs/api/events)에
 있습니다.
 
 <note>
@@ -1332,10 +1332,10 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 </table>
 
 지정하지 않은 종류는 기본값을 유지합니다. draggable 자체의 `activation`이
-[드래그 영역](https://zizigy.github.io/docs/guides/constraints)의 것보다 우선하고, 드래그 영역의 것이 프로바이더의 것보다
+[드래그 영역](https://vue-dnd-kit.dev/docs/guides/constraints)의 것보다 우선하고, 드래그 영역의 것이 프로바이더의 것보다
 우선합니다. 누르기가 기다리는 동안 `useDnD().status`는 `'activating'`이고 `activation.progress`는
 `0`에서 `1`까지 진행합니다. Escape나 `useDnD().cancel()`로 포기할 수 있습니다. 조건을 실시간으로
-시험해 보고 진행률로 길게 누르기 링을 그리는 방법은 [센서](https://zizigy.github.io/docs/guides/sensors#activation-constraints)에
+시험해 보고 진행률로 길게 누르기 링을 그리는 방법은 [센서](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints)에
 있습니다.
 
 ## 자동 스크롤
@@ -1428,7 +1428,7 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 
 `:auto-scroll="false"`로 끕니다. 포인터가 그 방향으로 움직인 뒤에야 그 방향으로 스크롤되므로,
 가장자리 근처에서 집은 항목이 저절로 스크롤되지는 않습니다. 리스트, 트리,
-[드래그 영역](https://zizigy.github.io/docs/guides/constraints)은 자기 컨테이너를 위한 `autoScroll`을 따로 받습니다.
+[드래그 영역](https://vue-dnd-kit.dev/docs/guides/constraints)은 자기 컨테이너를 위한 `autoScroll`을 따로 받습니다.
 
 ```ts
 makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
@@ -1539,7 +1539,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 
 `copyModifier`는 리스트 사이를 드래그하는 동안 누르고 있으면 이동을 복사로 바꾸는 키입니다.
 기본값은 `'Alt'`이고, 어떤 `KeyboardEvent.key`든 쓸 수 있으며, `null`이면 없습니다. 항목이 출발하는
-리스트에는 `clone` 함수가 필요합니다. [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists)를
+리스트에는 `clone` 함수가 필요합니다. [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists)를
 참고하세요.
 
 ## 여러 프로바이더
@@ -1583,7 +1583,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 영역의 항목은 앱의 프로바이더에 그대로 남아 있으므로 어디로든 옮길 수 있습니다.
-[제약](https://zizigy.github.io/docs/guides/constraints)을 참고하세요.
+[제약](https://vue-dnd-kit.dev/docs/guides/constraints)을 참고하세요.
 
 </tip>
 
@@ -1620,12 +1620,12 @@ function detach() {
 대상에 닿고, 그 창을 자동 스크롤하고, 그 창의 `<body>`에 오버레이를 보여 줍니다. 드래그는 그 창의
 프레임이 실행하므로, 팝업 뒤에 가려진 페이지 때문에 느려지지 않습니다.
 - 포인터나 키보드 드래그는 시작한 창에 머뭅니다. 브라우저는 창의 입력을 그 창에만 보내기
-때문입니다. [`native`](https://zizigy.github.io/docs/guides/native)가 있는 항목은 브라우저 자체의 드래그 앤 드롭에 실려 창
+때문입니다. [`native`](https://vue-dnd-kit.dev/docs/guides/native)가 있는 항목은 브라우저 자체의 드래그 앤 드롭에 실려 창
 사이를 넘나듭니다.
 - 마운트될 때 창에 렌더링되는 컴포넌트는 저절로 찾아집니다. 나중에 텔레포트가 그곳으로 옮기는
 콘텐츠(분리되는 패널)는 찾아지지 않습니다. `addWindow`는 바로 그럴 때 씁니다.
 - 프로바이더는 창에 자신의 스타일을 주입하고, 창이 닫히면 그 창을 놓아 줍니다.
-- [직접 만든 센서](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own)는
+- [직접 만든 센서](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own)는
 `context.onWindow((view) => useEventListener(view.document, …))`로 모든 창에서 입력을 듣습니다.
 
 ## SSR과 Nuxt
@@ -1635,8 +1635,8 @@ function detach() {
 기본 id는 Vue의 `useId()`에서 오므로 서버와 클라이언트에서 일치합니다.
 
 Nuxt에서는 모듈이 `DnDProvider`를 전역으로 등록하고 컴포저블을 자동으로 import합니다.
-[설치](https://zizigy.github.io/docs/getting-started/installation#nuxt)를 참고하세요.
+[설치](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)를 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

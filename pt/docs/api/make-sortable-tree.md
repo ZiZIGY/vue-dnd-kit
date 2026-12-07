@@ -1,10 +1,10 @@
 ---
 title: "makeSortableTree"
 description: "Torna um contêiner uma árvore ordenável, renderizada de forma plana com profundidades — aninhamento arrastando para o lado ou pairando sobre um nó."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/make-sortable-tree"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/make-sortable-tree"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableTree">
 
@@ -17,8 +17,8 @@ const root = useTemplateRef<HTMLElement>('root');
 const { items } = makeSortableTree(root, { items: files, indentation: 20, collapsed });
 ```
 
-Cada linha chama [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) com `id: () => node.key`.
-Veja [Árvores](https://zizigy.github.io/docs/guides/trees).
+Cada linha chama [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) com `id: () => node.key`.
+Veja [Árvores](https://vue-dnd-kit.dev/docs/guides/trees).
 
 <example height="26rem" hint="Troque uma opção, depois arraste uma linha para o lado" name="api-tree-options">
 
@@ -74,4 +74,4 @@ Veja [Árvores](https://zizigy.github.io/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

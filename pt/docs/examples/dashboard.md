@@ -1,10 +1,10 @@
 ---
 title: "Dashboard"
 description: "Widgets em uma grade — movidos pelo cabeçalho, redimensionados pelo canto uma célula por vez, em linhas tão altas quanto o conteúdo, com menos colunas em telas estreitas."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/examples/dashboard"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/examples/dashboard"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="38rem" hint="Arraste um widget pelo cabeçalho, redimensione-o pelo canto, digite nas notas" name="dashboard" title="Dashboard">
 
@@ -129,12 +129,12 @@ lugar. Com o cabeçalho focado, <kbd value="Shift">
  e as setas redimensionam o widget uma célula por
 vez, e os leitores de tela ouvem o novo tamanho dele.
 
-Leia mais: [Estratégias](https://zizigy.github.io/docs/guides/sortable-lists#strategies) ·
-[Handles](https://zizigy.github.io/docs/guides/sortable-lists#handles) ·
-[Sem overlay](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[useDnDMonitor()](https://zizigy.github.io/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
-[Calendário semanal](https://zizigy.github.io/docs/examples/calendar)
+Leia mais: [Estratégias](https://vue-dnd-kit.dev/docs/guides/sortable-lists#strategies) ·
+[Handles](https://vue-dnd-kit.dev/docs/guides/sortable-lists#handles) ·
+[Sem overlay](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[useDnDMonitor()](https://vue-dnd-kit.dev/docs/guides/provider#listen-to-every-drag-usedndmonitor) ·
+[Calendário semanal](https://vue-dnd-kit.dev/docs/examples/calendar)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

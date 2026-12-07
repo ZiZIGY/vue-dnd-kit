@@ -1,13 +1,13 @@
 ---
 title: "3.0.0-beta.2 · Vue DnD Kit"
 description: "Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/changelog/v3-0-0-beta-2"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/changelog/v3-0-0-beta-2"
 meta:
   "og:description": "Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists."
   "og:title": "3.0.0-beta.2 · Vue DnD Kit"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Dokumentation/Changelog
 
@@ -64,7 +64,7 @@ makeSortableItem(el, {
 });
 ```
 
-Plain drop zones take files too: `**makeDroppable(el, { external: { files: 'application/pdf' } })**`. The end event says what the other app did with a drag out (`**droppedOutside**`). See [**files and other apps**](https://zizigy.github.io/vue-dnd-kit/de/docs/guides/native).
+Plain drop zones take files too: `**makeDroppable(el, { external: { files: 'application/pdf' } })**`. The end event says what the other app did with a drag out (`**droppedOutside**`). See [**files and other apps**](https://vue-dnd-kit.dev/de/docs/guides/native).
 
 ## Drop targets shape the overlay
 
@@ -98,7 +98,7 @@ makeDroppable(el, {
 });
 ```
 
-See [**targets that change the overlay**](https://zizigy.github.io/vue-dnd-kit/de/docs/guides/overlay#targets-that-change-the-overlay) and [**where the drop would go**](https://zizigy.github.io/vue-dnd-kit/de/docs/guides/overlay#where-the-drop-would-go-to).
+See [**targets that change the overlay**](https://vue-dnd-kit.dev/de/docs/guides/overlay#targets-that-change-the-overlay) and [**where the drop would go**](https://vue-dnd-kit.dev/de/docs/guides/overlay#where-the-drop-would-go-to).
 
 ## Drags don't wait for landings
 
@@ -214,7 +214,7 @@ const lanes = ref([
 }
 ```
 
-When the box turns `**dropping**`, the transition runs back and the drop waits for it. A change of overlay component crossfades (`**overlayTransition**`). See [**the overlay: lift, tilt, settle**](https://zizigy.github.io/vue-dnd-kit/de/docs/guides/animations#the-overlay-lift-tilt-settle).
+When the box turns `**dropping**`, the transition runs back and the drop waits for it. A change of overlay component crossfades (`**overlayTransition**`). See [**the overlay: lift, tilt, settle**](https://vue-dnd-kit.dev/de/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ## Filtered lists
 
@@ -277,31 +277,31 @@ const { items } = makeSortableList(list, {
 
 New examples: whole apps, the way you would build them, each in a full-screen demo.
 
-[Project board](https://zizigy.github.io/vue-dnd-kit/de/docs/examples/board)
+[Project board](https://vue-dnd-kit.dev/de/docs/examples/board)
 
 **Project board**
 
 Columns you reorder, WIP limits, a confirmation before Done, multi-select and a trash.
 
-[Chess](https://zizigy.github.io/vue-dnd-kit/de/docs/examples/chess)
+[Chess](https://vue-dnd-kit.dev/de/docs/examples/chess)
 
 **Chess**
 
 Legal moves light up, a pawn asks what it becomes, and a bot plays back with real drags.
 
-[Block editor](https://zizigy.github.io/vue-dnd-kit/de/docs/examples/block-editor)
+[Block editor](https://vue-dnd-kit.dev/de/docs/examples/block-editor)
 
 **Block editor**
 
 Notion-like blocks moved by their handles, nested, and dragged in from a "/" menu.
 
-[Data table](https://zizigy.github.io/vue-dnd-kit/de/docs/examples/data-table)
+[Data table](https://vue-dnd-kit.dev/de/docs/examples/data-table)
 
 **Data table**
 
 A Nuxt UI table of 2,000 tasks: virtualized, searchable, sorted by its rows' grips.
 
-[All examples](https://zizigy.github.io/vue-dnd-kit/de/docs/examples)
+[All examples](https://vue-dnd-kit.dev/de/docs/examples)
 
 **All examples**
 
@@ -372,9 +372,9 @@ A calendar, a file manager, a form builder, a design canvas, a page builder.
 The commits: [**core-v3.0.0-beta.1...core-v3.0.0-beta.2**](https://github.com/ZiZIGY/vue-dnd-kit/compare/core-v3.0.0-beta.1...core-v3.0.0-beta.2).
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/de#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"de-DE","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/de","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/de/docs/changelog/v3-0-0-beta-2#webpage","@type":"WebPage","description":"Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists.","name":"3.0.0-beta.2","url":"https://zizigy.github.io/vue-dnd-kit/de/docs/changelog/v3-0-0-beta-2","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/de#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/de/docs/changelog/v3-0-0-beta-2"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/de#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"de-DE","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/de","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/de/docs/changelog/v3-0-0-beta-2#webpage","@type":"WebPage","description":"Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists.","name":"3.0.0-beta.2","url":"https://vue-dnd-kit.dev/de/docs/changelog/v3-0-0-beta-2","isPartOf":{"@id":"https://vue-dnd-kit.dev/de#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/de/docs/changelog/v3-0-0-beta-2"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

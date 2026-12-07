@@ -1,10 +1,10 @@
 ---
 title: "Modifier und Kollisionserkennung"
 description: "Funktionen, die ändern, wohin das gezogene Element geht, und solche, die das Ziel darunter wählen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/modifiers"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/modifiers"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="35rem" hint="Schalte Modifier um, dann ziehe den grünen Token" name="api-modifiers">
 
@@ -24,7 +24,7 @@ makeDragArea(board, { modifiers: [snapToGrid({ x: 24, y: 24, smooth: true })] })
 Ein Modifier nimmt den Versatz des Drags entgegen und gibt einen neuen zurück. Sie laufen in
 dieser Reihenfolge: die `modifiers` des Providers, die eines Drag-Bereichs, die eigenen des
 ziehbaren Elements (oder die seiner Liste), dann die Grenzen des Bereichs (`restrictToArea`) und
-zuletzt die `axis`-Sperre. Siehe [Achsen, Grenzen und Raster](https://zizigy.github.io/docs/guides/constraints).
+zuletzt die `axis`-Sperre. Siehe [Achsen, Grenzen und Raster](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 <api-signature names="restrictToVerticalAxis, restrictToHorizontalAxis, restrictToWindowEdges, restrictToParent, restrictToElement, restrictToFirstScrollableAncestor, snapToGrid, snapCenterToCursor">
 
@@ -88,4 +88,4 @@ Die Option `collision` des Providers wählt das Ziel; der beste Kandidat kommt z
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

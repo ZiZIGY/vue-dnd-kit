@@ -1,10 +1,10 @@
 ---
 title: "설치"
 description: "Vue나 Nuxt 프로젝트에 코어 패키지를 추가하고, 필요하면 프로그래밍 방식 드래그와 DevTools용 패키지도 추가합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/installation"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/getting-started/installation"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## 코어
 
@@ -111,4 +111,4 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

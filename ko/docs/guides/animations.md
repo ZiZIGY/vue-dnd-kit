@@ -1,10 +1,10 @@
 ---
 title: "애니메이션"
 description: "정렬하는 동안 항목이 미끄러지고, 드롭은 제자리에 안착하며, 데이터 변경도 애니메이션할 수 있습니다. 각각을 조정하고, 오버레이와 자리와 리스트를 CSS로 애니메이션하거나, motion이나 GSAP를 쓰세요."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 세 가지가 저절로 애니메이션됩니다. 정렬하는 동안 미끄러지는 항목, 드롭할 때 안착하는 오버레이,
 그리고 켜 두었다면 드래그가 아닌 데이터 변경입니다. 셋 모두 프로바이더에서, 또는 애니메이션하는 대상에
@@ -112,7 +112,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/animations"
 ```
 
 리스트나 트리 자체의 `animation`과 `animateChanges`가 프로바이더의 것보다 우선합니다. `dropAnimation`은
-[항목별, 대상별](#per-item-and-per-target)을 참고하세요. 나머지 움직임은 직접 다룹니다. 오버레이, 자리, 리스트는 [data 속성과 ref](https://zizigy.github.io/docs/guides/styling)가 있는 요소이므로, CSS나
+[항목별, 대상별](#per-item-and-per-target)을 참고하세요. 나머지 움직임은 직접 다룹니다. 오버레이, 자리, 리스트는 [data 속성과 ref](https://vue-dnd-kit.dev/docs/guides/styling)가 있는 요소이므로, CSS나
 애니메이션 라이브러리로 움직이면 됩니다.
 
 ## 정렬
@@ -199,7 +199,7 @@ const toss: DropAnimation = ({ overlay, from, to, reducedMotion }) => {
 줄이며 흐리게 사라지게 합니다.
 - 멀티 드래그에서는 다른 항목의 클론이 각자의 자리에 알아서 안착하며, `dropAnimation`이 함수면 기본
 타이밍을 씁니다. 영역 안으로는 하나씩 차례로 들어가고, 박스는 그 뒤에 들어갑니다
-([파일과 폴더](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder) 참고).
+([파일과 폴더](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder) 참고).
 - `dropAnimation`은 드롭할 때마다 읽습니다. 손패처럼 ref로 다음 드롭부터 바꿀 수 있고, ref에
 바인딩한 프로바이더 prop도 마찬가지입니다.
 - 안착하는 동안 스크롤해도 엉뚱한 곳으로 가지 않습니다. 박스는 `position: fixed`이므로, 애니메이션이
@@ -211,7 +211,7 @@ const toss: DropAnimation = ({ overlay, from, to, reducedMotion }) => {
 뚜껑을 닫습니다.
 
 오버레이는 드래그하는 동안에도 안착할 자리의 크기를 받으므로(`overlayFit: 'slot'`, 기본값), 드롭할
-때 크기를 바꿀 일은 거의 없습니다. [오버레이](https://zizigy.github.io/docs/guides/overlay#size-overlayfit)를 참고하세요.
+때 크기를 바꿀 일은 거의 없습니다. [오버레이](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit)를 참고하세요.
 
 ### 항목별, 대상별
 
@@ -468,11 +468,11 @@ animateChanges: { duration: 250, move: true, enter: true, leave: { duration: 150
 - 트랜지션에는 시작점이 필요한데, 박스는 처음부터 `dragging` 상태로 나타납니다. `@starting-style`이
 들어 올리기의 "이전" 상태를 정해 줍니다. 박스가 `dropping`이 되면 트랜지션이 거꾸로 실행되고,
 드롭은 그것이 끝나기를 기다립니다.
-- 내용 자체도 자기 컴포넌트 안에서 같은 방식으로 애니메이션합니다. [보드](https://zizigy.github.io/docs/examples/board)에서는
+- 내용 자체도 자기 컴포넌트 안에서 같은 방식으로 애니메이션합니다. [보드](https://vue-dnd-kit.dev/docs/examples/board)에서는
 손에 든 카드와 컬럼이 집힐 때 기웁니다(`[data-dnd-overlay='dragging'] .column`과 `@starting-style`).
 키프레임도 됩니다. 상태가 시작될 때부터 재생됩니다.
 - **오버레이 컴포넌트**는 `status`를 prop으로 받으므로, 그 트랜지션이 `status`를 따라갈 수 있습니다.
-[프로바이더 슬롯 데모](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot)의 메모는 `status`가
+[프로바이더 슬롯 데모](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot)의 메모는 `status`가
 `'dropping'`이 되면 `transition: rotate 0.25s`로 바로 섭니다.
 - 박스 자체(`[data-dnd-overlay]`)는 건드리지 마세요. 박스에 트랜지션을 걸면 포인터보다 뒤처지고,
 그 `transform`과 크기는 라이브러리가 씁니다.
@@ -679,7 +679,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-전체 옵션 타입은 [애니메이션](https://zizigy.github.io/docs/api/animations)에 있습니다.
+전체 옵션 타입은 [애니메이션](https://vue-dnd-kit.dev/docs/api/animations)에 있습니다.
 
 ## 동작 줄이기
 
@@ -697,8 +697,8 @@ CSS는 직접 보호해야 합니다. 이 페이지의 데모처럼 들어 올�
 드래그 중에 다른 무언가가 행을 움직이면(가상화 도구가 다시 측정하거나 이미지가 로드되는 경우), 그
 변경이 렌더링되기 직전에 리스트의 `captureLayout()`을 호출하세요. 행을 현재 위치에서 측정하고, 다음
 렌더링 뒤 새 자리로 애니메이션합니다. 드래그 중이 아니면 아무것도 하지 않습니다.
-[가상 리스트](https://zizigy.github.io/docs/guides/virtual-lists)를 참고하세요.
+[가상 리스트](https://vue-dnd-kit.dev/docs/guides/virtual-lists)를 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

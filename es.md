@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "Listas ordenables, tableros kanban, árboles y multi-drag para Vue 3 — con animaciones, listos para el teclado y accesibles de serie."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es"
+canonical_url: "https://vue-dnd-kit.dev/es"
 meta:
   "og:description": "Listas ordenables, tableros kanban, árboles y multi-drag para Vue 3 — con animaciones, listos para el teclado y accesibles de serie."
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — Arrastrar y soltar para Vue 3Vue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ Listas ordenables, tableros kanban, árboles y multi-drag para Vue 3 — con ani
 
 npm i @vue-dnd-kit/core
 
-[Empezar](https://zizigy.github.io/vue-dnd-kit/es/docs/getting-started/introduction)
+[Empezar](https://vue-dnd-kit.dev/es/docs/getting-started/introduction)
 
 Libre y de código abierto. Con licencia MIT.
 
@@ -69,7 +69,7 @@ Tu marcado, tus estilos. Pasa una ref de plantilla a un composable y el elemento
 
 Un elemento arrastrable, un destino de drop y una regla sobre qué va dónde. Los destinos se iluminan cuando aceptan el arrastre y rechazan lo que no aceptan; lo que hace un drop lo decides tú.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/drag-and-drop)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/drag-and-drop)
 
 Live Ordena los archivos en las carpetas X ---- · Y ----
 
@@ -81,7 +81,7 @@ Cargando la demo…
 
 Renderiza un borrador de tu array y se reordenará en vivo mientras arrastras. Al soltar, el nuevo orden se escribe en tu ref. Vertical, horizontal o una cuadrícula de cualquier tamaño.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/sortable-lists)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/sortable-lists)
 
 Live Reordena las apps o pasa una al dock X ---- · Y ----
 
@@ -93,7 +93,7 @@ Cargando la demo…
 
 Las listas de un mismo grupo intercambian ítems. Copia desde una paleta, acepta elementos arrastrables simples o intercambia en lugar de desplazar — la lista que recibe hace sitio mientras pasas por encima.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/shared-lists)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/shared-lists)
 
 Live Mueve las tarjetas entre las columnas X ---- · Y ----
 
@@ -105,7 +105,7 @@ Cargando la demo…
 
 Se renderizan en plano con profundidades, así que se pueden virtualizar. Arrastra hacia un lado para cambiar de nivel o pasa sobre una carpeta para soltar dentro; limita la profundidad y decide qué se anida dónde.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/trees)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/trees)
 
 Live Arrastra hacia un lado para cambiar la profundidad X ---- · Y ----
 
@@ -117,7 +117,7 @@ Cargando la demo…
 
 Selecciona con Ctrl/Cmd-clic o dibuja un rectángulo, y luego arrastra uno: toda la selección viaja junta y aterriza en orden, incluso entre listas.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/multi-drag)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/multi-drag)
 
 Live Ctrl/Cmd-clic o dibuja un rectángulo, y luego arrastra X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd-clic o dibuja un rectángulo, y luego arrastra X ---- · Y ----
 
 Un área de arrastre fija las reglas de todo lo que se arrastra dentro de ella: bloquea un eje, mantén los arrastres dentro de sus bordes, ajusta a una cuadrícula — y cámbialas mientras la app se ejecuta.
 
-[Documentación](https://zizigy.github.io/vue-dnd-kit/es/docs/guides/constraints)
+[Documentación](https://vue-dnd-kit.dev/es/docs/guides/constraints)
 
 Live Cambia las reglas y luego arrastra una forma X ---- · Y ----
 
@@ -227,12 +227,12 @@ Idiomas de esta documentación
 
 ## Elige por dónde empezar.
 
-[**01**<h3>**Lee la guía**</h3>De la instalación a tu primera lista ordenable en cinco minutos.](https://zizigy.github.io/vue-dnd-kit/es/docs/getting-started/introduction) [**02**<h3>**Explora los ejemplos**</h3>Demos en vivo con su código, listas para copiar o abrir en StackBlitz.](https://zizigy.github.io/vue-dnd-kit/es/docs/examples)
+[**01**<h3>**Lee la guía**</h3>De la instalación a tu primera lista ordenable en cinco minutos.](https://vue-dnd-kit.dev/es/docs/getting-started/introduction) [**02**<h3>**Explora los ejemplos**</h3>Demos en vivo con su código, listas para copiar o abrir en StackBlitz.](https://vue-dnd-kit.dev/es/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/es#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"es-ES","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/es","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/es#webpage","@type":"WebPage","description":"Listas ordenables, tableros kanban, árboles y multi-drag para Vue 3 — con animaciones, listos para el teclado y accesibles de serie.","url":"https://zizigy.github.io/vue-dnd-kit/es","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/es#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/es"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/es#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"es-ES","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/es","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/es#webpage","@type":"WebPage","description":"Listas ordenables, tableros kanban, árboles y multi-drag para Vue 3 — con animaciones, listos para el teclado y accesibles de serie.","url":"https://vue-dnd-kit.dev/es","isPartOf":{"@id":"https://vue-dnd-kit.dev/es#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/es"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

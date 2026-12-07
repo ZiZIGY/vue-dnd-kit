@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, utilisables au clavier et accessibles d'emblée."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr"
+canonical_url: "https://vue-dnd-kit.dev/fr"
 meta:
   "og:description": "Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, utilisables au clavier et accessibles d'emblée."
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — Le glisser-déposer pour Vue 3Vue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, u
 
 npm i @vue-dnd-kit/core
 
-[Commencer](https://zizigy.github.io/vue-dnd-kit/fr/docs/getting-started/introduction)
+[Commencer](https://vue-dnd-kit.dev/fr/docs/getting-started/introduction)
 
 Libre et open source. Sous licence MIT.
 
@@ -69,7 +69,7 @@ Votre balisage, vos styles. Passez une ref de template à un composable, et l'é
 
 Un élément déplaçable, une cible de dépôt et une règle pour décider de ce qui va où. Les cibles s'illuminent quand elles acceptent le glissement et refusent ce qu'elles n'acceptent pas ; ce que fait un dépôt, c'est vous qui le décidez.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/drag-and-drop)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/drag-and-drop)
 
 Live Rangez les fichiers dans les dossiers X ---- · Y ----
 
@@ -81,7 +81,7 @@ Chargement de la démo…
 
 Rendez un brouillon de votre tableau, et il se réordonne en direct pendant le glissement. Au dépôt, le nouvel ordre est écrit dans votre ref. Vertical, horizontal ou en grille de n'importe quelle taille.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/sortable-lists)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/sortable-lists)
 
 Live Réorganisez les applications ou placez-en une dans le dock X ---- · Y ----
 
@@ -93,7 +93,7 @@ Chargement de la démo…
 
 Les listes d'un même groupe s'échangent des items. Copiez depuis une palette, accueillez des éléments déplaçables simples, ou échangez au lieu de décaler — la liste qui reçoit fait de la place pendant le survol.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/shared-lists)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/shared-lists)
 
 Live Déplacez les cartes d'une colonne à l'autre X ---- · Y ----
 
@@ -105,7 +105,7 @@ Chargement de la démo…
 
 Rendus à plat avec des profondeurs, ils se virtualisent. Faites glisser de côté pour changer de niveau, ou survolez un dossier pour déposer à l'intérieur ; limitez la profondeur et décidez de ce qui s'imbrique où.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/trees)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/trees)
 
 Live Faites glisser de côté pour changer la profondeur X ---- · Y ----
 
@@ -117,7 +117,7 @@ Chargement de la démo…
 
 Sélectionnez par Ctrl/Cmd-clic ou tracez un rectangle, puis faites glisser un élément : toute la sélection se déplace ensemble et atterrit dans l'ordre, même d'une liste à l'autre.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/multi-drag)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/multi-drag)
 
 Live Ctrl/Cmd-clic ou tracez un rectangle, puis faites glisser X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd-clic ou tracez un rectangle, puis faites glisser X ---- · Y ----
 
 Une zone de glissement fixe les règles de tout ce qui y est glissé : verrouillez un axe, gardez les glissements dans ses bords, alignez sur une grille — et changez ces règles pendant que l'application tourne.
 
-[Documentation](https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/constraints)
+[Documentation](https://vue-dnd-kit.dev/fr/docs/guides/constraints)
 
 Live Changez les règles, puis faites glisser une forme X ---- · Y ----
 
@@ -227,12 +227,12 @@ Langues de cette documentation
 
 ## Choisissez par où commencer.
 
-[**01**<h3>**Lire le guide**</h3>De l'installation à votre première liste triable en cinq minutes.](https://zizigy.github.io/vue-dnd-kit/fr/docs/getting-started/introduction) [**02**<h3>**Parcourir les exemples**</h3>Des démos en direct avec leur code, prêtes à copier ou à ouvrir dans StackBlitz.](https://zizigy.github.io/vue-dnd-kit/fr/docs/examples)
+[**01**<h3>**Lire le guide**</h3>De l'installation à votre première liste triable en cinq minutes.](https://vue-dnd-kit.dev/fr/docs/getting-started/introduction) [**02**<h3>**Parcourir les exemples**</h3>Des démos en direct avec leur code, prêtes à copier ou à ouvrir dans StackBlitz.](https://vue-dnd-kit.dev/fr/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/fr#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"fr-FR","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/fr","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/fr#webpage","@type":"WebPage","description":"Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, utilisables au clavier et accessibles d'emblée.","url":"https://zizigy.github.io/vue-dnd-kit/fr","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/fr#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/fr"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/fr#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"fr-FR","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/fr","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/fr#webpage","@type":"WebPage","description":"Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, utilisables au clavier et accessibles d'emblée.","url":"https://vue-dnd-kit.dev/fr","isPartOf":{"@id":"https://vue-dnd-kit.dev/fr#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/fr"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

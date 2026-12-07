@@ -1,10 +1,10 @@
 ---
 title: "Quick start"
 description: "A sortable list in three files — a provider, a list and its rows."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Here is the whole thing, running. Drag a row, or Tab to one, press <kbd value="Space">
 
@@ -60,4 +60,4 @@ Using Pinia, a server or immutable data? Pass a getter instead of a ref, then ca
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

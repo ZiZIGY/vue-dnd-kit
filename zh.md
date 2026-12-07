@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "适用于 Vue 3 的可排序列表、看板、树和多项拖拽——开箱即带动画、键盘支持和无障碍。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh"
+canonical_url: "https://vue-dnd-kit.dev/zh"
 meta:
   "og:description": "适用于 Vue 3 的可排序列表、看板、树和多项拖拽——开箱即带动画、键盘支持和无障碍。"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — 适用于 Vue 3 的拖放库Vue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ space←↑↓→
 
 npm i @vue-dnd-kit/core
 
-[开始使用](https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/introduction)
+[开始使用](https://vue-dnd-kit.dev/zh/docs/getting-started/introduction)
 
 免费开源，MIT 许可证。
 
@@ -69,7 +69,7 @@ npm i @vue-dnd-kit/core
 
 一个可拖拽元素、一个放置目标，再加一条决定什么放到哪里的规则。目标接收拖拽时会亮起，不接收的则拒绝；放置后做什么由你决定。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/drag-and-drop)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/drag-and-drop)
 
 Live 把文件分类放进文件夹 X ---- · Y ----
 
@@ -81,7 +81,7 @@ Live 把文件分类放进文件夹 X ---- · Y ----
 
 渲染数组的一份草稿，拖拽时它会实时重新排序。放置时，新的顺序写入你的 ref。垂直、水平，或任意尺寸的网格。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/sortable-lists)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/sortable-lists)
 
 Live 重新排列应用，或把一个拖进程序坞 X ---- · Y ----
 
@@ -93,7 +93,7 @@ Live 重新排列应用，或把一个拖进程序坞 X ---- · Y ----
 
 同一分组的列表互相交换项。从面板复制、接收普通的可拖拽元素，或用交换代替平移——悬停时，接收的列表会让出空间。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/shared-lists)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/shared-lists)
 
 Live 在列之间移动卡片 X ---- · Y ----
 
@@ -105,7 +105,7 @@ Live 在列之间移动卡片 X ---- · Y ----
 
 以带深度的扁平形式渲染，因此可以虚拟化。横向拖动改变层级，或悬停在文件夹上放进去；可以限制深度，并决定什么能嵌套在哪里。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/trees)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/trees)
 
 Live 横向拖动可改变深度 X ---- · Y ----
 
@@ -117,7 +117,7 @@ Live 横向拖动可改变深度 X ---- · Y ----
 
 用 Ctrl/Cmd 点击或画框来选择，然后拖动其中一个：整个选中集合一起移动并按顺序落下，跨列表也可以。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/multi-drag)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/multi-drag)
 
 Live Ctrl/Cmd 点击或画框选择，然后拖动 X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd 点击或画框选择，然后拖动 X ---- · Y ----
 
 拖拽区域为其中的所有拖拽设定规则：锁定一个轴、把拖拽限制在边界内、吸附到网格——还能在应用运行时修改它们。
 
-[文档](https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/constraints)
+[文档](https://vue-dnd-kit.dev/zh/docs/guides/constraints)
 
 Live 切换规则，然后拖动一个图形 X ---- · Y ----
 
@@ -227,12 +227,12 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## 选择从哪里开始。
 
-[**01**<h3>**阅读指南**</h3>从安装到你的第一个可排序列表，只需五分钟。](https://zizigy.github.io/vue-dnd-kit/zh/docs/getting-started/introduction) [**02**<h3>**浏览示例**</h3>附带代码的在线演示，可以直接复制，或在 StackBlitz 中打开。](https://zizigy.github.io/vue-dnd-kit/zh/docs/examples)
+[**01**<h3>**阅读指南**</h3>从安装到你的第一个可排序列表，只需五分钟。](https://vue-dnd-kit.dev/zh/docs/getting-started/introduction) [**02**<h3>**浏览示例**</h3>附带代码的在线演示，可以直接复制，或在 StackBlitz 中打开。](https://vue-dnd-kit.dev/zh/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/zh#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"zh-CN","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/zh","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/zh#webpage","@type":"WebPage","description":"适用于 Vue 3 的可排序列表、看板、树和多项拖拽——开箱即带动画、键盘支持和无障碍。","url":"https://zizigy.github.io/vue-dnd-kit/zh","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/zh#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/zh"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/zh#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"zh-CN","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/zh","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/zh#webpage","@type":"WebPage","description":"适用于 Vue 3 的可排序列表、看板、树和多项拖拽——开箱即带动画、键盘支持和无障碍。","url":"https://vue-dnd-kit.dev/zh","isPartOf":{"@id":"https://vue-dnd-kit.dev/zh#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/zh"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

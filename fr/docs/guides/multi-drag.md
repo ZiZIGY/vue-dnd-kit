@@ -1,10 +1,10 @@
 ---
 title: "Multi-drag et sélection"
 description: "Sélectionnez plusieurs items par clics ou par un rectangle de sélection et faites-les glisser ensemble — en bloc, en laissant des trous, ou empilés dans l'overlay —, n'en acceptez qu'une partie au dépôt, et montrez-les dans votre propre overlay."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Sélectionnez quelques fichiers, puis faites glisser l'un d'eux : les autres suivent. Changez
 `multiple` pour voir ce qu'ils font en chemin, et la disposition pour voir l'overlay d'une
@@ -546,7 +546,7 @@ listes telles que les laisse le dépôt partiel.
 - Pendant que le dépôt attend, les listes continuent de montrer chaque post glissé là où il
 atterrirait : c'est la réponse qui décide. Pour une règle qui n'a pas besoin de question,
 `group.put` décide pendant le survol (voir les [types mélangés](#mixed-types) plus bas). Plus de
-détails dans les [décisions de dépôt](https://zizigy.github.io/docs/guides/drop-decisions).
+détails dans les [décisions de dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ### Une limite
 
@@ -602,8 +602,8 @@ makeSortableList(gallery, {
 ```
 
 Les simples cibles de dépôt acceptent aussi `acceptMode`. Voir les
-[listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists#limits) et le
-[glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+[listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits) et le
+[glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ## Un overlay personnalisé pour plusieurs items
 
@@ -669,7 +669,7 @@ makeDroppable(archive, {
 
 Pour disposer les vrais items à la place, rendez leurs clones avec `DragPreview`, comme le fait
 le [bureau](#moving-them-as-they-lie) ci-dessus ; le
-[guide de l'overlay](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) déploie une pile
+[guide de l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) déploie une pile
 de livres en éventail. Les clones sont pris à la saisie pour l'item saisi et les autres à
 côté de lui dans l'ordre du dépôt, autant que l'indique `overlayPreviews` ; pour tout autre item,
 `DragPreview` rend son slot par défaut. Au dépôt, chaque aperçu atterrit sur son propre item.
@@ -678,8 +678,8 @@ côté de lui dans l'ordre du dépôt, autant que l'indique `overlayPreviews` ;
 
 Dans un arbre, les nœuds sélectionnés se déplacent en un seul bloc, chacun avec son sous-arbre,
 dans l'ordre du document. Un nœud sélectionné à l'intérieur d'un autre nœud sélectionné voyage
-dans le sous-arbre de son parent. Voir les [arbres](https://zizigy.github.io/docs/guides/trees).
+dans le sous-arbre de son parent. Voir les [arbres](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

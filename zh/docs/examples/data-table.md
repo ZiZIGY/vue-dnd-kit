@@ -1,10 +1,10 @@
 ---
 title: "数据表格"
 description: "一个包含 2,000 个任务的 Nuxt UI 表格，虚拟化、可搜索，通过抓手拖动行来排序。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="通过抓手拖动一个任务；先搜索再拖动：隐藏的任务保持原位" name="ui-table" title="数据表格">
 
@@ -66,7 +66,7 @@ makeSortableItem(() => grip.value?.closest('tr') ?? null, {
 - `estimateSize` 是初始估计：虚拟化器会在每一行渲染时测量它。一次测量会移动它下面的行，`onChange` 调用列表的 `captureLayout()`，这样在拖拽期间库会为这次移动添加动画，而不是让它跳过去。
 - 表格就是滚动容器，手中的行留在它内部：靠近它的上边缘或下边缘时，拖拽会让它滚动，新的行在进入视口时渲染。
 - 每次移动后草稿都是一个新数组，所以表格不需要监听它的内部（`deep: false`）。
-- 滚动到离你拿着的行很远的地方，它就会离开渲染范围并被卸载。拖拽继续进行：浮层仍然显示它，它会落到草稿给它安排的位置。你自己的虚拟列表可以用 `rangeExtractor` 让它保持挂载（参见[虚拟列表](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual)）。表格把行布置在间隔行之间，在那里一个远离其他行渲染的行会把它们挤开，所以这个表格让它卸载。
+- 滚动到离你拿着的行很远的地方，它就会离开渲染范围并被卸载。拖拽继续进行：浮层仍然显示它，它会落到草稿给它安排的位置。你自己的虚拟列表可以用 `rangeExtractor` 让它保持挂载（参见[虚拟列表](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual)）。表格把行布置在间隔行之间，在那里一个远离其他行渲染的行会把它们挤开，所以这个表格让它卸载。
 
 ## 先搜索，再拖动
 
@@ -119,8 +119,8 @@ StackBlitz 按钮会在一个按 Nuxt UI 文档中 Vue 用法配置好的 Vite �
 
  移动它，:kbd{value="Space"} 放下它，:kbd{value="Escape"} 把它放回原处。行有 `label`，列表也有：屏幕阅读器听到的是“Fix the login form dropped at position 3 of 2000 in Tasks.”，而不是 key。
 
-延伸阅读：[虚拟列表](https://zizigy.github.io/docs/guides/virtual-lists) · [只显示部分项](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) · [样式：Tailwind 和 UI 库](https://zizigy.github.io/docs/guides/styling#tailwind-css) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[虚拟列表](https://vue-dnd-kit.dev/docs/guides/virtual-lists) · [只显示部分项](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) · [样式：Tailwind 和 UI 库](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

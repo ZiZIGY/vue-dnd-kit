@@ -1,10 +1,10 @@
 ---
 title: "페이지 빌더"
 description: "드래그 앤 드롭으로 조립하는 랜딩 페이지. 페이지 위에서 실제 모습으로 바뀌는 팔레트의 섹션, 컬럼 사이를 오가는 요소, 같은 데이터를 쓰는 레이어 트리, 그 자리에서 하는 편집, 기기 너비, 실행 취소."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="섹션이나 요소를 페이지로 드래그하세요. 텍스트를 더블클릭하면 편집합니다" name="page-builder" title="페이지 빌더">
 
@@ -246,11 +246,11 @@ useDnDMonitor({ onDragEnd: () => builder.commit() });
 미끄러지고, 툴바로 위아래로 옮긴 섹션도 마찬가지입니다. 추가된 섹션은 서서히 나타나고 삭제된 섹션은
 서서히 사라집니다.
 
-더 읽어 보기: [정렬 가능한 리스트](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists) · [트리](https://zizigy.github.io/docs/guides/trees) ·
-[오버레이](https://zizigy.github.io/docs/guides/overlay) · [애니메이션](https://zizigy.github.io/docs/guides/animations) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [정렬 가능한 리스트](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [트리](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[오버레이](https://vue-dnd-kit.dev/docs/guides/overlay) · [애니메이션](https://vue-dnd-kit.dev/docs/guides/animations) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

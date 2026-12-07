@@ -1,10 +1,10 @@
 ---
 title: "Arbres"
 description: "Plans, menus, organigrammes et backlogs avec makeSortableTree — rendus à plat avec des profondeurs, imbriqués en glissant de côté ou en survolant une ligne, avec des règles, des nœuds repliés, une ligne d'insertion et des listes dans le même groupe."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un arbre est une liste triable dont les lignes ont des profondeurs. Faites glisser une section à
 gauche ou à droite pour changer son niveau, ou maintenez-la au-dessus du milieu d'une autre
@@ -542,7 +542,7 @@ makeSortableTree(root, {
 });
 ```
 
-Voir les [listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists) pour les groupes, la copie
+Voir les [listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists) pour les groupes, la copie
 et `createItem`.
 
 ## Le dépôt
@@ -566,7 +566,7 @@ ancienne place. Au dépôt, la bibliothèque donne aux nœuds modifiés leurs no
 sur les chemins modifiés sont des copies, les sous-arbres intacts sont partagés, et vos nœuds
 restent tels quels. Pour un store ou des données immuables, passez un getter, appelez
 `e.preventDefault()` et enregistrez `e.result` (voir les
-[décisions de dépôt](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). Les
+[décisions de dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). Les
 copies sont faites avec `withChildren(node, children)`, par défaut `{ ...node }` avec les
 nouveaux enfants ; passez la vôtre pour des instances de classe.
 
@@ -658,11 +658,11 @@ laquelle il va.
 
 Les nœuds sélectionnés se déplacent ensemble en un seul bloc, chacun avec son sous-arbre, dans
 l'ordre du document. Un nœud sélectionné à l'intérieur d'un autre nœud sélectionné voyage dans
-le sous-arbre de son parent. Voir le [multi-drag](https://zizigy.github.io/docs/guides/multi-drag).
+le sous-arbre de son parent. Voir le [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-Toutes les options se trouvent dans l'[API de makeSortableTree](https://zizigy.github.io/docs/api/make-sortable-tree).
-Pour les arbres de milliers de lignes, voir les [listes virtuelles](https://zizigy.github.io/docs/guides/virtual-lists).
+Toutes les options se trouvent dans l'[API de makeSortableTree](https://vue-dnd-kit.dev/docs/api/make-sortable-tree).
+Pour les arbres de milliers de lignes, voir les [listes virtuelles](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

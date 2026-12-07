@@ -1,10 +1,10 @@
 ---
 title: "页面构建器"
 description: "一个用拖放组装的落地页——来自面板、在页面上方变成真实内容的区块，在列之间移动的元素，基于同一份数据的图层树，行内编辑，设备宽度切换和撤销。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="把一个区块或元素拖到页面上；双击文本即可编辑" name="page-builder" title="页面构建器">
 
@@ -182,8 +182,8 @@ useDnDMonitor({ onDragEnd: () => builder.commit() });
 
 撤销会放回一个快照。列表开启了 `animateChanges`，所以快照移动过的内容会滑到那里，工具栏上下移动的区块也是如此；添加的区块淡入，删除的区块淡出。
 
-延伸阅读：[可排序列表](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) · [共享项的列表](https://zizigy.github.io/docs/guides/shared-lists) · [树](https://zizigy.github.io/docs/guides/trees) · [浮层](https://zizigy.github.io/docs/guides/overlay) · [动画](https://zizigy.github.io/docs/guides/animations) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[可排序列表](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) · [共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [树](https://vue-dnd-kit.dev/docs/guides/trees) · [浮层](https://vue-dnd-kit.dev/docs/guides/overlay) · [动画](https://vue-dnd-kit.dev/docs/guides/animations) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

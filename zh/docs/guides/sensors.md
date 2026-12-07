@@ -1,10 +1,10 @@
 ---
 title: "传感器与程序化拖拽"
 description: "输入如何变成拖拽——指针和键盘传感器、激活约束、canDrag、自定义传感器，以及用 @vue-dnd-kit/actions 编写脚本驱动的拖拽。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 传感器把输入变成拖拽。它只告诉 provider“从这里拖拽这个项”，然后告诉它输入移动到了哪里，以及是放下了还是取消了。其余的都由 provider 完成，对每个传感器都一样：一次一个拖拽、拒绝禁用的项、激活约束、排序、自动滚动、播报、:kbd{value="Escape"} 以及整个放置过程。
 
@@ -70,7 +70,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/sensors"
 
 </kbd>
 
- 取消任何拖拽。它的按键可以用 `keyboard.keys` 重新绑定（见[无障碍](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)）。
+ 取消任何拖拽。它的按键可以用 `keyboard.keys` 重新绑定（见[无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)）。
 
 ## 激活约束
 
@@ -874,7 +874,7 @@ const cancel = () => drag?.cancel();
 </tbody>
 </table>
 
-已不再适用的调用——结束之后的移动、第二次 `drop()`——会被忽略。完整类型：[传感器](https://zizigy.github.io/docs/api/sensors)。
+已不再适用的调用——结束之后的移动、第二次 `drop()`——会被忽略。完整类型：[传感器](https://vue-dnd-kit.dev/docs/api/sensors)。
 
 <tip>
 
@@ -915,7 +915,7 @@ await moveItem('card-1', { list: 'done', index: 2 }); // to a place in another l
 - 它以键盘拖拽的方式运行，所以会被播报，焦点也保持在项上。
 - 仅限列表：树中的位置还有深度。
 
-带移动按钮的行见[无障碍](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging)。
+带移动按钮的行见[无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging)。
 
 ### startDrag：脚本化的拖拽
 
@@ -986,4 +986,4 @@ export const tourSensor = defineSensor({
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "makeSortableTree"
 description: "コンテナーを、深さ付きのフラットな形で描画される並べ替え可能なツリーにします。横方向へのドラッグやノードへのホバーでネストします。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-sortable-tree"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-sortable-tree"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableTree">
 
@@ -17,7 +17,7 @@ const root = useTemplateRef<HTMLElement>('root');
 const { items } = makeSortableTree(root, { items: files, indentation: 20, collapsed });
 ```
 
-各行は `id: () => node.key` を指定して [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) を呼び出します。[ツリー](https://zizigy.github.io/docs/guides/trees)を参照してください。
+各行は `id: () => node.key` を指定して [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) を呼び出します。[ツリー](https://vue-dnd-kit.dev/docs/guides/trees)を参照してください。
 
 <example height="26rem" hint="オプションを切り替えてから、行を横にドラッグしてみましょう" name="api-tree-options">
 
@@ -73,4 +73,4 @@ const { items } = makeSortableTree(root, { items: files, indentation: 20, collap
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

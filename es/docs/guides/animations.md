@@ -1,10 +1,10 @@
 ---
 title: "Animaciones"
 description: "Los ítems se deslizan mientras ordenas, el drop aterriza en su hueco y los cambios de datos también pueden animarse. Ajusta cada uno, anima el overlay, el hueco y las listas con CSS, o usa motion o GSAP."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Tres cosas se animan solas: los ítems que se deslizan mientras ordenas, el overlay que aterriza
 al soltar y, si lo activas, los cambios de tus datos que no hizo ningún arrastre. Cada una acepta
@@ -114,7 +114,7 @@ una función que hace la animación tú mismo:
 Los `animation` y `animateChanges` propios de una lista o un árbol ganan a los del provider; para
 `dropAnimation`, consulta [por ítem y por destino](#per-item-and-per-target). El resto del
 movimiento es tuyo: el overlay, el hueco y las listas son elementos con
-[atributos data y refs](https://zizigy.github.io/docs/guides/styling), y el CSS o una biblioteca de animación los mueve.
+[atributos data y refs](https://vue-dnd-kit.dev/docs/guides/styling), y el CSS o una biblioteca de animación los mueve.
 
 ## Ordenación
 
@@ -203,7 +203,7 @@ soltó en una carpeta o una zona de papelera), `to` es `null`. La animación por
 entonces el overlay, encogiéndolo dentro de la zona donde se soltó (`into`), o en su sitio.
 - En un multi-drag, los clones de los demás ítems aterrizan solos en sus propios huecos, con el
 timing por defecto cuando `dropAnimation` es una función. En una zona, entran uno tras otro, y
-la caja después de ellos (consulta [los archivos y las carpetas](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder)).
+la caja después de ellos (consulta [los archivos y las carpetas](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder)).
 - `dropAnimation` se lee en cada drop: una ref la cambia para el siguiente, como en la mano, y
 también una prop del provider ligada a una ref.
 - Desplazarte mientras aterriza no lo desvía. La caja es `position: fixed`, así que sigue a aquello
@@ -217,7 +217,7 @@ sitio: la papelera de abajo cierra entonces su tapa.
 
 El overlay también toma el tamaño del hueco donde aterrizará mientras arrastras
 (`overlayFit: 'slot'`, el valor por defecto), así que un drop rara vez necesita cambiar de tamaño.
-Consulta [el overlay](https://zizigy.github.io/docs/guides/overlay#size-overlayfit).
+Consulta [el overlay](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit).
 
 ### Por ítem y por destino
 
@@ -481,11 +481,11 @@ los que todavía aterrizan. Tailwind también lo admite (`starting:` escribe `@s
 al levantar su «antes». Cuando la caja pasa a `dropping`, la transición vuelve atrás, y el drop
 espera a que termine.
 - El propio contenido se anima igual, en su propio componente: la tarjeta en la mano y las
-columnas del [tablero](https://zizigy.github.io/docs/examples/board) se inclinan al agarrarlas
+columnas del [tablero](https://vue-dnd-kit.dev/docs/examples/board) se inclinan al agarrarlas
 (`[data-dnd-overlay='dragging'] .column` con `@starting-style`). Los keyframes también
 funcionan: se reproducen desde el inicio del estado.
 - Un **componente de overlay** recibe `status` como prop: sus transiciones pueden seguirlo. La
-nota de la [demo del slot del provider](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot) se
+nota de la [demo del slot del provider](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot) se
 endereza con `transition: rotate 0.25s` cuando `status` pasa a `'dropping'`.
 - Deja en paz la propia caja (`[data-dnd-overlay]`): una transición en ella se quedaría detrás del
 puntero, y la biblioteca escribe su `transform` y su tamaño.
@@ -698,7 +698,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-Los tipos completos de las opciones están en [Animaciones](https://zizigy.github.io/docs/api/animations).
+Los tipos completos de las opciones están en [Animaciones](https://vue-dnd-kit.dev/docs/api/animations).
 
 ## Movimiento reducido
 
@@ -716,8 +716,8 @@ fuera los cambios de color: indican adónde va un drop.
 Cuando otra cosa mueve filas durante un arrastre — un virtualizador que vuelve a medir, una imagen
 que carga —, llama al `captureLayout()` de la lista justo antes de que se renderice el cambio.
 Mide las filas donde están y las anima hasta sus nuevos sitios tras el siguiente render. Fuera de
-un arrastre no hace nada. Consulta [Listas virtuales](https://zizigy.github.io/docs/guides/virtual-lists).
+un arrastre no hace nada. Consulta [Listas virtuales](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

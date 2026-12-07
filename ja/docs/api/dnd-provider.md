@@ -1,10 +1,10 @@
 ---
 title: "DnDProvider"
 description: "ドラッグを管理するコンポーネント。その内側に描画されるすべてのものについて、入力、オーバーレイ、選択、自動スクロール、ライブリージョンを担います。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/dnd-provider"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/dnd-provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="DnDProvider">
 
@@ -27,7 +27,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </template>
 ```
 
-すべてのコンポーザブルは、プロバイダーの**内側**に描画されるコンポーネントで実行する必要があります。目指すのはアプリ全体で 1 つのプロバイダーです：ページの各部分は [`makeDragArea`](https://zizigy.github.io/docs/api/make-drag-area) で独自のルールを持てます。[プロバイダーのガイド](https://zizigy.github.io/docs/guides/provider)を参照してください。
+すべてのコンポーザブルは、プロバイダーの**内側**に描画されるコンポーネントで実行する必要があります。目指すのはアプリ全体で 1 つのプロバイダーです：ページの各部分は [`makeDragArea`](https://vue-dnd-kit.dev/docs/api/make-drag-area) で独自のルールを持てます。[プロバイダーのガイド](https://vue-dnd-kit.dev/docs/guides/provider)を参照してください。
 
 ほとんどの props は、プロバイダーが必要とした時点で読まれます。1 つを変更すると、次のドラッグからそれが使われます。
 
@@ -39,7 +39,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 ### オーバーレイの描画先
 
-`overlayTo` はオーバーレイを `body` の外へ移します：ページのほかのすべてより上にある、モーダルの `<dialog>` の中などです。スイッチをオフにすると、ドラッグした行がダイアログの下に消えます。それが必要になる場面は[オーバーレイのガイド](https://zizigy.github.io/docs/guides/overlay#where-it-renders-overlayto)で説明しています。
+`overlayTo` はオーバーレイを `body` の外へ移します：ページのほかのすべてより上にある、モーダルの `<dialog>` の中などです。スイッチをオフにすると、ドラッグした行がダイアログの下に消えます。それが必要になる場面は[オーバーレイのガイド](https://vue-dnd-kit.dev/docs/guides/overlay#where-it-renders-overlayto)で説明しています。
 
 <example height="22rem" hint="ダイアログを開いて列をドラッグし、スイッチをオフにしてもう一度ドラッグしてみましょう" name="overlay-dialog">
 
@@ -223,11 +223,11 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-同じイベントに `onBeforeDrop` を加えたものが、[`useDnDMonitor`](https://zizigy.github.io/docs/api/use-dnd) を使えばプロバイダーの下のどこでも利用できます。ペイロードは[イベントのページ](https://zizigy.github.io/docs/api/events)にあります。
+同じイベントに `onBeforeDrop` を加えたものが、[`useDnDMonitor`](https://vue-dnd-kit.dev/docs/api/use-dnd) を使えばプロバイダーの下のどこでも利用できます。ペイロードは[イベントのページ](https://vue-dnd-kit.dev/docs/api/events)にあります。
 
 ## `#overlay` スロット
 
-独自のオーバーレイコンポーネントを持たないすべてのドラッグについて、ポインターに追従するものを描画します（[オーバーレイのガイド](https://zizigy.github.io/docs/guides/overlay)を参照）。何も描画しない場合はクローンにフォールバックします。
+独自のオーバーレイコンポーネントを持たないすべてのドラッグについて、ポインターに追従するものを描画します（[オーバーレイのガイド](https://vue-dnd-kit.dev/docs/guides/overlay)を参照）。何も描画しない場合はクローンにフォールバックします。
 
 <api-table name="OverlaySlotProps">
 
@@ -287,4 +287,4 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

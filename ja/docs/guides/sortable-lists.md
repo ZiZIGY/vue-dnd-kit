@@ -1,10 +1,10 @@
 ---
 title: "並べ替え可能なリスト"
 description: "ドラッグ中に並べ替わるリスト、タブバー、グリッド——makeSortableList がドラフトを描画し、makeSortableItem が行を作り、ドロップで新しい順序が ref に書き込まれます。ハンドル、挿入ライン、入れ替えも。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="グリップでレイヤーをドラッグしてみましょう。パネルはすぐに、アートボードはドロップ時に動きます" name="layers-panel">
 
@@ -72,7 +72,7 @@ makeSortableList(list, {
 
 <tip>
 
-ストア、サーバーの状態、イミュータブルなデータを使う場合は、ref の代わりにゲッターか `computed` を渡します。ライブラリは読み取り専用のソースには書き込みません。`e.preventDefault()` を呼び、`e.result` を自分で適用してください。[制御されたリスト](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)を参照。
+ストア、サーバーの状態、イミュータブルなデータを使う場合は、ref の代わりにゲッターか `computed` を渡します。ライブラリは読み取り専用のソースには書き込みません。`e.preventDefault()` を呼び、`e.result` を自分で適用してください。[制御されたリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)を参照。
 
 </tip>
 
@@ -200,7 +200,7 @@ const { items } = makeSortableList(strip, {
 });
 ```
 
-タブの閉じるボタンはドラッグ可能なタブの中でも動作し、ドラッグを終えるクリックがタブを選択することはありません。ドラッグ中、行は自動でスライドします。`animateChanges` はドラッグ以外による変化、ここではボタンによる変化にも同じ動きを加えます（[アニメーション](https://zizigy.github.io/docs/guides/animations)を参照）。
+タブの閉じるボタンはドラッグ可能なタブの中でも動作し、ドラッグを終えるクリックがタブを選択することはありません。ドラッグ中、行は自動でスライドします。`animateChanges` はドラッグ以外による変化、ここではボタンによる変化にも同じ動きを加えます（[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations)を参照）。
 
 グリッドは 2 次元で並べ替わり、タイルのサイズは自由です。
 
@@ -228,7 +228,7 @@ const { items } = makeSortableList(grid, { items: photos, strategy: 'grid' });
 makeSortableList(list, { items: layers, axis: 'y' });
 ```
 
-`axis: 'y'` はドラッグを縦軸に、`'x'` は横軸に固定します。上のレイヤーとタブで使っています。アイテム自身の `axis` はリストのものより優先されます。ドラッグをリストの中に収めるには、`restrictToParent` モディファイアも追加します。詳しくは[制約](https://zizigy.github.io/docs/guides/constraints)を参照してください。
+`axis: 'y'` はドラッグを縦軸に、`'x'` は横軸に固定します。上のレイヤーとタブで使っています。アイテム自身の `axis` はリストのものより優先されます。ドラッグをリストの中に収めるには、`restrictToParent` モディファイアも追加します。詳しくは[制約](https://vue-dnd-kit.dev/docs/guides/constraints)を参照してください。
 
 ## 枠のスタイル
 
@@ -327,7 +327,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 </tbody>
 </table>
 
-リストは自身の強調表示用に `isOver` と `isAccepting` を返し、さらに `activeKey` と `activeIndex`（ドラッグ中のアイテムと、このリストのドラフト内での位置）も返します。すべての状態とそのライブデモは[スタイリング](https://zizigy.github.io/docs/guides/styling)にあります。
+リストは自身の強調表示用に `isOver` と `isAccepting` を返し、さらに `activeKey` と `activeIndex`（ドラッグ中のアイテムと、このリストのドラフト内での位置）も返します。すべての状態とそのライブデモは[スタイリング](https://vue-dnd-kit.dev/docs/guides/styling)にあります。
 
 ## 機能をオフにする
 
@@ -602,7 +602,7 @@ const { items } = makeSortableList(list, {
 <li ref="el" :class="{ target: indicator?.side === 'swap' }">…</li>
 ```
 
-ドロップイベントは `mode: 'swap'` と、入れ替わった相手のアイテムである `partner`（その `key`、`item`、自身の `from` と `to`）を持ちます。同じグループの 2 つのリストは、どちらも `behavior: 'swap'` であれば、2 つの列のように互いの間で入れ替えができます。このときホバーされたアイテムはもう一方のリストへ移るので、出ること（`group.pull`）と入ること（`group.put`）が許可されている必要があります：[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists)を参照。マルチドラッグは入れ替えではなく並べ替えになります。
+ドロップイベントは `mode: 'swap'` と、入れ替わった相手のアイテムである `partner`（その `key`、`item`、自身の `from` と `to`）を持ちます。同じグループの 2 つのリストは、どちらも `behavior: 'swap'` であれば、2 つの列のように互いの間で入れ替えができます。このときホバーされたアイテムはもう一方のリストへ移るので、出ること（`group.pull`）と入ること（`group.put`）が許可されている必要があります：[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists)を参照。マルチドラッグは入れ替えではなく並べ替えになります。
 
 ## キーボード
 
@@ -624,14 +624,14 @@ const { items } = makeSortableList(list, {
 
 </kbd>
 
- を押すとドロップし、:kbd{value="Escape"} で元に戻します。このページのすべてのデモがこのように動作します。スクリーンリーダー向けのテキストは[アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)にあります。
+ を押すとドロップし、:kbd{value="Escape"} で元に戻します。このページのすべてのデモがこのように動作します。スクリーンリーダー向けのテキストは[アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)にあります。
 
 ## アニメーション
 
-ドラッグ中、行は新しい位置へスライドし、ドロップした行は自分の枠に着地します。行が入ったり出たりすると、リスト自体も新しいサイズへと大きくなったり小さくなったりします（`animateSize`）。これはデフォルトでオンで、コードは不要です。行を `<TransitionGroup>` で囲まないでください。移動が二重にアニメーションします。行の `transform` に CSS の `transition` を付けるのも避けてください。ドラッグ以外による変化（追加、削除、シャッフル）には、タブのようにリストの `animateChanges` オプションをオンにします。[アニメーション](https://zizigy.github.io/docs/guides/animations)を参照してください。
+ドラッグ中、行は新しい位置へスライドし、ドロップした行は自分の枠に着地します。行が入ったり出たりすると、リスト自体も新しいサイズへと大きくなったり小さくなったりします（`animateSize`）。これはデフォルトでオンで、コードは不要です。行を `<TransitionGroup>` で囲まないでください。移動が二重にアニメーションします。行の `transform` に CSS の `transition` を付けるのも避けてください。ドラッグ以外による変化（追加、削除、シャッフル）には、タブのようにリストの `animateChanges` オプションをオンにします。[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations)を参照してください。
 
-オプションの完全な一覧は [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) と [makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item) の API にあります。
+オプションの完全な一覧は [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) と [makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item) の API にあります。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

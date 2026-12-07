@@ -1,10 +1,10 @@
 ---
 title: "Оси, границы и сетки"
 description: "Фиксируйте драги по одной оси, удерживайте их внутри блока, привязывайте к сетке или к собственным направляющим — для одного элемента, списка или целой части страницы."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Драг можно удержать на одной оси, внутри блока, привязать к сетке или изменить собственным
 правилом. Правила — это **модификаторы**: они корректируют смещение драга на каждом кадре.
@@ -453,7 +453,7 @@ const modifiers = [magnet, restrictToParent];
 
 Модификаторы выполняются на каждом кадре: держите их быстрыми и без побочных эффектов.
 Направляющие выше рисуются по `delta` драга в `onDragMove` монитора — это смещение после всех
-модификаторов. Типы — в [модификаторах](https://zizigy.github.io/docs/api/modifiers).
+модификаторов. Типы — в [модификаторах](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## Порядок
 
@@ -639,7 +639,7 @@ const { isDragging } = makeDragArea(area, {
 Каждая опция принимает значение, ref или геттер, который читается в начале нажатия или драга.
 Область возвращает `isDragging` (идёт драг, начавшийся здесь, — это показывает подсвеченная
 рамка выше) и `isAutoScrolling` (автоскролл прокручивает её контейнер). Полный справочник:
-[makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+[makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### Как сочетаются области
 
@@ -655,7 +655,7 @@ const { isDragging } = makeDragArea(area, {
 Почему не второй `DnDProvider` вокруг доски? Провайдеры независимы: драг никогда не переходит
 из одного в другой, так что элементы доски никогда не смогли бы её покинуть. Вкладывайте
 провайдер только тогда, когда части страницы нужны собственные настройки на уровне провайдера
-и её элементы остаются внутри неё. См. [Провайдер](https://zizigy.github.io/docs/guides/provider).
+и её элементы остаются внутри неё. См. [Провайдер](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -679,8 +679,8 @@ useDnDMonitor({
 });
 ```
 
-Подробнее о свободном перетаскивании и целях — в [Drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop).
+Подробнее о свободном перетаскивании и целях — в [Drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

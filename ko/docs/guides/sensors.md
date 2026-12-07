@@ -1,10 +1,10 @@
 ---
 title: "센서와 프로그래밍 방식 드래그"
 description: "입력이 드래그가 되는 방식. 포인터 센서와 키보드 센서, 활성화 조건, canDrag, 직접 만든 센서, 그리고 @vue-dnd-kit/actions로 작성하는 드래그."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 센서는 입력을 드래그로 바꿉니다. 센서가 프로바이더에 알리는 것은 "이 항목을 여기서부터 드래그"라는
 요청, 그다음 입력이 어디로 움직였는지, 그리고 드롭했는지 취소했는지뿐입니다. 나머지는 프로바이더가
@@ -85,7 +85,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/sensors"
 </kbd>
 
 로 모든 드래그를 취소하는 역할도 합니다. 키는 `keyboard.keys`로 다시 지정합니다
-([접근성](https://zizigy.github.io/docs/guides/accessibility#the-keyboard) 참고).
+([접근성](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard) 참고).
 
 ## 활성화 조건
 
@@ -916,7 +916,7 @@ const cancel = () => drag?.cancel();
 </table>
 
 더 이상 의미가 없는 호출(끝난 뒤의 이동, 두 번째 `drop()`)은 무시됩니다. 전체 타입은
-[센서](https://zizigy.github.io/docs/api/sensors)에 있습니다.
+[센서](https://vue-dnd-kit.dev/docs/api/sensors)에 있습니다.
 
 <tip>
 
@@ -965,7 +965,7 @@ await moveItem('card-1', { list: 'done', index: 2 }); // to a place in another l
 - 키보드 드래그로 실행되므로 안내되고 포커스는 항목에 머뭅니다.
 - 리스트 전용입니다. 트리의 위치에는 깊이도 있기 때문입니다.
 
-이동 버튼이 있는 행은 [접근성](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging)을 참고하세요.
+이동 버튼이 있는 행은 [접근성](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging)을 참고하세요.
 
 ### startDrag: 스크립트로 작성하는 드래그
 
@@ -1052,4 +1052,4 @@ export const tourSensor = defineSensor({
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "树"
 description: "用 makeSortableTree 实现大纲、菜单、组织架构图和待办列表——以带深度的扁平形式渲染，通过横向拖动或悬停在某行上来嵌套，支持规则、折叠节点、插入线，以及同一分组中的列表。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 树就是行带有深度的可排序列表。把一个章节向左或向右拖动可以改变它的层级，停在另一个章节的中间则会把它放进去。编号随拖拽更新。
 
@@ -502,7 +502,7 @@ makeSortableTree(root, {
 });
 ```
 
-分组、复制和 `createItem` 见[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists)。
+分组、复制和 `createItem` 见[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists)。
 
 ## 放置
 
@@ -519,7 +519,7 @@ makeSortableTree(root, {
 
 `to.index` 是在新的兄弟节点中的位置，在节点离开旧位置之后计算。放置时，库给发生变化的节点设置新的子节点（`setChildren`），并把新的根数组写入你的 ref。
 
-`e.result.get(treeId)` 是以新根数组表示的新树：变化路径上的节点是副本，未改动的子树是共享的，你的节点保持原样。对于 store 或不可变数据，传入 getter，调用 `e.preventDefault()` 并保存 `e.result`（见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)）。副本由 `withChildren(node, children)` 创建，默认是带有新子节点的 `{ ...node }`；对于类实例，传入你自己的函数。
+`e.result.get(treeId)` 是以新根数组表示的新树：变化路径上的节点是副本，未改动的子树是共享的，你的节点保持原样。对于 store 或不可变数据，传入 getter，调用 `e.preventDefault()` 并保存 `e.result`（见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)）。副本由 `withChildren(node, children)` 创建，默认是带有新子节点的 `{ ...node }`；对于类实例，传入你自己的函数。
 
 ## 键盘与多项拖拽
 
@@ -605,10 +605,10 @@ makeSortableTree(root, {
 
 在指示器模式下，方向键改为移动插入线。从树旁边的列表或模板出发，朝树方向按方向键会把项接收进来，与它将要放在其前面的那一行平齐。
 
-选中的节点作为一个整体一起移动，每个都带着自己的子树，按文档顺序排列。位于另一个选中节点之内的选中节点，会随父节点的子树一起移动。见[多项拖拽](https://zizigy.github.io/docs/guides/multi-drag)。
+选中的节点作为一个整体一起移动，每个都带着自己的子树，按文档顺序排列。位于另一个选中节点之内的选中节点，会随父节点的子树一起移动。见[多项拖拽](https://vue-dnd-kit.dev/docs/guides/multi-drag)。
 
-所有选项见 [makeSortableTree API](https://zizigy.github.io/docs/api/make-sortable-tree)。对于有成千上万行的树，见[虚拟列表](https://zizigy.github.io/docs/guides/virtual-lists)。
+所有选项见 [makeSortableTree API](https://vue-dnd-kit.dev/docs/api/make-sortable-tree)。对于有成千上万行的树，见[虚拟列表](https://vue-dnd-kit.dev/docs/guides/virtual-lists)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

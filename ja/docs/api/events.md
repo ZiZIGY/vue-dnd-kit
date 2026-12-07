@@ -1,12 +1,12 @@
 ---
 title: "イベント"
 description: "ドラッグイベントが持つもの（アクティブなドラッグ、ターゲット、ポインター、アイテムの位置）と、onBeforeDrop が返せるもの。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/events"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/events"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
-モニター（`useDnDMonitor`）、プロバイダーのイベント、ドロップゾーンのフックは `DnDEvent` を受け取り、`onDragEnd` は `DnDEndEvent` を受け取ります。並べ替え可能なリストとツリーは、独自のドロップイベント（[`SortableDropEvent`](https://zizigy.github.io/docs/api/make-sortable-list#the-drop-event)、[`SortableTreeDropEvent`](https://zizigy.github.io/docs/api/make-sortable-tree#the-drop-event)）を自身の `onBeforeDrop` と `onDrop` に渡します。
+モニター（`useDnDMonitor`）、プロバイダーのイベント、ドロップゾーンのフックは `DnDEvent` を受け取り、`onDragEnd` は `DnDEndEvent` を受け取ります。並べ替え可能なリストとツリーは、独自のドロップイベント（[`SortableDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-list#the-drop-event)、[`SortableTreeDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-tree#the-drop-event)）を自身の `onBeforeDrop` と `onDrop` に渡します。
 
 <example height="31rem" hint="タスクをドラッグしてから、イベントを選んで中身を読んでみましょう" name="api-events">
 
@@ -38,7 +38,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/events"
 
 </api-table>
 
-[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)を参照してください。
+[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)を参照してください。
 
 ## アクティブなドラッグ
 
@@ -78,4 +78,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/events"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

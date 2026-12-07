@@ -1,10 +1,10 @@
 ---
 title: "Examples"
 description: "Live demos with their code — every file you see runs on the page. Copy them, or open them in StackBlitz."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Each example is a small Vue app: an `index.vue` with its `DnDProvider`, and the components it
 needs. The code tabs under a demo are the very files that run it.
@@ -84,4 +84,4 @@ as their content.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

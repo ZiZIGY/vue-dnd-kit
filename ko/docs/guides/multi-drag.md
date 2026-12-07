@@ -1,10 +1,10 @@
 ---
 title: "멀티 드래그와 선택"
 description: "클릭이나 선택 사각형으로 여러 항목을 선택해 함께 드래그합니다. 한 블록으로, 빈자리를 남기며, 또는 오버레이에 쌓아서 옮기고, 드롭할 때 일부만 받고, 직접 만든 오버레이로 보여 줍니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 파일 몇 개를 선택한 뒤 그중 하나를 드래그해 보세요. 나머지도 함께 옵니다. `multiple`을 바꾸면
 나머지 항목이 이동 중에 어떻게 움직이는지, 레이아웃을 바꾸면 그리드의 오버레이를 볼 수 있습니다.
@@ -234,7 +234,7 @@ const { isSelecting, style } = makeSelectionArea(desktop);
 
 `strategy`, `modifier`, `disabled`는 값, ref, getter를 받으며, 누르기가 사각형을 시작할 때 읽습니다.
 영역 안에 영역이 있으면 가장 안쪽 영역이 누르기를 받습니다.
-[makeSelectionArea API](https://zizigy.github.io/docs/api/make-selection-area) 페이지에서 이 옵션들을 실시간으로 바꿔 볼 수
+[makeSelectionArea API](https://vue-dnd-kit.dev/docs/api/make-selection-area) 페이지에서 이 옵션들을 실시간으로 바꿔 볼 수
 있습니다.
 
 ### 놓인 모양 그대로 옮기기
@@ -488,7 +488,7 @@ const { items } = makeSortableList(list, {
 리스트가 들어 있습니다.
 - 드롭이 기다리는 동안 리스트는 드래그 중인 모든 게시물을 안착할 자리에 계속 보여 줍니다. 결정은 답이
 합니다. 물어볼 필요가 없는 규칙이라면 `group.put`이 위에 있는 동안 결정합니다(아래
-[섞인 타입](#mixed-types) 참고). 자세한 내용은 [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)에
+[섞인 타입](#mixed-types) 참고). 자세한 내용은 [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)에
 있습니다.
 
 ### 한도
@@ -544,8 +544,8 @@ makeSortableList(gallery, {
 ```
 
 일반 드롭 대상도 `acceptMode`를 받습니다.
-[항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists#limits)와
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)을 참고하세요.
+[항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits)와
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)을 참고하세요.
 
 ## 여러 항목을 위한 커스텀 오버레이
 
@@ -610,7 +610,7 @@ makeDroppable(archive, {
 ```
 
 실제 항목을 배치하려면 위의 [바탕화면](#moving-them-as-they-lie)처럼 `DragPreview`로 클론을
-렌더링하세요. [오버레이 가이드](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout)에서는 책
+렌더링하세요. [오버레이 가이드](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout)에서는 책
 더미를 부채꼴로 펼칩니다. 클론은 집을 때 집은 항목과, 드롭 순서상 그 옆의 다른 항목들에 대해
 `overlayPreviews`만큼 만들어집니다. 그 밖의 항목에는 `DragPreview`가 기본 슬롯을 렌더링합니다.
 드롭할 때 각 미리보기는 자기 항목 위에 안착합니다.
@@ -618,9 +618,9 @@ makeDroppable(archive, {
 ## 트리
 
 트리에서는 선택된 노드가 문서 순서대로, 각자의 하위 트리와 함께 한 블록으로 움직입니다. 다른
-선택된 노드 안에 있는 선택된 노드는 부모의 하위 트리에 실려 함께 갑니다. [트리](https://zizigy.github.io/docs/guides/trees)를
+선택된 노드 안에 있는 선택된 노드는 부모의 하위 트리에 실려 함께 갑니다. [트리](https://vue-dnd-kit.dev/docs/guides/trees)를
 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

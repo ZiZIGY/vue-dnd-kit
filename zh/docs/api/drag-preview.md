@@ -1,10 +1,10 @@
 ---
 title: "DragPreview 与浮层 props"
 description: "被拖拽项的克隆，用于自行布局多个项的自定义浮层——以及浮层组件收到的 props。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/drag-preview"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/drag-preview"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="29rem" hint="选中几个图块，拖动其中一个。Alt 复制" name="api-drag-preview">
 
@@ -34,7 +34,7 @@ defineProps<{ items: DragItem[] }>();
 </template>
 ```
 
-克隆在拿起时生成：抓起的项，以及按放置顺序与它相邻的其他项，数量为 provider 的 `overlayPreviews`（默认 5 个）。对于其他任何项，`DragPreview` 渲染它的默认插槽，或者什么都不渲染。放置时，每个预览飞向它自己对应的项；放置进某个区域（文件夹、回收站）时，预览依次进入该区域。参见[浮层指南](https://zizigy.github.io/docs/guides/overlay)。
+克隆在拿起时生成：抓起的项，以及按放置顺序与它相邻的其他项，数量为 provider 的 `overlayPreviews`（默认 5 个）。对于其他任何项，`DragPreview` 渲染它的默认插槽，或者什么都不渲染。放置时，每个预览飞向它自己对应的项；放置进某个区域（文件夹、回收站）时，预览依次进入该区域。参见[浮层指南](https://vue-dnd-kit.dev/docs/guides/overlay)。
 
 <api-table name="DragPreviewProps">
 
@@ -66,4 +66,4 @@ defineProps<{ items: DragItem[] }>();
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

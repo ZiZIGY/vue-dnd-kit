@@ -1,10 +1,10 @@
 ---
 title: "Design canvas"
 description: "A Figma-like editor — frames and layers on a zoomable canvas, smart guides, a rubber band, Alt to duplicate, and a layers panel that is the design's tree."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="Drag a layer into the other frame; draw a box, Shift-click, hold Alt to drop copies" name="design-canvas" title="Design canvas">
 
@@ -226,12 +226,12 @@ a drag, the arrows nudge the selection by a pixel. A tool picks up the same way,
 jump between the canvas and the frames (`keyboardMode: 'droppables'`). The other shortcuts are listed
 in the Design panel when nothing is selected.
 
-Read more: [Drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Your own modifier](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Rules for a part of the page](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Rubber-band selection](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Trees](https://zizigy.github.io/docs/guides/trees)
+Read more: [Drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Your own modifier](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Rules for a part of the page](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Rubber-band selection](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Trees](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

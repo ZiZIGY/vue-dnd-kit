@@ -1,10 +1,10 @@
 ---
 title: "修饰器与碰撞检测"
 description: "改变被拖拽项去向的函数，以及选出它下方目标的函数。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/api/modifiers"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/api/modifiers"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="35rem" hint="切换修饰器，然后拖动绿色的方块" name="api-modifiers">
 
@@ -21,7 +21,7 @@ makeSortableList(list, { items, modifiers: [restrictToParent] });
 makeDragArea(board, { modifiers: [snapToGrid({ x: 24, y: 24, smooth: true })] });
 ```
 
-修饰器接收拖拽的偏移量，并返回一个新的偏移量。它们按顺序运行：provider 的 `modifiers`、拖拽区域的、可拖拽元素自己的（或其列表的），然后是区域的边界（`restrictToArea`），最后是 `axis` 锁定。参见[轴、边界与网格](https://zizigy.github.io/docs/guides/constraints)。
+修饰器接收拖拽的偏移量，并返回一个新的偏移量。它们按顺序运行：provider 的 `modifiers`、拖拽区域的、可拖拽元素自己的（或其列表的），然后是区域的边界（`restrictToArea`），最后是 `axis` 锁定。参见[轴、边界与网格](https://vue-dnd-kit.dev/docs/guides/constraints)。
 
 <api-signature names="restrictToVerticalAxis, restrictToHorizontalAxis, restrictToWindowEdges, restrictToParent, restrictToElement, restrictToFirstScrollableAncestor, snapToGrid, snapCenterToCursor">
 
@@ -85,4 +85,4 @@ provider 的 `collision` 负责选出目标；最佳候选排在最前。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Sortable lists"
 description: "Lists, tab strips and grids that reorder while you drag — makeSortableList renders a draft, makeSortableItem makes the rows, and the drop writes the new order into your ref. Handles, a drop line, swaps."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="Drag a layer by its grip: the panel moves now, the artboard on drop" name="layers-panel">
 
@@ -81,7 +81,7 @@ makeSortableList(list, {
 
 A store, server state or immutable data? Pass a getter or a `computed` instead of a ref.
 The library won't write a read-only source: call `e.preventDefault()` and apply `e.result`
-yourself. See [controlled lists](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+yourself. See [controlled lists](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 </tip>
 
@@ -221,7 +221,7 @@ const { items } = makeSortableList(strip, {
 
 The tab's close button keeps working inside the draggable tab, and a click that ends a
 drag doesn't select a tab. Rows slide on their own while you drag; `animateChanges` adds the same
-for changes no drag made, here the buttons (see [animations](https://zizigy.github.io/docs/guides/animations)).
+for changes no drag made, here the buttons (see [animations](https://vue-dnd-kit.dev/docs/guides/animations)).
 
 A grid sorts in two dimensions, with tiles of any size:
 
@@ -253,7 +253,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 `axis: 'y'` keeps the drag on the vertical axis, `'x'` on the horizontal one: the layers
 and the tabs above use it. An item's own `axis` wins over its list's. To also keep the
 drag inside the list, add the `restrictToParent` modifier. More in
-[constraints](https://zizigy.github.io/docs/guides/constraints).
+[constraints](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ## Style the slot
 
@@ -356,7 +356,7 @@ rule of yours wins:
 
 The list returns `isOver` and `isAccepting` for its own highlight, and `activeKey` and
 `activeIndex`, the dragged item and its place in this list's draft. Every state, with
-live demos, is in [styling](https://zizigy.github.io/docs/guides/styling).
+live demos, is in [styling](https://vue-dnd-kit.dev/docs/guides/styling).
 
 ## Turning things off
 
@@ -658,7 +658,7 @@ The drop event has `mode: 'swap'` and `partner`, the item it traded with: its `k
 `item`, and its own `from` and `to`. Two lists of one group swap between them when both
 have `behavior: 'swap'`, as the two columns do. The hovered item then moves into the
 other list, so it must be allowed out (`group.pull`) and in (`group.put`): see
-[lists that share items](https://zizigy.github.io/docs/guides/shared-lists). A multi-drag sorts instead of
+[lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists). A multi-drag sorts instead of
 swapping.
 
 ## Keyboard
@@ -700,7 +700,7 @@ else onto a drop target there, a trash zone. Press
 
  to put it
 back. Every demo on this page works that way. The screen reader texts are in
-[accessibility](https://zizigy.github.io/docs/guides/accessibility).
+[accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Animations
 
@@ -709,11 +709,11 @@ list itself grows or shrinks to its new size as rows come in and leave (`animate
 is on by default and needs no code. Don't wrap rows in `<TransitionGroup>`: moves would
 animate twice. Don't put a CSS `transition` on the rows' `transform` either. For changes
 no drag made (adding, removing, shuffling), turn on the list's `animateChanges` option, as the
-tabs do. See [animations](https://zizigy.github.io/docs/guides/animations).
+tabs do. See [animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
-The full option list is in the [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) and
-[makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item) API.
+The full option list is in the [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) and
+[makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item) API.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

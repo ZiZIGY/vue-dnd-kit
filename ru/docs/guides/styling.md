@@ -1,10 +1,10 @@
 ---
 title: "Стилизация"
 description: "Каждое состояние драга, со стилями — data-атрибуты для чистого CSS, ref для классов, цели, которые говорят «да» или «нет», оверлей и страница во время драга, стили по умолчанию, Tailwind и UI-киты."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Библиотека почти ничего не стилизует. Каждое состояние драга доходит до вас двумя путями: как
 атрибут `data-dnd-*` — для чистого CSS, и как ref, который возвращает композабл, — для классов
@@ -463,7 +463,7 @@ const { items, isOver, isAccepting } = makeSortableList(el, { items, group });
 возможен бросок.
 - `isOver`: драг над этой целью, принимает она его или нет. `isOver && !isAccepting` — отказ:
 покажите его.
-- `indicator`: где проходит линия броска в [режиме индикатора](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line).
+- `indicator`: где проходит линия броска в [режиме индикатора](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line).
 - `activation.progress`: от 0 до 1, пока идёт долгое нажатие касанием или `delay`. Заполняйте
 по нему кольцо.
 
@@ -513,7 +513,7 @@ const state = computed(() => {
 ```
 
 Вне оверлея то же самое говорит `useDnD().over.value?.accepted`. Подробнее о компонентах
-оверлея — в [оверлее](https://zizigy.github.io/docs/guides/overlay).
+оверлея — в [оверлее](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Оверлей и страница
 
@@ -553,10 +553,10 @@ html[data-dnd-dragging='keyboard'] .bar .keyboard { display: inline; }
 - Стилизуйте то, что **внутри** блока. Сам блок библиотека двигает через `transform` и задаёт
 ему размер через `width` и `height`. Его элемент содержимого, `[data-dnd-overlay-content]`,
 заполняет блок и принадлежит вам: поднимайте и наклоняйте там весь оверлей (см.
-[анимации](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)).
+[анимации](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)).
 - У корня копии инлайн `transform: none`: поворачивайте или увеличивайте его через `rotate` и
 `scale`. На нём работают и переходы, и ключевые кадры: см.
-[анимации](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+[анимации](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 - Копия показывает элемент как есть и не угадывает фон. Строке, которую рисует список (`<li>` в
 белом `<ul>`, строка таблицы), он нужен: `[data-dnd-overlay] .row { background: Canvas; }`.
 - Копия лежит в `<div>`, который несёт кастомные свойства, унаследованные элементом (цвета
@@ -777,4 +777,4 @@ UI-киты тоже живут в слоях, и их слои идут поз�
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

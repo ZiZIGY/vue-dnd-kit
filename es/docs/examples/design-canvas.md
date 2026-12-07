@@ -1,10 +1,10 @@
 ---
 title: "Lienzo de diseño"
 description: "Un editor al estilo de Figma — frames y capas en un lienzo con zoom, guías inteligentes, un rectángulo de selección, Alt para duplicar, y un panel de capas que es el árbol del diseño."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/examples/design-canvas"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/examples/design-canvas"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="43rem" hint="Arrastra una capa al otro frame; dibuja un rectángulo, Mayús-clic, mantén Alt para soltar copias" name="design-canvas" title="Lienzo de diseño">
 
@@ -229,12 +229,12 @@ Sin arrastre, las flechas mueven la selección un píxel. Una herramienta se aga
 flechas saltan entre el lienzo y los frames (`keyboardMode: 'droppables'`). Los demás atajos aparecen
 en el panel Design cuando no hay nada seleccionado.
 
-Más información: [Arrastrar y soltar](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Un modificador propio](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Reglas para una parte de la página](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Rectángulo de selección](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Árboles](https://zizigy.github.io/docs/guides/trees)
+Más información: [Arrastrar y soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Un modificador propio](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Reglas para una parte de la página](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Rectángulo de selección](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Árboles](https://vue-dnd-kit.dev/docs/guides/trees)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

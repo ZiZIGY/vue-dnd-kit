@@ -1,10 +1,10 @@
 ---
 title: "L'overlay"
 description: "Ce qui suit le pointeur pendant le glissement — le clone par défaut et comment le styliser, des composants d'overlay qui changent pendant le glissement, plusieurs items à la fois, sa taille et l'endroit où il est rendu."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Pendant le glissement, une boîte suit le pointeur : l'**overlay**. L'élément glissé lui-même
 reste là où il était, comme l'emplacement où il va atterrir. Au dépôt, l'overlay vole jusqu'à
@@ -129,7 +129,7 @@ La boîte se déplace avec `transform` et reçoit sa taille en `width` et `heigh
 qu'elle contient, pas la boîte. Le clone la remplit, avec `width: 100%`, `height: 100%` et
 `transform: none` posés sur sa racine : faites-le tourner ou grandir avec les propriétés `rotate` et
 `scale`, que les transitions comme les keyframes animent. Des recettes dans les
-[animations](https://zizigy.github.io/docs/guides/animations).
+[animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Composants d'overlay
 
@@ -487,7 +487,7 @@ pendant qu'il atterrit vont jusqu'au bout, pendant deux secondes au plus.
 - Un glissement avec `overlay: false` n'a d'overlay au-dessus d'aucune cible.
 
 Les dossiers font aussi atterrir la pilule à leur façon, dans l'icône du dossier : une cible peut
-aussi avoir une `overDropAnimation`. Voir les [animations](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target).
+aussi avoir une `overDropAnimation`. Voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target).
 
 ## Où irait le dépôt : `to`
 
@@ -536,7 +536,7 @@ glissement la survole et qu'elle l'accepte. Ce qui s'afficherait sinon est son s
 3. L'`overlay` de sa liste ou de son arbre.
 4. Le slot `#overlay` du provider, sauf s'il ne rend rien.
 5. Le clone par défaut. Dans un multi-drag, une colonne ou une pile de clones : voir le
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay).
 
 Le fait qu'un glissement ait un overlay ou non (`overlay: false`) est décidé à son début. Le
 composant affiché est lu en direct : une ref changée en plein glissement le remplace, tout comme
@@ -592,13 +592,13 @@ propriété `rotate`) : l'atterrissage l'annule en chemin. Mettez l'apparence d
 ombre) sur l'aperçu lui-même, comme le fait `class="face"` : les enveloppes restent dans la
 boîte.
 
-Le [guide du multi-drag](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items) a un
+Le [guide du multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items) a un
 overlay qui affiche un compteur et les titres au lieu des clones.
 
 ## Taille : `overlayFit`
 
 Au-dessus d'une liste aux tailles différentes, la boîte prend la taille de l'emplacement où elle
-va atterrir. L'`overlayFit` du provider le change ; la [page DnDProvider](https://zizigy.github.io/docs/api/dnd-provider)
+va atterrir. L'`overlayFit` du provider le change ; la [page DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider)
 a une démo avec une liste étroite et une liste large.
 
 <table>
@@ -669,7 +669,7 @@ prendre l'aspect de la liste qu'il survole, et il remplit la boîte à n'importe
 Le provider téléporte l'overlay dans `body`. Un `<dialog>` modal (ouvert avec `showModal()`) se
 trouve sur la top layer, au-dessus de tout ce qui est dans `body` : un overlay à cet endroit
 serait donc caché en dessous. Pointez `overlayTo` vers un sélecteur ou un élément à l'intérieur
-du dialog. La [page DnDProvider](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders) a un dialog
+du dialog. La [page DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders) a un dialog
 pour l'essayer avec et sans :
 
 ```vue [index.vue]
@@ -715,10 +715,10 @@ const style = computed(() =>
 );
 ```
 
-Voir le [glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay). La façon dont atterrit
+Voir le [glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay). La façon dont atterrit
 un glissement avec une boîte dépend de sa `dropAnimation` : celle de la cible de dépôt (`overDropAnimation`), celle de
-l'item (ou de sa liste) ou celle du provider. Voir les [animations](https://zizigy.github.io/docs/guides/animations#the-drop).
+l'item (ou de sa liste) ou celle du provider. Voir les [animations](https://vue-dnd-kit.dev/docs/guides/animations#the-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

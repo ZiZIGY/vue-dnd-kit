@@ -1,10 +1,10 @@
 ---
 title: "DragPreview and overlay props"
 description: "The clone of a dragged item, for custom overlays that lay out several items themselves — and the props overlay components get."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/drag-preview"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/drag-preview"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="29rem" hint="Select tiles, drag one of them. Alt copies" name="api-drag-preview">
 
@@ -38,7 +38,7 @@ Clones are taken at pickup, of the grabbed item and of the others next to it in 
 as many as the provider's `overlayPreviews` (5 by default). For any other item `DragPreview`
 renders its default slot, or nothing. On drop each preview flies to its own item; dropped
 into a zone (a folder, a trash can), the previews go in one after another. See
-[the overlay guide](https://zizigy.github.io/docs/guides/overlay).
+[the overlay guide](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 <api-table name="DragPreviewProps">
 
@@ -71,4 +71,4 @@ trees) and the provider's `#overlay` slot get.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

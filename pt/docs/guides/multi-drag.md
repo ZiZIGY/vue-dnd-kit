@@ -1,10 +1,10 @@
 ---
 title: "Multi-drag e seleção"
 description: "Selecione vários itens com cliques ou um retângulo de seleção e arraste-os juntos — como um bloco, deixando vãos, ou empilhados no overlay —, aceite só alguns deles no drop e mostre-os em um overlay seu."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Selecione alguns arquivos, depois arraste um deles: os outros vêm junto. Troque `multiple` para
 ver o que eles fazem no caminho, e o layout para ver o overlay de uma grade.
@@ -237,7 +237,7 @@ trabalho lê isso.
 
 `strategy`, `modifier` e `disabled` aceitam um valor, um ref ou um getter, lido quando uma pressão
 inicia um retângulo. Com áreas dentro de áreas, a mais interna recebe a pressão. A página da
-[API do makeSelectionArea](https://zizigy.github.io/docs/api/make-selection-area) as alterna ao vivo.
+[API do makeSelectionArea](https://vue-dnd-kit.dev/docs/api/make-selection-area) as alterna ao vivo.
 
 ### Movê-los como estão dispostos
 
@@ -493,7 +493,7 @@ como o drop parcial as deixa.
 - Enquanto o drop espera, as listas continuam mostrando cada post arrastado onde ele pousaria: a
 resposta decide. Para uma regra que não precisa de pergunta, `group.put` decide enquanto o
 arraste está sobre a lista (veja [tipos misturados](#mixed-types) abaixo). Mais em
-[decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions).
+[decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ### Um limite
 
@@ -549,8 +549,8 @@ makeSortableList(gallery, {
 ```
 
 Alvos de drop simples também aceitam `acceptMode`. Veja
-[listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists#limits) e
-[arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+[listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits) e
+[arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ## Um overlay personalizado para vários itens
 
@@ -616,7 +616,7 @@ makeDroppable(archive, {
 
 Para dispor os itens reais, renderize os clones deles com `DragPreview`, como faz a
 [área de trabalho](#moving-them-as-they-lie) acima; o
-[guia do overlay](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) abre uma pilha de
+[guia do overlay](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) abre uma pilha de
 livros em leque. Os clones são feitos ao pegar, do item pego e dos outros ao lado dele na ordem
 do drop, tantos quanto o `overlayPreviews`; para qualquer outro item, `DragPreview` renderiza o
 seu slot padrão. Cada prévia pousa no seu próprio item no drop.
@@ -625,8 +625,8 @@ seu slot padrão. Cada prévia pousa no seu próprio item no drop.
 
 Em uma árvore, os nós selecionados se movem como um bloco, cada um com a sua subárvore, na ordem
 do documento. Um nó selecionado dentro de outro selecionado vai junto na subárvore do pai. Veja
-[árvores](https://zizigy.github.io/docs/guides/trees).
+[árvores](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

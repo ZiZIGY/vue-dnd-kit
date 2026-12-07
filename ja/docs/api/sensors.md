@@ -1,10 +1,10 @@
 ---
 title: "センサー"
 description: "入力をドラッグに変換するもの。組み込みのポインターセンサーとキーボードセンサー、そして独自のセンサーを書くための API。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -16,7 +16,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 </api-signature>
 
-センサーが伝えるのは「このアイテムをここからドラッグする」ということと、その後どこへ動いたか、ドロップしたかキャンセルされたかだけです。それ以外（何をドラッグできるか、アクティベーション、ドラッグは一度に 1 つ）はプロバイダーがチェックします。[センサーとプログラムによるドラッグ](https://zizigy.github.io/docs/guides/sensors)を参照してください。
+センサーが伝えるのは「このアイテムをここからドラッグする」ということと、その後どこへ動いたか、ドロップしたかキャンセルされたかだけです。それ以外（何をドラッグできるか、アクティベーション、ドラッグは一度に 1 つ）はプロバイダーがチェックします。[センサーとプログラムによるドラッグ](https://vue-dnd-kit.dev/docs/guides/sensors)を参照してください。
 
 下では、小さな独自のセンサー（`useSensor` で動かします）が、プロバイダー自身のセンサーと並んで、ミニマップからボードの駒をドラッグします。
 
@@ -94,4 +94,4 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

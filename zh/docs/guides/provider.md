@@ -1,10 +1,10 @@
 ---
 title: "Provider"
 description: "DnDProvider 掌管它之下的每一次拖拽。它查找目标、启动拖拽、负责滚动，并把发生的一切告诉 useDnD 和 useDnDMonitor。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## 整个应用一个 provider
 
@@ -546,7 +546,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-包含所有类型结构的完整列表见 [DnDProvider API](https://zizigy.github.io/docs/api/dnd-provider)。provider 还会触发 `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume` 和 `drag-settle`，与 `useDnDMonitor` 收到的事件相同。
+包含所有类型结构的完整列表见 [DnDProvider API](https://vue-dnd-kit.dev/docs/api/dnd-provider)。provider 还会触发 `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume` 和 `drag-settle`，与 `useDnDMonitor` 收到的事件相同。
 
 ## 读取拖拽：`useDnD()`
 
@@ -989,7 +989,7 @@ useDnDMonitor({
 </tbody>
 </table>
 
-每个事件都带有 `active`、`over`、`pointer`、`delta`（相对起点的偏移）、`position`（被拖拽的盒子在 `over` 中的位置，见[拖放](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)），对来自可排序列表的项还带有 `source`。完整结构见[事件 API](https://zizigy.github.io/docs/api/events)。
+每个事件都带有 `active`、`over`、`pointer`、`delta`（相对起点的偏移）、`position`（被拖拽的盒子在 `over` 中的位置，见[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)），对来自可排序列表的项还带有 `source`。完整结构见[事件 API](https://vue-dnd-kit.dev/docs/api/events)。
 
 <note>
 
@@ -1297,7 +1297,7 @@ provider 会抑制函数请求的切换。拖拽刚离开的目标，要等指�
 </tbody>
 </table>
 
-没有写出的类型保留默认值。可拖拽元素自己的 `activation` 优先于[拖拽区域](https://zizigy.github.io/docs/guides/constraints)的，后者又优先于 provider 的。按下等待期间，`useDnD().status` 为 `'activating'`，`activation.progress` 从 `0` 走到 `1`；按 Escape 或调用 `useDnD().cancel()` 会放弃它。在[传感器](https://zizigy.github.io/docs/guides/sensors#activation-constraints)中可以实时试验这些约束，并根据进度画出长按圆环。
+没有写出的类型保留默认值。可拖拽元素自己的 `activation` 优先于[拖拽区域](https://vue-dnd-kit.dev/docs/guides/constraints)的，后者又优先于 provider 的。按下等待期间，`useDnD().status` 为 `'activating'`，`activation.progress` 从 `0` 走到 `1`；按 Escape 或调用 `useDnD().cancel()` 会放弃它。在[传感器](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints)中可以实时试验这些约束，并根据进度画出长按圆环。
 
 ## 自动滚动
 
@@ -1385,7 +1385,7 @@ provider 会抑制函数请求的切换。拖拽刚离开的目标，要等指�
 </tbody>
 </table>
 
-`:auto-scroll="false"` 会关闭它。只有当指针已朝某个方向移动后，才会朝那个方向滚动，所以在边缘附近拿起的项不会自己滚动。列表、树和[拖拽区域](https://zizigy.github.io/docs/guides/constraints)可以为自己的容器设置单独的 `autoScroll`：
+`:auto-scroll="false"` 会关闭它。只有当指针已朝某个方向移动后，才会朝那个方向滚动，所以在边缘附近拿起的项不会自己滚动。列表、树和[拖拽区域](https://vue-dnd-kit.dev/docs/guides/constraints)可以为自己的容器设置单独的 `autoScroll`：
 
 ```ts
 makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
@@ -1491,7 +1491,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 
 每一项可以取 `true`（默认模式）、以 ms 计的时长、一个开/关模式数组，或 `false`。只有由触摸开始的拖拽才会振动，而 iOS Safari 完全无法振动。
 
-`copyModifier` 是在列表之间拖拽时按住、把移动变成复制的那个键：默认为 `'Alt'`，可以是任意 `KeyboardEvent.key`，或 `null` 表示不用。项所来自的列表需要一个 `clone` 函数；见[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists)。
+`copyModifier` 是在列表之间拖拽时按住、把移动变成复制的那个键：默认为 `'Alt'`，可以是任意 `KeyboardEvent.key`，或 `null` 表示不用。项所来自的列表需要一个 `clone` 函数；见[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists)。
 
 ## 多个 provider
 
@@ -1527,7 +1527,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay: 400 } } });
 ```
 
-其中的项仍属于应用的 provider，依然可以移动到任何地方。见[约束](https://zizigy.github.io/docs/guides/constraints)。
+其中的项仍属于应用的 provider，依然可以移动到任何地方。见[约束](https://vue-dnd-kit.dev/docs/guides/constraints)。
 
 </tip>
 
@@ -1557,17 +1557,17 @@ function detach() {
 ```
 
 - 拖拽在那个窗口中和在页面上一样工作：在那里开始，排序并命中它的放置目标，让它自动滚动，并在它的 `<body>` 中显示浮层。由那个窗口的帧来运行拖拽，所以藏在弹出窗口后面的页面不会拖慢它们。
-- 指针拖拽或键盘拖拽会留在它开始的窗口中：浏览器只把一个窗口的输入发给那个窗口。带有 [`native`](https://zizigy.github.io/docs/guides/native) 的项可以在窗口之间穿梭，由浏览器自己的拖放来携带。
+- 指针拖拽或键盘拖拽会留在它开始的窗口中：浏览器只把一个窗口的输入发给那个窗口。带有 [`native`](https://vue-dnd-kit.dev/docs/guides/native) 的项可以在窗口之间穿梭，由浏览器自己的拖放来携带。
 - 挂载时就渲染到该窗口中的组件会被自动找到。Teleport 之后才移过去的内容（一个分离出来的面板）则不会：这正是 `addWindow` 的用途。
 - provider 会把它的样式注入到窗口中，并在窗口关闭时放开它。
-- [自定义传感器](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own)用 `context.onWindow((view) => useEventListener(view.document, …))` 在每个窗口中监听。
+- [自定义传感器](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own)用 `context.onWindow((view) => useEventListener(view.document, …))` 在每个窗口中监听。
 
 ## SSR 与 Nuxt
 
 provider 对 SSR 是安全的。列表和项像其他标记一样在服务端渲染。浮层和实时区域是传送出去的，只在客户端挂载，因此永远不会导致激活不匹配。默认 id 来自 Vue 的 `useId()`，在服务端和客户端之间保持一致。
 
-在 Nuxt 中，模块会全局注册 `DnDProvider` 并自动导入组合式函数：见[安装](https://zizigy.github.io/docs/getting-started/installation#nuxt)。
+在 Nuxt 中，模块会全局注册 `DnDProvider` 并自动导入组合式函数：见[安装](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

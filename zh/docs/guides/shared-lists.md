@@ -1,10 +1,10 @@
 ---
 title: "共享项的列表"
 description: "同一分组的列表可以移动、复制和交换项——整列都能接收放置，pull 和 put 决定什么能进出，面板负责复制，受控列表把每次放置应用到带撤销历史的 store。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="在列表之间移动 story；关闭再打开放置区域" name="sprint-planning">
 
@@ -201,7 +201,7 @@ const shortlist = reactive({
 
 拖拽询问时，它会读取自己的项。把它装满，它就会拒绝下一个文件，并在标题中显示原因。
 
-拖拽多个不同类型的选中项时，`acceptMode` 规定是 `'all'`（默认）还是 `'some'` 必须通过 `put`。使用 `'some'` 时，通过的项落位，其余的飞回原处。见[多项拖拽](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some)。
+拖拽多个不同类型的选中项时，`acceptMode` 规定是 `'all'`（默认）还是 `'some'` 必须通过 `put`。使用 `'some'` 时，通过的项落位，其余的飞回原处。见[多项拖拽](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some)。
 
 ### 每个列表一个分组
 
@@ -258,15 +258,15 @@ makeSortableList(list, {
 
  也会复制，从任何带 `clone` 函数的列表都可以：副本由它生成。用 provider 的 `copyModifier` 更换按键，或设为 `null` 关闭。
 - 无论哪种方式，项所来自的列表都需要 `clone`。它必须返回带有**新 key** 的副本。没有 `clone` 就不会复制任何东西。
-- 放置事件带有 `mode: 'copy'`，`e.items` 是副本。浮层组件也会收到 `mode`，可以在复制时显示一个“+”（见[浮层](https://zizigy.github.io/docs/guides/overlay)）。
+- 放置事件带有 `mode: 'copy'`，`e.items` 是副本。浮层组件也会收到 `mode`，可以在复制时显示一个“+”（见[浮层](https://vue-dnd-kit.dev/docs/guides/overlay)）。
 
 ## 在列表之间交换
 
-同一分组的两个列表都设置了 `behavior: 'swap'` 时，它们之间可以交换项：被拖拽的项占据悬停项的位置，悬停的项移到被拖拽项所在的列表。它必须被允许离开自己的列表（`pull: true`）并进入另一个列表（`put`）。[可排序列表](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)中的值班轮换就在它的两列之间交换。
+同一分组的两个列表都设置了 `behavior: 'swap'` 时，它们之间可以交换项：被拖拽的项占据悬停项的位置，悬停的项移到被拖拽项所在的列表。它必须被允许离开自己的列表（`pull: true`）并进入另一个列表（`put`）。[可排序列表](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)中的值班轮换就在它的两列之间交换。
 
 ## 普通可拖拽元素
 
-列表有 `createItem` 时，会接收用 `makeDraggable` 拖来的项（一个标签、一个模板、来自树的一个文件）。`group.put` 同样对它们做决定，此时 `from: null`。见[把普通可拖拽元素拖进列表](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list)。
+列表有 `createItem` 时，会接收用 `makeDraggable` 拖来的项（一个标签、一个模板、来自树的一个文件）。`group.put` 同样对它们做决定，此时 `from: null`。见[把普通可拖拽元素拖进列表](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list)。
 
 ## 放到外面
 
@@ -332,7 +332,7 @@ makeSortableList(list, {
 </tbody>
 </table>
 
-`'remove'` 会先询问列表的 `onBeforeDrop`。然后列表的 `onDrop` 以 `to.index === -1` 运行，`e.result` 是去掉这些项之后的列表。接收放置的垃圾桶也是同样的工作方式：见[回收区](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones)。
+`'remove'` 会先询问列表的 `onBeforeDrop`。然后列表的 `onDrop` 以 `to.index === -1` 运行，`e.result` 是去掉这些项之后的列表。接收放置的垃圾桶也是同样的工作方式：见[回收区](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones)。
 
 ## 受控列表
 
@@ -374,8 +374,8 @@ const undo = () => {
 - `preventDefault()` 会跳过对 `result` 中每个列表的写入。如果哪里都没有应用，列表保持原样，项飞回原处。
 - 如果只读列表的放置被留给库来处理，开发构建会发出警告：那样什么都不会改变。
 
-要在放置落位之前保存到服务器，或先询问用户，见[决定放置](https://zizigy.github.io/docs/guides/drop-decisions)。所有列表选项见 [makeSortableList API](https://zizigy.github.io/docs/api/make-sortable-list)。
+要在放置落位之前保存到服务器，或先询问用户，见[决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions)。所有列表选项见 [makeSortableList API](https://vue-dnd-kit.dev/docs/api/make-sortable-list)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

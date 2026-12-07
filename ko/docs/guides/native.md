@@ -1,10 +1,10 @@
 ---
 title: "파일과 다른 앱"
 description: "브라우저 자체의 드래그 앤 드롭을 라이브러리의 드래그로. 다른 앱의 파일, 링크, 텍스트를 드롭 대상과 자리를 만들어 주는 리스트로, 페이지 밖으로 드래그하는 항목, 그리고 앱의 창 사이에서."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 라이브러리의 드래그는 페이지 안에서 일어납니다. 브라우저에는 페이지의 경계를 넘는 자체 드래그 앤 드롭이
 있습니다. 데스크톱의 파일, 다른 탭의 링크, 다른 앱의 텍스트, 그리고 그 모든 곳으로 끌어내는 여러분의
@@ -131,7 +131,7 @@ const { items } = makeSortableList(grid, {
 </table>
 
 `makeDroppable`도 같은 옵션을 받습니다. 아바타 이미지를 받는 영역은
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer)에 있습니다.
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer)에 있습니다.
 
 ### 드래그가 담고 있는 것
 
@@ -381,9 +381,9 @@ case 'note':
 이쪽에서는 원래 있던 곳에 그대로 남습니다.
 - JSON이 16 KB를 넘는 항목도 다른 창으로 가지만, 그 창은 드롭할 때에야 항목을 보여 줍니다.
 
-API는 [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page)과
-[makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page)에 있습니다.
+API는 [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page)과
+[makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page)에 있습니다.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "프로젝트 보드"
 description: "Linear와 Trello 같은 프로덕트 보드. 순서를 바꿀 수 있는 컬럼, WIP 제한, Done 전의 확인, 선택 바가 있는 다중 선택, 드래그가 그대로 동작하는 필터, 실행 취소가 있는 휴지통, 그리고 Status 버튼이 실제 드래그를 재생하는 카드 패널."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="카드와 컬럼을 드래그하세요. 카드를 클릭하면 열리고, Ctrl/Cmd-클릭하면 선택됩니다" name="board" title="프로젝트 보드">
 
@@ -164,12 +164,12 @@ of 6."*, *"In review is full: its limit is 2 cards."*
 >
 ```
 
-더 읽어 보기: [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) ·
-[드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions) · [멀티 드래그](https://zizigy.github.io/docs/guides/multi-drag) ·
-[오버레이](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[프로그래밍 방식 드래그](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) ·
+[드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [멀티 드래그](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[오버레이](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[프로그래밍 방식 드래그](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

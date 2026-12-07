@@ -1,10 +1,10 @@
 ---
 title: "Мульти-драг и выделение"
 description: "Выделяйте несколько элементов кликами или рамкой и перетаскивайте их вместе — блоком, оставляя пропуски или стопкой в оверлее, — принимайте при броске только часть и показывайте их в собственном оверлее."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Выделите несколько файлов, затем перетащите один из них: остальные поедут следом.
 Переключайте `multiple`, чтобы увидеть, что они делают по пути, и раскладку, чтобы увидеть
@@ -538,7 +538,7 @@ const { items } = makeSortableList(list, {
 - Пока бросок ждёт, списки продолжают показывать каждый перетаскиваемый пост там, где он
 приземлился бы: решает ответ. Для правила, которому не нужен вопрос, `group.put` решает ещё
 при наведении (см. [смешанные типы](#mixed-types) ниже). Подробнее — в
-[решении о броске](https://zizigy.github.io/docs/guides/drop-decisions).
+[решении о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ### Лимит
 
@@ -594,8 +594,8 @@ makeSortableList(gallery, {
 ```
 
 Обычные цели тоже принимают `acceptMode`. См.
-[списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists#limits) и
-[drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+[списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits) и
+[drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ## Свой оверлей для нескольких элементов
 
@@ -661,7 +661,7 @@ makeDroppable(archive, {
 
 Чтобы выложить сами элементы, рендерите их клоны через `DragPreview`, как делает
 [рабочий стол](#moving-them-as-they-lie) выше;
-[руководство по оверлею](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout)
+[руководство по оверлею](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout)
 раскладывает веером стопку книг. Клоны снимаются при захвате для взятого элемента и других
 рядом с ним в порядке броска, столько, сколько задаёт `overlayPreviews`; для любого другого
 элемента `DragPreview` рендерит свой слот по умолчанию. При броске каждое превью приземляется
@@ -671,8 +671,8 @@ makeDroppable(archive, {
 
 В дереве выделенные узлы перемещаются одним блоком, каждый со своим поддеревом, в порядке
 документа. Выделенный узел внутри другого выделенного едет в поддереве своего родителя. См.
-[деревья](https://zizigy.github.io/docs/guides/trees).
+[деревья](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

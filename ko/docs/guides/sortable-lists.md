@@ -1,10 +1,10 @@
 ---
 title: "정렬 가능한 리스트"
 description: "드래그하는 동안 순서가 바뀌는 리스트, 탭 바, 그리드. makeSortableList는 초안을 렌더링하고, makeSortableItem은 행을 만들며, 드롭하면 새 순서가 ref에 기록됩니다. 핸들, 드롭 선, 자리 맞바꾸기."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="레이어를 그립으로 드래그하세요. 패널은 바로 움직이고, 아트보드는 드롭할 때 바뀝니다" name="layers-panel">
 
@@ -82,7 +82,7 @@ makeSortableList(list, {
 
 스토어, 서버 상태, 불변 데이터를 쓰나요? ref 대신 getter나 `computed`를 넘기세요. 라이브러리는
 읽기 전용 소스에 기록하지 않습니다. `e.preventDefault()`를 호출하고 `e.result`를 직접 적용하세요.
-[제어 리스트](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)를 참고하세요.
+[제어 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)를 참고하세요.
 
 </tip>
 
@@ -221,7 +221,7 @@ const { items } = makeSortableList(strip, {
 
 탭의 닫기 버튼은 드래그할 수 있는 탭 안에서도 동작하고, 드래그를 끝내는 클릭은 탭을 선택하지
 않습니다. 행은 드래그하는 동안 저절로 미끄러지듯 움직입니다. `animateChanges`는 드래그가 아닌 변경, 여기서는
-버튼에 의한 변경에도 같은 효과를 줍니다([애니메이션](https://zizigy.github.io/docs/guides/animations) 참고).
+버튼에 의한 변경에도 같은 효과를 줍니다([애니메이션](https://vue-dnd-kit.dev/docs/guides/animations) 참고).
 
 그리드는 크기가 제각각인 타일로 2차원 정렬을 합니다.
 
@@ -252,7 +252,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 
 `axis: 'y'`는 드래그를 세로축에, `'x'`는 가로축에 묶어 둡니다. 위의 레이어와 탭이 이를 씁니다.
 항목 자체의 `axis`가 리스트의 것보다 우선합니다. 드래그를 리스트 안에도 가두려면
-`restrictToParent` 모디파이어를 추가하세요. 자세한 내용은 [제약](https://zizigy.github.io/docs/guides/constraints)에
+`restrictToParent` 모디파이어를 추가하세요. 자세한 내용은 [제약](https://vue-dnd-kit.dev/docs/guides/constraints)에
 있습니다.
 
 ## 자리 스타일링
@@ -355,7 +355,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 
 리스트는 자체 강조 표시를 위한 `isOver`와 `isAccepting`, 그리고 드래그 중인 항목과 이 리스트
 초안에서의 그 위치인 `activeKey`와 `activeIndex`를 반환합니다. 모든 상태와 라이브 데모는
-[스타일링](https://zizigy.github.io/docs/guides/styling)에 있습니다.
+[스타일링](https://vue-dnd-kit.dev/docs/guides/styling)에 있습니다.
 
 ## 기능 끄기
 
@@ -649,7 +649,7 @@ const { items } = makeSortableList(list, {
 항목의 `key`, `item`, 그리고 그 항목 자신의 `from`과 `to`가 들어 있습니다. 같은 그룹의 두
 리스트가 모두 `behavior: 'swap'`이면, 두 컬럼처럼 리스트 사이에서도 자리를 맞바꿉니다. 이때
 포인터 아래의 항목이 다른 리스트로 옮겨가므로, 나가는 것(`group.pull`)과 들어오는 것(`group.put`)이
-모두 허용되어야 합니다. [항목을 공유하는 리스트](https://zizigy.github.io/docs/guides/shared-lists)를 참고하세요. 멀티
+모두 허용되어야 합니다. [항목을 공유하는 리스트](https://vue-dnd-kit.dev/docs/guides/shared-lists)를 참고하세요. 멀티
 드래그는 자리를 맞바꾸지 않고 정렬합니다.
 
 ## 키보드
@@ -690,7 +690,7 @@ const { items } = makeSortableList(list, {
 </kbd>
 
 를 누르면 되돌립니다. 이 페이지의 모든
-데모가 그렇게 동작합니다. 스크린 리더 문구는 [접근성](https://zizigy.github.io/docs/guides/accessibility)에 있습니다.
+데모가 그렇게 동작합니다. 스크린 리더 문구는 [접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)에 있습니다.
 
 ## 애니메이션
 
@@ -699,11 +699,11 @@ const { items } = makeSortableList(list, {
 없습니다. 행을 `<TransitionGroup>`으로 감싸지 마세요. 이동이 두 번
 애니메이션됩니다. 행의 `transform`에 CSS `transition`을 걸지도 마세요. 드래그가 아닌
 변경(추가, 제거, 섞기)에는 탭처럼 리스트의 `animateChanges` 옵션을 켜세요.
-[애니메이션](https://zizigy.github.io/docs/guides/animations)을 참고하세요.
+[애니메이션](https://vue-dnd-kit.dev/docs/guides/animations)을 참고하세요.
 
-전체 옵션 목록은 [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list)와
-[makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item) API에 있습니다.
+전체 옵션 목록은 [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list)와
+[makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item) API에 있습니다.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "DragPreview и пропсы оверлея"
 description: "Клон перетаскиваемого элемента для своих оверлеев, которые сами раскладывают несколько элементов, — и пропсы, которые получают компоненты оверлея."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/drag-preview"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/drag-preview"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="29rem" hint="Выделите плитки, перетащите одну из них. Alt копирует" name="api-drag-preview">
 
@@ -38,7 +38,7 @@ defineProps<{ items: DragItem[] }>();
 столько, сколько задаёт `overlayPreviews` провайдера (по умолчанию 5). Для любого другого
 элемента `DragPreview` рендерит свой слот по умолчанию или ничего. При броске каждое превью
 летит на свой элемент; при броске в зону (папку, корзину) превью уходят в неё одно за другим. См.
-[руководство по оверлею](https://zizigy.github.io/docs/guides/overlay).
+[руководство по оверлею](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 <api-table name="DragPreviewProps">
 
@@ -71,4 +71,4 @@ defineProps<{ items: DragItem[] }>();
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

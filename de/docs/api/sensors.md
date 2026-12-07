@@ -1,10 +1,10 @@
 ---
 title: "Sensoren"
 description: "Was Eingaben zu Drags macht – die eingebauten Sensoren für Zeiger und Tastatur und die API, um eigene zu schreiben."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -19,7 +19,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 Ein Sensor sagt nur „ziehe dieses Element von hier“, dann, wohin es sich bewegt hat und dass es
 abgelegt oder abgebrochen wurde; den Rest prüft der Provider (was gezogen werden darf,
 Aktivierung, immer nur ein Drag gleichzeitig). Siehe
-[Sensoren und programmatisches Ziehen](https://zizigy.github.io/docs/guides/sensors).
+[Sensoren und programmatisches Ziehen](https://vue-dnd-kit.dev/docs/guides/sensors).
 
 Unten zieht ein kleiner eigener Sensor (gestartet mit `useSensor`) die Figuren des Bretts von
 der Minikarte aus, neben den Sensoren des Providers.
@@ -98,4 +98,4 @@ der Minikarte aus, neben den Sensoren des Providers.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

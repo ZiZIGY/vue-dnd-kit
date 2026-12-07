@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그. 애니메이션, 키보드 지원, 접근성을 기본으로 갖추었습니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko"
+canonical_url: "https://vue-dnd-kit.dev/ko"
 meta:
   "og:description": "Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그. 애니메이션, 키보드 지원, 접근성을 기본으로 갖추었습니다."
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — Vue 3를 위한 드래그 앤 드롭Vue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래
 
 npm i @vue-dnd-kit/core
 
-[시작하기](https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/introduction)
+[시작하기](https://vue-dnd-kit.dev/ko/docs/getting-started/introduction)
 
 무료 오픈 소스. MIT 라이선스.
 
@@ -69,7 +69,7 @@ npm i @vue-dnd-kit/core
 
 draggable, 드롭 대상, 그리고 무엇이 어디로 갈지 정하는 규칙. 대상은 드래그를 받아들일 때 강조되고, 받지 않는 것은 거부합니다. 드롭이 무엇을 할지는 직접 정합니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/drag-and-drop)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/drag-and-drop)
 
 Live 파일을 폴더로 분류하세요 X ---- · Y ----
 
@@ -81,7 +81,7 @@ Live 파일을 폴더로 분류하세요 X ---- · Y ----
 
 배열의 초안을 렌더링하면 드래그하는 동안 실시간으로 순서가 바뀝니다. 드롭하면 새 순서가 ref에 기록됩니다. 세로, 가로, 어떤 크기의 그리드든 됩니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/sortable-lists)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/sortable-lists)
 
 Live 앱을 재배치하거나 하나를 독으로 옮기세요 X ---- · Y ----
 
@@ -93,7 +93,7 @@ Live 앱을 재배치하거나 하나를 독으로 옮기세요 X ---- · Y ----
 
 한 그룹의 리스트끼리 항목을 주고받습니다. 팔레트에서 복사하고, 일반 draggable을 받아들이고, 밀어내는 대신 맞바꿀 수 있습니다. 받는 리스트는 위에 올리는 동안 자리를 내줍니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/shared-lists)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/shared-lists)
 
 Live 컬럼 사이로 카드를 옮기세요 X ---- · Y ----
 
@@ -105,7 +105,7 @@ Live 컬럼 사이로 카드를 옮기세요 X ---- · Y ----
 
 깊이와 함께 평평하게 렌더링되므로 가상화할 수 있습니다. 옆으로 드래그해 단계를 바꾸거나 폴더 위에 머물러 안에 드롭하세요. 깊이를 제한하고 무엇이 어디에 중첩될지 정할 수 있습니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/trees)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/trees)
 
 Live 옆으로 드래그해 깊이를 바꾸세요 X ---- · Y ----
 
@@ -117,7 +117,7 @@ Live 옆으로 드래그해 깊이를 바꾸세요 X ---- · Y ----
 
 Ctrl/Cmd-클릭하거나 사각형을 그려 선택한 뒤 하나를 드래그하세요. 선택 전체가 함께 이동해 순서대로 안착합니다. 리스트를 넘나들어도 마찬가지입니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/multi-drag)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/multi-drag)
 
 Live Ctrl/Cmd-클릭하거나 사각형을 그린 뒤 드래그하세요 X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd-클릭하거나 사각형을 그린 뒤 드래그하세요 X ---- 
 
 드래그 영역은 그 안에서 드래그되는 모든 것의 규칙을 정합니다. 축을 고정하고, 가장자리 안에 가두고, 그리드에 스냅하세요. 앱이 실행되는 동안 바꿀 수도 있습니다.
 
-[문서](https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/constraints)
+[문서](https://vue-dnd-kit.dev/ko/docs/guides/constraints)
 
 Live 규칙을 바꾼 뒤 도형을 드래그하세요 X ---- · Y ----
 
@@ -227,12 +227,12 @@ draggable과 드롭 영역, gzip 기준
 
 ## 어디서부터 시작할지 고르세요.
 
-[**01**<h3>**가이드 읽기**</h3>설치부터 첫 정렬 가능한 리스트까지 5분.](https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/introduction) [**02**<h3>**예제 둘러보기**</h3>코드와 함께 보는 라이브 데모. 바로 복사하거나 StackBlitz에서 열 수 있습니다.](https://zizigy.github.io/vue-dnd-kit/ko/docs/examples)
+[**01**<h3>**가이드 읽기**</h3>설치부터 첫 정렬 가능한 리스트까지 5분.](https://vue-dnd-kit.dev/ko/docs/getting-started/introduction) [**02**<h3>**예제 둘러보기**</h3>코드와 함께 보는 라이브 데모. 바로 복사하거나 StackBlitz에서 열 수 있습니다.](https://vue-dnd-kit.dev/ko/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/ko#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ko-KR","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/ko","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/ko#webpage","@type":"WebPage","description":"Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그. 애니메이션, 키보드 지원, 접근성을 기본으로 갖추었습니다.","url":"https://zizigy.github.io/vue-dnd-kit/ko","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/ko#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/ko"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/ko#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ko-KR","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/ko","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/ko#webpage","@type":"WebPage","description":"Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그. 애니메이션, 키보드 지원, 접근성을 기본으로 갖추었습니다.","url":"https://vue-dnd-kit.dev/ko","isPartOf":{"@id":"https://vue-dnd-kit.dev/ko#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/ko"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

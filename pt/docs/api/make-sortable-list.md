@@ -1,10 +1,10 @@
 ---
 title: "makeSortableList"
 description: "Torna um contêiner uma lista ordenável — um rascunho que se reordena enquanto você arrasta, gravado de volta no drop."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/api/make-sortable-list"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/api/make-sortable-list"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableList">
 
@@ -17,8 +17,8 @@ const list = useTemplateRef<HTMLElement>('list');
 const { items } = makeSortableList(list, { items: tasks, group: 'board' });
 ```
 
-As linhas dela chamam [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item). Veja
-[Listas ordenáveis](https://zizigy.github.io/docs/guides/sortable-lists) e [Listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists).
+As linhas dela chamam [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item). Veja
+[Listas ordenáveis](https://vue-dnd-kit.dev/docs/guides/sortable-lists) e [Listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 <example height="34rem" hint="Troque as opções, depois arraste um bloco" name="sortable-options">
 
@@ -116,4 +116,4 @@ O que `indicator` contém no modo `placeholder: 'indicator'`.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Árboles"
 description: "Esquemas, menús, organigramas y backlogs con makeSortableTree — renderizados en plano con profundidades, anidados arrastrando hacia un lado o pasando por encima de una fila, con reglas, nodos plegados, una línea de inserción y listas en el mismo grupo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un árbol es una lista ordenable cuyas filas tienen profundidad. Arrastra una sección a la
 izquierda o a la derecha para cambiar su nivel, o mantenla sobre el centro de otra sección para
@@ -539,7 +539,7 @@ makeSortableTree(root, {
 });
 ```
 
-Consulta [listas que comparten ítems](https://zizigy.github.io/docs/guides/shared-lists) para los grupos, la copia y
+Consulta [listas que comparten ítems](https://vue-dnd-kit.dev/docs/guides/shared-lists) para los grupos, la copia y
 `createItem`.
 
 ## El drop
@@ -562,7 +562,7 @@ escribe un nuevo array de raíces en tu ref.
 `e.result.get(treeId)` es el nuevo árbol como un nuevo array de raíces: los nodos de las rutas
 modificadas son copias, los subárboles intactos se comparten y tus nodos se quedan como están.
 Para un store o datos inmutables, pasa un getter, llama a `e.preventDefault()` y guarda
-`e.result` (consulta [decidir un drop](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
+`e.result` (consulta [decidir un drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
 Las copias se hacen con `withChildren(node, children)`, por defecto `{ ...node }` con los nuevos
 hijos; pasa la tuya para instancias de clases.
 
@@ -653,11 +653,11 @@ al árbol, una flecha hacia el árbol mete el ítem en él, al nivel de la fila 
 
 Los nodos seleccionados se mueven juntos como un solo bloque, cada uno con su subárbol, en el
 orden del documento. Un nodo seleccionado dentro de otro seleccionado viaja dentro del subárbol de
-su padre. Consulta [multi-drag](https://zizigy.github.io/docs/guides/multi-drag).
+su padre. Consulta [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-Todas las opciones están en la [API de makeSortableTree](https://zizigy.github.io/docs/api/make-sortable-tree). Para
-árboles con miles de filas, consulta [listas virtuales](https://zizigy.github.io/docs/guides/virtual-lists).
+Todas las opciones están en la [API de makeSortableTree](https://vue-dnd-kit.dev/docs/api/make-sortable-tree). Para
+árboles con miles de filas, consulta [listas virtuales](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

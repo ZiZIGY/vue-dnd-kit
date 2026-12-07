@@ -1,10 +1,10 @@
 ---
 title: "Page builder"
 description: "A landing page assembled by drag and drop — sections from a palette that turn into the real thing over the page, elements moved between columns, a layers tree on the same data, inline editing, device widths and undo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="Drag a section or an element onto the page; double-click a text to edit it" name="page-builder" title="Page builder">
 
@@ -251,11 +251,11 @@ useDnDMonitor({ onDragEnd: () => builder.commit() });
 Undo puts a snapshot back. The lists have `animateChanges` on, so what the snapshot moved slides there,
 as do the sections the toolbar moves up and down; added sections fade in and deleted ones out.
 
-Read more: [Sortable lists](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[Lists that share items](https://zizigy.github.io/docs/guides/shared-lists) · [Trees](https://zizigy.github.io/docs/guides/trees) ·
-[The overlay](https://zizigy.github.io/docs/guides/overlay) · [Animations](https://zizigy.github.io/docs/guides/animations) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Sortable lists](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[Lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [Trees](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[The overlay](https://vue-dnd-kit.dev/docs/guides/overlay) · [Animations](https://vue-dnd-kit.dev/docs/guides/animations) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

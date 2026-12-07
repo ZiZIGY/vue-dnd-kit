@@ -1,10 +1,10 @@
 ---
 title: "浮层"
 description: "拖拽时跟随指针的东西——默认克隆及其样式、随拖拽变化的浮层组件、同时显示多个项、它的尺寸，以及它渲染在哪里。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 拖拽时，一个盒子跟随指针：这就是**浮层**。被拖拽的元素本身留在原处，作为它将落入的位置。放置时，浮层飞到那个位置然后消失。
 
@@ -108,7 +108,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/overlay"
 }
 ```
 
-盒子通过 `transform` 移动，尺寸由 `width` 和 `height` 设置：为盒子里面的内容设置样式，而不是盒子本身。克隆填满盒子，它的根元素上设置了 `width: 100%`、`height: 100%` 和 `transform: none`：用 `rotate` 和 `scale` 属性旋转和缩放它，过渡和关键帧都能为这两个属性添加动画。具体做法见[动画](https://zizigy.github.io/docs/guides/animations)。
+盒子通过 `transform` 移动，尺寸由 `width` 和 `height` 设置：为盒子里面的内容设置样式，而不是盒子本身。克隆填满盒子，它的根元素上设置了 `width: 100%`、`height: 100%` 和 `transform: none`：用 `rotate` 和 `scale` 属性旋转和缩放它，过渡和关键帧都能为这两个属性添加动画。具体做法见[动画](https://vue-dnd-kit.dev/docs/guides/animations)。
 
 ## 浮层组件
 
@@ -437,7 +437,7 @@ makeSortableList(listRef, {
 - 放置会等待彩纸屑：浮层落位时在其中运行的 CSS 动画和过渡会播放到结束，最多两秒。
 - 带有 `overlay: false` 的拖拽在任何目标上方都没有浮层。
 
-文件夹还会以自己的方式让胶囊落位，落进文件夹的图标：目标也可以有 `overDropAnimation`。见[动画](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target)。
+文件夹还会以自己的方式让胶囊落位，落进文件夹的图标：目标也可以有 `overDropAnimation`。见[动画](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target)。
 
 ## 放置会去哪里：`to`
 
@@ -478,7 +478,7 @@ const where = computed(() => (props.to ? pathOf(menu.value, props.to.parentKey) 
 2. 项自己的 `overlay`（`makeSortableItem`、`makeDraggable`）。
 3. 它所在列表或树的 `overlay`。
 4. provider 的 `#overlay` 插槽，除非它什么都不渲染。
-5. 默认克隆。在多项拖拽中，是一列或一叠克隆：见[多项拖拽](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay)。
+5. 默认克隆。在多项拖拽中，是一列或一叠克隆：见[多项拖拽](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay)。
 
 拖拽究竟有没有浮层（`overlay: false`）在拖拽开始时决定。显示哪个组件则是实时读取的：在拖拽过程中切换 ref 会替换它，进入或离开带有自己浮层的目标也会。
 
@@ -522,11 +522,11 @@ const fan = computed(() =>
 - 预览具有其项在拿起时的尺寸，以内联方式设置。用 `style` 设置它的尺寸，`style` 会透传下去（class 无法覆盖它），如上所示。
 - 在可排序的多项拖拽中（`multiple: 'group'` 或 `'gaps'`），放置时每个预览都会落到它自己那一项的位置上。用 `transform`（而不是 `rotate` 属性）旋转它的包裹元素：落位时会在途中撤销旋转。把项的外观（圆角、阴影）放在预览本身上，就像 `class="face"` 那样：包裹元素留在盒子里。
 
-[多项拖拽指南](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items)中有一个浮层，显示的是数量和标题而不是克隆。
+[多项拖拽指南](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items)中有一个浮层，显示的是数量和标题而不是克隆。
 
 ## 尺寸：`overlayFit`
 
-在尺寸不同的列表上方时，盒子取它将落入的位置的尺寸。provider 的 `overlayFit` 可以切换这一点；[DnDProvider 页面](https://zizigy.github.io/docs/api/dnd-provider)有一个带窄列表和宽列表的演示。
+在尺寸不同的列表上方时，盒子取它将落入的位置的尺寸。provider 的 `overlayFit` 可以切换这一点；[DnDProvider 页面](https://vue-dnd-kit.dev/docs/api/dnd-provider)有一个带窄列表和宽列表的演示。
 
 <table>
 <thead>
@@ -583,7 +583,7 @@ const fan = computed(() =>
 
 ## 渲染位置：`overlayTo`
 
-provider 把浮层传送到 `body`。模态 `<dialog>`（用 `showModal()` 打开）位于顶层，在 `body` 中所有内容之上，所以放在那里的浮层会被它遮住。把 `overlayTo` 指向对话框内部的一个选择器或元素。[DnDProvider 页面](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders)有一个对话框，可以试试用和不用它的区别：
+provider 把浮层传送到 `body`。模态 `<dialog>`（用 `showModal()` 打开）位于顶层，在 `body` 中所有内容之上，所以放在那里的浮层会被它遮住。把 `overlayTo` 指向对话框内部的一个选择器或元素。[DnDProvider 页面](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders)有一个对话框，可以试试用和不用它的区别：
 
 ```vue [index.vue]
 <script setup lang="ts">
@@ -623,8 +623,8 @@ const style = computed(() =>
 );
 ```
 
-见[拖放](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay)。有盒子的拖拽如何落位由它的 `dropAnimation` 决定：放置目标的（`overDropAnimation`）、项的（或它所在列表的）或 provider 的。见[动画](https://zizigy.github.io/docs/guides/animations#the-drop)。
+见[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay)。有盒子的拖拽如何落位由它的 `dropAnimation` 决定：放置目标的（`overDropAnimation`）、项的（或它所在列表的）或 provider 的。见[动画](https://vue-dnd-kit.dev/docs/guides/animations#the-drop)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

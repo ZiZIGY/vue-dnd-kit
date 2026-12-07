@@ -1,10 +1,10 @@
 ---
 title: "Eixos, limites e grades"
 description: "Trave arrastes em um eixo, mantenha-os dentro de uma caixa, encaixe-os em uma grade ou em guias suas — para um item, uma lista ou uma parte inteira da página."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Um arraste pode ser preso a um eixo, mantido dentro de uma caixa, encaixado em uma grade ou
 desviado por uma regra sua. As regras são **modificadores**: eles ajustam o deslocamento do
@@ -453,7 +453,7 @@ anteriores o deixaram, e retorna um novo. Ele também recebe o que pode precisar
 
 Os modificadores rodam a cada quadro: mantenha-os rápidos e sem efeitos colaterais. As guias
 acima são desenhadas a partir do `delta` do arraste no `onDragMove` de um monitor, que é o
-deslocamento depois de todos os modificadores. Tipos em [Modificadores](https://zizigy.github.io/docs/api/modifiers).
+deslocamento depois de todos os modificadores. Tipos em [Modificadores](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## A ordem
 
@@ -639,7 +639,7 @@ própria.
 Toda opção aceita um valor, um ref ou um getter, lido quando uma pressão ou um arraste começa. A
 área retorna `isDragging` (um arraste que começou aqui está em andamento, como mostra a moldura
 acesa acima) e `isAutoScrolling` (a rolagem automática está movendo o contêiner dela). Referência
-completa: [makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+completa: [makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### Como as áreas se combinam
 
@@ -656,7 +656,7 @@ inteiro.
 Por que não um segundo `DnDProvider` em volta do quadro? Os providers são independentes: um
 arraste nunca passa de um para outro, então os itens do quadro nunca poderiam sair dele. Aninhe um
 provider só quando uma parte da página precisa de configurações próprias de provider e os itens
-dela ficam dentro dela. Veja [O provider](https://zizigy.github.io/docs/guides/provider).
+dela ficam dentro dela. Veja [O provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -680,8 +680,8 @@ useDnDMonitor({
 });
 ```
 
-Mais sobre arraste livre e alvos de drop em [Arrastar e soltar](https://zizigy.github.io/docs/guides/drag-and-drop).
+Mais sobre arraste livre e alvos de drop em [Arrastar e soltar](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

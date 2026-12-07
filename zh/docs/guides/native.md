@@ -1,10 +1,10 @@
 ---
 title: "文件与其他应用"
 description: "浏览器自己的拖放，作为本库的拖拽运行——来自其他应用的文件、链接和文本拖进放置目标和为它们腾出位置的列表，被拖出页面的项，以及在你的应用的各个窗口之间拖拽。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 本库的拖拽发生在页面之内。浏览器有它自己的拖放，可以跨越页面的边界：来自桌面的文件、来自另一个标签页的链接、来自另一个应用的文本，以及你的项被拖出到所有这些地方。本库也运行这些拖拽，把它们作为 provider 的拖拽：目标会亮起，列表会腾出位置，事件和屏幕阅读器文本都和平常一样。
 
@@ -126,7 +126,7 @@ const { items } = makeSortableList(grid, {
 </tbody>
 </table>
 
-`makeDroppable` 接受同样的选项：接收头像图片的放置区见[拖放](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer)。
+`makeDroppable` 接受同样的选项：接收头像图片的放置区见[拖放](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer)。
 
 ### 拖拽携带了什么
 
@@ -352,8 +352,8 @@ case 'note':
 - 在 Firefox 中，一个项在拖拽期间被移进另一个列表、然后被放到另一个窗口中时，它不会得知这次放置：它在这里留在原来的位置。
 - JSON 超过 16 KB 的项仍然可以去往另一个窗口，但那个窗口只在放置时才显示它。
 
-API 见 [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) 和 [makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page)。
+API 见 [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) 和 [makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page)。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

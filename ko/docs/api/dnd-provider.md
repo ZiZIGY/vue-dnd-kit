@@ -1,10 +1,10 @@
 ---
 title: "DnDProvider"
 description: "그 안에서 렌더링되는 모든 것의 드래그를 관리하는 컴포넌트. 입력, 오버레이, 선택, 자동 스크롤, 라이브 리전을 맡습니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/dnd-provider"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/dnd-provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="DnDProvider">
 
@@ -29,7 +29,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 모든 컴포저블은 프로바이더 **안에서** 렌더링되는 컴포넌트에서 실행되어야 합니다. 앱 전체에
 프로바이더 하나를 두는 것이 목표입니다. 페이지 일부의 규칙은
-[`makeDragArea`](https://zizigy.github.io/docs/api/make-drag-area)로 따로 지정합니다. [프로바이더 가이드](https://zizigy.github.io/docs/guides/provider)를
+[`makeDragArea`](https://vue-dnd-kit.dev/docs/api/make-drag-area)로 따로 지정합니다. [프로바이더 가이드](https://vue-dnd-kit.dev/docs/guides/provider)를
 참고하세요.
 
 대부분의 props는 프로바이더가 필요할 때 읽습니다. 하나를 바꾸면 다음 드래그부터 적용됩니다.
@@ -44,7 +44,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 `overlayTo`는 오버레이를 `body` 밖으로 옮깁니다. 예를 들어 페이지의 다른 모든 것보다 위에 있는 모달
 `<dialog>` 안으로 옮깁니다. 스위치를 끄면 드래그하는 행이 다이얼로그 아래로 사라집니다. 언제 필요한지는
-[오버레이 가이드](https://zizigy.github.io/docs/guides/overlay#where-it-renders-overlayto)에서 설명합니다.
+[오버레이 가이드](https://vue-dnd-kit.dev/docs/guides/overlay#where-it-renders-overlayto)에서 설명합니다.
 
 <example height="22rem" hint="다이얼로그를 열고 컬럼을 드래그하세요. 그다음 스위치를 끄고 다시 드래그해 보세요" name="overlay-dialog">
 
@@ -228,13 +228,13 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-같은 이벤트와 함께 `onBeforeDrop`도 [`useDnDMonitor`](https://zizigy.github.io/docs/api/use-dnd)로
-프로바이더 아래 어디서든 받을 수 있습니다. 페이로드는 [이벤트 페이지](https://zizigy.github.io/docs/api/events)에 있습니다.
+같은 이벤트와 함께 `onBeforeDrop`도 [`useDnDMonitor`](https://vue-dnd-kit.dev/docs/api/use-dnd)로
+프로바이더 아래 어디서든 받을 수 있습니다. 페이로드는 [이벤트 페이지](https://vue-dnd-kit.dev/docs/api/events)에 있습니다.
 
 ## `#overlay` 슬롯
 
 자체 오버레이 컴포넌트가 없는 모든 드래그에서 포인터를 따라다니는 것을 렌더링합니다
-([오버레이 가이드](https://zizigy.github.io/docs/guides/overlay) 참고). 아무것도 렌더링하지 않으면 클론을 사용합니다.
+([오버레이 가이드](https://vue-dnd-kit.dev/docs/guides/overlay) 참고). 아무것도 렌더링하지 않으면 클론을 사용합니다.
 
 <api-table name="OverlaySlotProps">
 
@@ -294,4 +294,4 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

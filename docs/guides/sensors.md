@@ -1,10 +1,10 @@
 ---
 title: "Sensors and programmatic drags"
 description: "How input becomes a drag — the pointer and keyboard sensors, activation constraints, canDrag, sensors of your own, and drags you script with @vue-dnd-kit/actions."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 A sensor turns input into drags. It only tells the provider "drag this item from here", then where
 the input moved, and whether it dropped or cancelled. The provider does the rest, the same way for
@@ -85,7 +85,7 @@ keyboard sensor is also what cancels any drag with <kbd value="Escape">
 </kbd>
 
 . Its keys are rebound with
-`keyboard.keys` (see [Accessibility](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+`keyboard.keys` (see [Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Activation constraints
 
@@ -915,7 +915,7 @@ The `SensorDrag` it returns:
 </table>
 
 Calls that no longer apply — a move after the end, a second `drop()` — are ignored. Full types:
-[Sensors](https://zizigy.github.io/docs/api/sensors).
+[Sensors](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -964,7 +964,7 @@ shuffle in the demo is five calls in a row.
 - It runs as a keyboard drag, so it is announced and the focus stays on the item.
 - Lists only: tree positions also have a depth.
 
-See [Accessibility](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging) for a row with move buttons.
+See [Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging) for a row with move buttons.
 
 ### startDrag: a scripted drag
 
@@ -1050,4 +1050,4 @@ nothing drags: `moveItem` resolves `false` and `startDrag` returns `null`.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Сенсоры и программное перетаскивание"
 description: "Как ввод становится драгом — сенсоры указателя и клавиатуры, условия активации, canDrag, собственные сенсоры и драги, которые вы задаёте скриптом через @vue-dnd-kit/actions."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Сенсор превращает ввод в драги. Он лишь говорит провайдеру «перетащи этот элемент отсюда», затем
 куда сдвинулся ввод и был ли бросок или отмена. Остальное делает провайдер, одинаково для всех
@@ -86,7 +86,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/sensors"
 </kbd>
 
 . Его клавиши переназначаются через `keyboard.keys` (см.
-[Доступность](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+[Доступность](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Условия активации
 
@@ -920,7 +920,7 @@ const cancel = () => drag?.cancel();
 </table>
 
 Вызовы, которые больше не имеют смысла — перемещение после конца, второй `drop()`, —
-игнорируются. Полные типы: [Сенсоры](https://zizigy.github.io/docs/api/sensors).
+игнорируются. Полные типы: [Сенсоры](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -971,7 +971,7 @@ await moveItem('card-1', { list: 'done', index: 2 }); // to a place in another l
 элементе.
 - Только списки: у позиций в дереве есть ещё и глубина.
 
-Строку с кнопками перемещения см. в [Доступности](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging).
+Строку с кнопками перемещения см. в [Доступности](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging).
 
 ### startDrag: скриптовый драг
 
@@ -1061,4 +1061,4 @@ export const tourSensor = defineSensor({
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

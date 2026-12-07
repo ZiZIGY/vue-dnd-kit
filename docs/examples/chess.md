@@ -1,10 +1,10 @@
 ---
 title: "Chess"
 description: "A chess board — legal moves light up, the piece in hand says why a square is refused, a pawn asks what it becomes, and a bot plays back with real drags."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/chess"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/chess"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="36rem" hint="Drag a white piece, or Tab and Space; Bot plays Black" name="chess" title="Chess">
 
@@ -130,12 +130,12 @@ Undo and New game change the position with no drag, so **glide.ts** animates the
 (FLIP): every piece flies from where it was, on a square or in a tray, to where it is now.
 Against the bot, Undo takes back your move together with its answer.
 
-Read more: [Deciding a drop](https://zizigy.github.io/docs/guides/drop-decisions) ·
-[The overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[Programmatic drags](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Data changes: `animateChanges`](https://zizigy.github.io/docs/guides/animations#data-changes-animatechanges) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Deciding a drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions) ·
+[The overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[Programmatic drags](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Data changes: `animateChanges`](https://vue-dnd-kit.dev/docs/guides/animations#data-changes-animatechanges) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

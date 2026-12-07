@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "Ein Auswahlrahmen, der die ziehbaren Elemente auswählt, die er berührt – ziehe eines davon, und die ganze Auswahl bewegt sich mit."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -27,7 +27,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 ```
 
 Ein Druck auf eine leere Stelle des Bereichs startet den Rahmen. Siehe
-[Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag).
+[Multi-Drag und Auswahl](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 <example height="27rem" hint="Ziehe einen Rahmen auf der freien Fläche auf, dann ziehe eine ausgewählte Form" name="api-selection-area">
 
@@ -67,4 +67,4 @@ Ein Druck auf eine leere Stelle des Bereichs startet den Rahmen. Siehe
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

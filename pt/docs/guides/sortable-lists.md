@@ -1,10 +1,10 @@
 ---
 title: "Listas ordenáveis"
 description: "Listas, barras de abas e grades que se reordenam enquanto você arrasta — makeSortableList renderiza um rascunho, makeSortableItem cria as linhas, e o drop grava a nova ordem no seu ref. Handles, uma linha de drop, trocas."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="Arraste uma camada pela alça: o painel se move agora, a prancheta no drop" name="layers-panel">
 
@@ -81,7 +81,7 @@ makeSortableList(list, {
 
 Uma store, estado do servidor ou dados imutáveis? Passe um getter ou um `computed` em vez de um
 ref. A biblioteca não grava em uma fonte somente leitura: chame `e.preventDefault()` e aplique
-`e.result` você mesmo. Veja [listas controladas](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+`e.result` você mesmo. Veja [listas controladas](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 </tip>
 
@@ -223,7 +223,7 @@ const { items } = makeSortableList(strip, {
 O botão de fechar da aba continua funcionando dentro da aba arrastável, e um clique que termina
 um arraste não seleciona uma aba. As linhas deslizam sozinhas enquanto você arrasta; `animateChanges`
 faz o mesmo para mudanças que nenhum arraste fez, aqui os botões (veja
-[animações](https://zizigy.github.io/docs/guides/animations)).
+[animações](https://vue-dnd-kit.dev/docs/guides/animations)).
 
 Uma grade ordena em duas dimensões, com blocos de qualquer tamanho:
 
@@ -254,7 +254,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 
 `axis: 'y'` mantém o arraste no eixo vertical, `'x'` no horizontal: as camadas e as abas acima
 usam isso. O `axis` do próprio item vence o da lista. Para manter o arraste também dentro da
-lista, adicione o modificador `restrictToParent`. Mais em [restrições](https://zizigy.github.io/docs/guides/constraints).
+lista, adicione o modificador `restrictToParent`. Mais em [restrições](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ## Estilizar a posição
 
@@ -357,7 +357,7 @@ qualquer regra sua vence:
 
 A lista retorna `isOver` e `isAccepting` para o seu próprio destaque, e `activeKey` e
 `activeIndex`, o item arrastado e o lugar dele no rascunho desta lista. Todos os estados, com
-demos ao vivo, estão em [estilização](https://zizigy.github.io/docs/guides/styling).
+demos ao vivo, estão em [estilização](https://vue-dnd-kit.dev/docs/guides/styling).
 
 ## Desligar coisas
 
@@ -656,7 +656,7 @@ O evento de drop tem `mode: 'swap'` e `partner`, o item com o qual houve a troca
 `item`, e o `from` e o `to` dele. Duas listas de um mesmo grupo trocam entre si quando ambas têm
 `behavior: 'swap'`, como as duas colunas. O item sob o ponteiro então vai para a outra lista,
 então ele precisa ter permissão para sair (`group.pull`) e para entrar (`group.put`): veja
-[listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists). Um multi-drag ordena em vez de trocar.
+[listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists). Um multi-drag ordena em vez de trocar.
 
 ## Teclado
 
@@ -697,7 +697,7 @@ Pressione <kbd value="Space">
 </kbd>
 
  para devolvê-la. Todas as demos desta página funcionam assim. Os textos para
-leitores de tela estão em [acessibilidade](https://zizigy.github.io/docs/guides/accessibility).
+leitores de tela estão em [acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Animações
 
@@ -707,11 +707,11 @@ posição. A própria lista cresce ou encolhe até o novo tamanho quando linhas 
 `<TransitionGroup>`: os movimentos seriam animados duas vezes. Também não coloque um `transition`
 CSS no `transform` das linhas. Para mudanças que nenhum arraste fez (adicionar, remover,
 embaralhar), ligue a opção `animateChanges` da lista, como as abas fazem. Veja
-[animações](https://zizigy.github.io/docs/guides/animations).
+[animações](https://vue-dnd-kit.dev/docs/guides/animations).
 
-A lista completa de opções está na API do [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) e do
-[makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item).
+A lista completa de opções está na API do [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) e do
+[makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

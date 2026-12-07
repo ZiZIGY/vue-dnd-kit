@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "触れたドラッグ可能な要素を選択する選択枠。その 1 つをドラッグすると、選択全体が一緒に移動します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -26,7 +26,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 </template>
 ```
 
-エリアの空いている場所を押すと選択枠が始まります。[マルチドラッグと選択](https://zizigy.github.io/docs/guides/multi-drag)を参照してください。
+エリアの空いている場所を押すと選択枠が始まります。[マルチドラッグと選択](https://vue-dnd-kit.dev/docs/guides/multi-drag)を参照してください。
 
 <example height="27rem" hint="空いている場所に枠を描いてから、選択した図形をドラッグしてみましょう" name="api-selection-area">
 
@@ -66,4 +66,4 @@ const { isSelecting, style } = makeSelectionArea(area);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Sensores e arrastes programáticos"
 description: "Como a entrada vira um arraste — os sensores de ponteiro e de teclado, restrições de ativação, canDrag, sensores seus e arrastes que você roteiriza com @vue-dnd-kit/actions."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Um sensor transforma a entrada em arrastes. Ele só diz ao provider "arraste este item a partir
 daqui", depois para onde a entrada se moveu, e se ela soltou ou cancelou. O provider faz o resto,
@@ -86,7 +86,7 @@ fora: o sensor de teclado também é o que cancela qualquer arraste com <kbd val
 
 . As
 teclas dele são redefinidas com `keyboard.keys` (veja
-[Acessibilidade](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+[Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Restrições de ativação
 
@@ -918,7 +918,7 @@ O `SensorDrag` que ele retorna:
 </table>
 
 Chamadas que não se aplicam mais — um movimento depois do fim, um segundo `drop()` — são
-ignoradas. Tipos completos: [Sensores](https://zizigy.github.io/docs/api/sensors).
+ignoradas. Tipos completos: [Sensores](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -968,7 +968,7 @@ rápido não se perde. O embaralhamento da demo são cinco chamadas seguidas.
 - Ele roda como um arraste por teclado, então é anunciado e o foco fica no item.
 - Só listas: posições em árvores também têm uma profundidade.
 
-Veja [Acessibilidade](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging) para uma linha com botões
+Veja [Acessibilidade](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging) para uma linha com botões
 de mover.
 
 ### startDrag: um arraste roteirizado
@@ -1056,4 +1056,4 @@ renderização no servidor nada é arrastado: `moveItem` resolve `false` e `star
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "makeDragArea"
 description: "Правила для драгов, которые начинаются внутри элемента, — ось, границы, сетка, автоскролл, активация — при одном провайдере на всё приложение."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/make-drag-area"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/make-drag-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDragArea">
 
@@ -18,7 +18,7 @@ makeDragArea(board, { restrictToArea: true, modifiers: [snapToGrid(24)] });
 ```
 
 Внутренние области наследуют `disabled`; каждое другое правило берётся из ближайшей области. См.
-[оси, границы и сетки](https://zizigy.github.io/docs/guides/constraints).
+[оси, границы и сетки](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 Чипы внутри области следуют её правилам; тот, что снаружи, перетаскивается свободно.
 
@@ -46,4 +46,4 @@ makeDragArea(board, { restrictToArea: true, modifiers: [snapToGrid(24)] });
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "Сортируемые списки, канбан-доски, деревья и мульти-драг для Vue 3 — с анимациями, клавиатурой и доступностью из коробки."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru"
+canonical_url: "https://vue-dnd-kit.dev/ru"
 meta:
   "og:description": "Сортируемые списки, канбан-доски, деревья и мульти-драг для Vue 3 — с анимациями, клавиатурой и доступностью из коробки."
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — Drag and drop для Vue 3Vue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ space←↑↓→
 
 npm i @vue-dnd-kit/core
 
-[Начать](https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/introduction)
+[Начать](https://vue-dnd-kit.dev/ru/docs/getting-started/introduction)
 
 Бесплатно и с открытым кодом. Лицензия MIT.
 
@@ -69,7 +69,7 @@ npm i @vue-dnd-kit/core
 
 Перетаскиваемый элемент, цель и правило, что куда можно положить. Цели подсвечиваются, когда принимают драг, и отказывают чужому, а что делает бросок — решаете вы.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/drag-and-drop)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/drag-and-drop)
 
 Live Разложите файлы по папкам X ---- · Y ----
 
@@ -81,7 +81,7 @@ Live Разложите файлы по папкам X ---- · Y ----
 
 Рендерите черновик массива — он перестраивается прямо во время драга. При броске новый порядок записывается в ваш ref. Вертикально, горизонтально или сеткой любого размера.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/sortable-lists)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/sortable-lists)
 
 Live Переставьте приложения или перенесите одно в док X ---- · Y ----
 
@@ -93,7 +93,7 @@ Live Переставьте приложения или перенесите о�
 
 Списки одной группы обмениваются элементами. Копирование из палитры, приём внешних элементов или обмен местами — список-получатель освобождает место прямо под курсором.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/shared-lists)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/shared-lists)
 
 Live Переносите карточки между колонками X ---- · Y ----
 
@@ -105,7 +105,7 @@ Live Переносите карточки между колонками X ---- 
 
 Отрисовываются плоско с глубинами, поэтому виртуализируются. Сдвиг вбок меняет уровень, наведение на папку кладёт внутрь; ограничивайте глубину и решайте, что куда вкладывается.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/trees)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/trees)
 
 Live Сдвиг вбок меняет глубину X ---- · Y ----
 
@@ -117,7 +117,7 @@ Live Сдвиг вбок меняет глубину X ---- · Y ----
 
 Выделите Ctrl/Cmd-кликом или рамкой и потащите один элемент — всё выделенное поедет вместе и встанет по порядку, даже между списками.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/multi-drag)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/multi-drag)
 
 Live Ctrl/Cmd-клик или рамка, затем тащите X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd-клик или рамка, затем тащите X ---- · Y --
 
 Область перетаскивания задаёт правила для всего, что тащат внутри неё: фиксирует ось, держит драг в своих границах, примагничивает к сетке — и всё это меняется на лету.
 
-[Документация](https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/constraints)
+[Документация](https://vue-dnd-kit.dev/ru/docs/guides/constraints)
 
 Live Переключите правила и потащите фигуру X ---- · Y ----
 
@@ -227,12 +227,12 @@ Draggable и зоны сброса, gzip
 
 ## С чего начать.
 
-[**01**<h3>**Читать руководство**</h3>От установки до первого сортируемого списка за пять минут.](https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/introduction) [**02**<h3>**Смотреть примеры**</h3>Живые демо с кодом: копируйте или открывайте в StackBlitz.](https://zizigy.github.io/vue-dnd-kit/ru/docs/examples)
+[**01**<h3>**Читать руководство**</h3>От установки до первого сортируемого списка за пять минут.](https://vue-dnd-kit.dev/ru/docs/getting-started/introduction) [**02**<h3>**Смотреть примеры**</h3>Живые демо с кодом: копируйте или открывайте в StackBlitz.](https://vue-dnd-kit.dev/ru/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/ru#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ru-RU","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/ru","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/ru#webpage","@type":"WebPage","description":"Сортируемые списки, канбан-доски, деревья и мульти-драг для Vue 3 — с анимациями, клавиатурой и доступностью из коробки.","url":"https://zizigy.github.io/vue-dnd-kit/ru","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/ru#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/ru"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/ru#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ru-RU","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/ru","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/ru#webpage","@type":"WebPage","description":"Сортируемые списки, канбан-доски, деревья и мульти-драг для Vue 3 — с анимациями, клавиатурой и доступностью из коробки.","url":"https://vue-dnd-kit.dev/ru","isPartOf":{"@id":"https://vue-dnd-kit.dev/ru#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/ru"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

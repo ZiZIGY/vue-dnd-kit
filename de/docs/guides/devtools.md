@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Ein Vue-DnD-Kit-Tab in den Vue DevTools und den Nuxt DevTools – eine Live-Minikarte, ein Joystick, der wirklich zieht, Optionen live bearbeiten und ein Log jedes Drags."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` fügt den Vue DevTools (`vite-plugin-vue-devtools`) und den Nuxt DevTools
 einen Tab **Vue DnD Kit** hinzu. Er zeigt jede Liste, jeden Baum und jedes Drop-Ziel der Seite auf
@@ -257,14 +257,14 @@ weiter der Knauf von der Mitte entfernt ist. Lass los, und es hält an; **Drop**
 beenden den Drag.
 
 Es ist ein echter Drag per Zeiger von einem Sensor namens `devtools`, gebaut mit der öffentlichen
-[Sensor-API](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own): Listen sortieren sich darunter, Container
+[Sensor-API](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own): Listen sortieren sich darunter, Container
 scrollen an ihren Rändern, und `onBeforeDrop` und `onDrop` laufen wie bei jedem Drag. Deaktivierte
 Elemente werden nicht aufgenommen. Auch ein Drag per Tastatur, den die Seite gestartet hat, lässt
 sich steuern.
 
 Elemente sortierbarer Listen bekommen zusätzlich Buttons: nach oben, nach unten, an den Anfang, ans
 Ende, in eine andere Liste der Gruppe. Jeder ist ein Drag per Tastatur mit
-[`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags). Unter dem Joystick eine große Kopie dessen,
+[`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags). Unter dem Joystick eine große Kopie dessen,
 was das Overlay zeigt.
 
 <table>
@@ -733,4 +733,4 @@ die Auswahl und die überschriebenen Optionen.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

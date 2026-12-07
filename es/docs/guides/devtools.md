@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Una pestaña de Vue DnD Kit en las Vue DevTools y las Nuxt DevTools — un minimapa en vivo, un joystick que arrastra de verdad, edición de opciones en vivo y un registro de cada arrastre."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` añade una pestaña **Vue DnD Kit** a las Vue DevTools
 (`vite-plugin-vue-devtools`) y a las Nuxt DevTools. Muestra cada lista, árbol y destino de drop de
@@ -254,14 +254,14 @@ joystick. El ítem se agarra y se mueve en esa dirección, más rápido cuanto m
 esté la palanca. Suéltala y se detiene; **Drop** y **Cancel** terminan el arrastre.
 
 Es un arrastre de puntero real de un sensor llamado `devtools`, hecho con la
-[API pública de sensores](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own): las listas ordenan debajo,
+[API pública de sensores](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own): las listas ordenan debajo,
 los contenedores se desplazan automáticamente en sus bordes, y `onBeforeDrop` y `onDrop` se
 ejecutan como en cualquier arrastre. Los ítems desactivados no se agarran. También se puede
 dirigir un arrastre con teclado que haya empezado la página.
 
 Los ítems de las listas ordenables tienen además botones: arriba, abajo, al principio, al final, a
 otra lista del grupo. Cada uno es un arrastre con teclado de
-[`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags). Debajo del joystick, una copia grande de lo
+[`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags). Debajo del joystick, una copia grande de lo
 que muestra el overlay.
 
 <table>
@@ -729,4 +729,4 @@ que lo que pides: los arrastres, la selección y las opciones sobrescritas.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

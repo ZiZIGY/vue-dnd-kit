@@ -1,10 +1,10 @@
 ---
 title: "Árvores"
 description: "Sumários, menus, organogramas e backlogs com makeSortableTree — renderizados de forma plana com profundidades, aninhados arrastando para o lado ou passando sobre uma linha, com regras, nós recolhidos, uma linha de inserção e listas no mesmo grupo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Uma árvore é uma lista ordenável cujas linhas têm profundidades. Arraste uma seção para a
 esquerda ou para a direita para mudar o nível dela, ou segure-a sobre o meio de outra seção para
@@ -535,7 +535,7 @@ makeSortableTree(root, {
 });
 ```
 
-Veja [listas que compartilham itens](https://zizigy.github.io/docs/guides/shared-lists) sobre grupos, cópia e
+Veja [listas que compartilham itens](https://vue-dnd-kit.dev/docs/guides/shared-lists) sobre grupos, cópia e
 `createItem`.
 
 ## O drop
@@ -558,7 +558,7 @@ raízes no seu ref.
 `e.result.get(treeId)` é a nova árvore como um novo array de raízes: os nós nos caminhos
 alterados são cópias, as subárvores intactas são compartilhadas, e os seus nós ficam como estão.
 Para uma store ou dados imutáveis, passe um getter, chame `e.preventDefault()` e salve `e.result`
-(veja [decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). As
+(veja [decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). As
 cópias são feitas com `withChildren(node, children)`, por padrão `{ ...node }` com os novos
 filhos; passe a sua própria função para instâncias de classes.
 
@@ -650,11 +650,11 @@ linha antes da qual ele entra.
 
 Os nós selecionados se movem juntos como um bloco, cada um com a sua subárvore, na ordem do
 documento. Um nó selecionado dentro de outro selecionado vai junto na subárvore do pai. Veja
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-Todas as opções estão na [API do makeSortableTree](https://zizigy.github.io/docs/api/make-sortable-tree). Para árvores
-com milhares de linhas, veja [listas virtuais](https://zizigy.github.io/docs/guides/virtual-lists).
+Todas as opções estão na [API do makeSortableTree](https://vue-dnd-kit.dev/docs/api/make-sortable-tree). Para árvores
+com milhares de linhas, veja [listas virtuais](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

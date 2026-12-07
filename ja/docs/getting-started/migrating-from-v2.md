@@ -1,10 +1,10 @@
 ---
 title: "v2 からの移行"
 description: "v2 のアプリを v3 へ移行します。何がなぜ変わったか、アップグレードの手順、v2 のすべての API と v3 での置き換え先の対応表、よくあるケースの移行前後のコード、そして注意点。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 は v2 を書き直したものです。モデルは同じです：1 つのプロバイダーと、自分の要素に対して呼び出すコンポーザブル。ただし、ほとんどの名前とオプションが変わり、並べ替えはライブラリの中に移り、リストごとに書いていたドロップハンドラーは不要になります。このページでは、v2 の各部分を v3 に対応付け、よくあるケースを移行前と移行後で示します。
 
@@ -623,7 +623,7 @@ bun add @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-v2 に対応するものがない新しい props：`activation`、`modifiers`、`sensors`、`animation`、`dropAnimation`、`animateChanges`、`haptics`、`copyModifier`、`overlayFit`、`overlayClass`、`overlayTransition`、`overlayPreviews`、`announcements`、`screenReaderInstructions`、`defaultStyles`。プロバイダーは `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume`、`drag-settle` も発行します。すべて[プロバイダーのガイド](https://zizigy.github.io/docs/guides/provider)にあります。
+v2 に対応するものがない新しい props：`activation`、`modifiers`、`sensors`、`animation`、`dropAnimation`、`animateChanges`、`haptics`、`copyModifier`、`overlayFit`、`overlayClass`、`overlayTransition`、`overlayPreviews`、`announcements`、`screenReaderInstructions`、`defaultStyles`。プロバイダーは `drag-start`、`drag-move`、`drag-over`、`drag-end`、`drag-cancel`、`drag-resume`、`drag-settle` も発行します。すべて[プロバイダーのガイド](https://vue-dnd-kit.dev/docs/guides/provider)にあります。
 
 ### 状態を読む：`useDnD`
 
@@ -981,7 +981,7 @@ v2 に対応するものがない新しい props：`activation`、`modifiers`、
 </tbody>
 </table>
 
-イベントは `useDnDMonitor` に移りました：[イベントとドロップの判断](#events-and-drop-decisions)を参照。完全な型は [useDnD の API](https://zizigy.github.io/docs/api/use-dnd) にあります。
+イベントは `useDnDMonitor` に移りました：[イベントとドロップの判断](#events-and-drop-decisions)を参照。完全な型は [useDnD の API](https://vue-dnd-kit.dev/docs/api/use-dnd) にあります。
 
 ### `makeDraggable`
 
@@ -2371,7 +2371,7 @@ v2 に対応するものがない新しい props：`activation`、`modifiers`、
 </tbody>
 </table>
 
-移行前後のコードは[後述](#a-sortable-list)します。リストのすべては[並べ替え可能なリスト](https://zizigy.github.io/docs/guides/sortable-lists)と[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists)にあります。
+移行前後のコードは[後述](#a-sortable-list)します。リストのすべては[並べ替え可能なリスト](https://vue-dnd-kit.dev/docs/guides/sortable-lists)と[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists)にあります。
 
 ### グループ
 
@@ -2539,7 +2539,7 @@ v2 にはすべてに使う `groups` オプションが 1 つありました。v
 </tbody>
 </table>
 
-`group` のないリストはそれだけで 1 つのグループになり、ほかのどのリストともアイテムをやり取りしません。v2 では、groups のないゾーンはすべてを受け入れていました。[ターゲットが受け入れるドラッグ](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes)を参照してください。
+`group` のないリストはそれだけで 1 つのグループになり、ほかのどのリストともアイテムをやり取りしません。v2 では、groups のないゾーンはすべてを受け入れていました。[ターゲットが受け入れるドラッグ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes)を参照してください。
 
 ### オーバーレイ
 
@@ -2879,7 +2879,7 @@ v2 にはすべてに使う `groups` オプションが 1 つありました。v
 </tbody>
 </table>
 
-詳しくは[オーバーレイのガイド](https://zizigy.github.io/docs/guides/overlay)にあります。
+詳しくは[オーバーレイのガイド](https://vue-dnd-kit.dev/docs/guides/overlay)にあります。
 
 ### 選択とマルチドラッグ
 
@@ -3111,7 +3111,7 @@ v2 にはすべてに使う `groups` オプションが 1 つありました。v
 </tbody>
 </table>
 
-詳しくは[マルチドラッグと選択](https://zizigy.github.io/docs/guides/multi-drag)にあります。
+詳しくは[マルチドラッグと選択](https://vue-dnd-kit.dev/docs/guides/multi-drag)にあります。
 
 ### 軸、境界、スナップ
 
@@ -3255,7 +3255,7 @@ v2 にはすべてに使う `groups` オプションが 1 つありました。v
 </tbody>
 </table>
 
-詳しくは[軸、境界、グリッド](https://zizigy.github.io/docs/guides/constraints)にあります。
+詳しくは[軸、境界、グリッド](https://vue-dnd-kit.dev/docs/guides/constraints)にあります。
 
 ### 自動スクロール
 
@@ -3563,7 +3563,7 @@ v2 にはすべてに使う `groups` オプションが 1 つありました。v
 </tbody>
 </table>
 
-詳しくは[アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)にあります。
+詳しくは[アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)にあります。
 
 ### イベントとドロップの判断
 
@@ -3935,7 +3935,7 @@ v2 の `onDrop` は、値やその Promise を返してドロップを決めら�
 </tbody>
 </table>
 
-まずモニターが答え、次にターゲットが答えます。そのあとターゲットの `onDrop` が実行され、リストが新しい配列を書き込み、`onDragEnd` が続きます。詳しくは[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions)と[イベントの API](https://zizigy.github.io/docs/api/events) にあります。
+まずモニターが答え、次にターゲットが答えます。そのあとターゲットの `onDrop` が実行され、リストが新しい配列を書き込み、`onDragEnd` が続きます。詳しくは[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions)と[イベントの API](https://vue-dnd-kit.dev/docs/api/events) にあります。
 
 ### 型
 
@@ -4435,7 +4435,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </tbody>
 </table>
 
-`nuxt.config.ts` の `modules: ['@vue-dnd-kit/nuxt']` はそのままです。[インストール](https://zizigy.github.io/docs/getting-started/installation#nuxt)を参照してください。
+`nuxt.config.ts` の `modules: ['@vue-dnd-kit/nuxt']` はそのままです。[インストール](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt)を参照してください。
 
 ## 移行前と移行後
 
@@ -4704,7 +4704,7 @@ makeSortableList(el, {
 });
 ```
 
-Pinia のストアや、直接書き込まないほかの状態では、`items` をゲッターで渡し、`onDrop` で `e.preventDefault()` を呼んで `e.result` を適用します：[制御されたリスト](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)を参照してください。
+Pinia のストアや、直接書き込まないほかの状態では、`items` をゲッターで渡し、`onDrop` で `e.preventDefault()` を呼んで `e.result` を適用します：[制御されたリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)を参照してください。
 
 ### カスタムオーバーレイ
 
@@ -4793,7 +4793,7 @@ const task = computed(() => props.items[0]!.data as Task);
 </DnDProvider>
 ```
 
-`DragPreview` を `<Transition>` で囲んでいたポップインは、`@starting-style` 付きの `overlay-class` になります：[持ち上げ、傾け、落ち着かせる](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)を参照してください。
+`DragPreview` を `<Transition>` で囲んでいたポップインは、`@starting-style` 付きの `overlay-class` になります：[持ち上げ、傾け、落ち着かせる](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)を参照してください。
 
 ### 確認してからのドロップ
 
@@ -4882,4 +4882,4 @@ makeDroppable(el, {
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

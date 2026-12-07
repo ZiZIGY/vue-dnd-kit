@@ -1,10 +1,10 @@
 ---
 title: "Общие типы"
 description: "Небольшие типы, на которые ссылается каждая страница API, — ключи, координаты, прямоугольники, ref элементов и реактивные опции."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Реактивные опции
 
@@ -92,4 +92,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/types"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

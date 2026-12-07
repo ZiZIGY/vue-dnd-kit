@@ -1,10 +1,10 @@
 ---
 title: "Barrierefreiheit"
 description: "Ziehen per Tastatur, Screenreader-Ansagen und ARIA-Attribute sind eingebaut. Hier steht, was sie tun, wie du sie in jeder Sprache formulierst und wie du Verschieben ohne Ziehen anbietest."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Alles auf dieser Seite ist standardmäßig an. Springe mit Tab zu einem Agenda-Eintrag, drücke
 <kbd value="Space">
@@ -670,7 +670,7 @@ gerendert wird.
 `@vue-dnd-kit/actions` macht aus jedem Button stattdessen einen echten Drag per Tastatur:
 `moveItem(id, { index })` wird angesagt, durchläuft `onBeforeDrop` und `onDrop`, animiert und
 behält den Fokus auf dem Element. Siehe
-[programmatisches Ziehen](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+[programmatisches Ziehen](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -679,7 +679,7 @@ behält den Fokus auf dem Element. Siehe
 Touch-Drags starten nach einem langen Drücken von 200 ms. Wer sich vorher mehr als 5 px bewegt,
 scrollt stattdessen die Seite, Listen bleiben also scrollbar. Stimme beides mit `activation` des
 Providers ab und zeichne aus `useDnD().activation.progress` einen Ring fürs lange Drücken: siehe
-[Der Provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag). Ein Touch-Drag vibriert kurz,
+[Der Provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag). Ein Touch-Drag vibriert kurz,
 wenn er startet; `:haptics="false"` schaltet das ab.
 
 ## Reduzierte Bewegung
@@ -688,8 +688,8 @@ Bei `prefers-reduced-motion: reduce` laufen die eigenen Animationen der Biblioth
 springen beim Sortieren an ihre Plätze, das Overlay fliegt beim Drop nicht, und Änderungen durch
 `animateChanges` erscheinen sofort. Deine eigenen Animationsfunktionen laufen weiterhin, mit
 `reducedMotion: true`, du entscheidest also: sie auslassen oder ein kurzes Ausblenden behalten.
-Siehe [Animationen](https://zizigy.github.io/docs/guides/animations).
+Siehe [Animationen](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

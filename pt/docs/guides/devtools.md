@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Uma aba Vue DnD Kit no Vue DevTools e no Nuxt DevTools — um minimapa ao vivo, um joystick que arrasta de verdade, edição de opções ao vivo e um log de cada arraste."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` adiciona uma aba **Vue DnD Kit** ao Vue DevTools (`vite-plugin-vue-devtools`)
 e ao Nuxt DevTools. Ela mostra todas as listas, árvores e alvos de drop da página em um minimapa ao
@@ -252,14 +252,14 @@ move naquela direção, mais rápido quanto mais longe a alavanca estiver do cen
 para; **Drop** e **Cancel** encerram o arraste.
 
 É um arraste por ponteiro de verdade de um sensor chamado `devtools`, feito com a
-[API pública de sensores](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own): as listas ordenam sob ele, os
+[API pública de sensores](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own): as listas ordenam sob ele, os
 contêineres rolam automaticamente nas bordas, e `onBeforeDrop` e `onDrop` rodam como em qualquer
 arraste. Itens desativados não são pegos. Um arraste por teclado iniciado pela página também pode
 ser conduzido.
 
 Os itens de listas ordenáveis também ganham botões: para cima, para baixo, para o início, para o
 fim, para outra lista do grupo. Cada um é um arraste por teclado de
-[`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags). Embaixo do joystick, uma cópia grande do que o
+[`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags). Embaixo do joystick, uma cópia grande do que o
 overlay mostra.
 
 <table>
@@ -726,4 +726,4 @@ seleção e as substituições de opções.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

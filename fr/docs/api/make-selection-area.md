@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "Un rectangle de sélection qui sélectionne les éléments déplaçables qu'il touche — faites glisser l'un d'eux, et toute la sélection se déplace."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -27,7 +27,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 ```
 
 Un appui sur l'espace vide de la zone lance le rectangle. Voir
-[Multi-drag et sélection](https://zizigy.github.io/docs/guides/multi-drag).
+[Multi-drag et sélection](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 <example height="27rem" hint="Tracez un rectangle sur l'espace vide, puis faites glisser une forme sélectionnée" name="api-selection-area">
 
@@ -67,4 +67,4 @@ Un appui sur l'espace vide de la zone lance le rectangle. Voir
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

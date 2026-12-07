@@ -1,13 +1,13 @@
 ---
 title: "Vue DnD Kit — drag and drop for Vue"
 description: "Vue 3 のための並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ。アニメーション、キーボード操作、アクセシビリティにすぐ対応。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja"
+canonical_url: "https://vue-dnd-kit.dev/ja"
 meta:
   "og:description": "Vue 3 のための並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ。アニメーション、キーボード操作、アクセシビリティにすぐ対応。"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — Vue 3 のためのドラッグ＆ドロップVue 3 · TypeScript · SSR
 
@@ -49,7 +49,7 @@ Vue 3 のための並べ替え可能なリスト、カンバンボード、ツ�
 
 npm i @vue-dnd-kit/core
 
-[はじめる](https://zizigy.github.io/vue-dnd-kit/ja/docs/getting-started/introduction)
+[はじめる](https://vue-dnd-kit.dev/ja/docs/getting-started/introduction)
 
 無料のオープンソース。MIT ライセンス。
 
@@ -69,7 +69,7 @@ npm i @vue-dnd-kit/core
 
 ドラッグ可能な要素、ドロップターゲット、そして何をどこに置けるかのルール。ターゲットはドラッグを受け入れると光り、受け入れないものは拒否します。ドロップで何をするかはあなた次第です。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/drag-and-drop)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/drag-and-drop)
 
 Live ファイルをフォルダーに仕分けてください X ---- · Y ----
 
@@ -81,7 +81,7 @@ Live ファイルをフォルダーに仕分けてください X ---- · Y ----
 
 配列のドラフトを描画すると、ドラッグ中にリアルタイムで並べ替わります。ドロップすると、新しい順序があなたの ref に書き込まれます。縦、横、あらゆるサイズのグリッドに対応。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/sortable-lists)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/sortable-lists)
 
 Live アプリを並べ替えるか、ドックに移してください X ---- · Y ----
 
@@ -93,7 +93,7 @@ Live アプリを並べ替えるか、ドックに移してください X ---- �
 
 同じグループのリストどうしでアイテムをやり取りします。パレットからのコピー、通常のドラッグ可能な要素の受け入れ、ずらす代わりの入れ替えも。受け取る側のリストは、ホバーに合わせて場所を空けます。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/shared-lists)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/shared-lists)
 
 Live カードを列の間で移動してみましょう X ---- · Y ----
 
@@ -105,7 +105,7 @@ Live カードを列の間で移動してみましょう X ---- · Y ----
 
 深さ付きのフラットな形で描画するので、仮想化できます。横にドラッグして階層を変えたり、フォルダーにホバーして中にドロップしたり。深さを制限し、何をどこにネストできるかを決められます。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/trees)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/trees)
 
 Live 横にドラッグすると深さが変わります X ---- · Y ----
 
@@ -117,7 +117,7 @@ Live 横にドラッグすると深さが変わります X ---- · Y ----
 
 Ctrl/Cmd クリックや枠で選んでから、1 つをドラッグします。選択全体がまとめて移動し、リストをまたいでも順番どおりに着地します。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/multi-drag)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/multi-drag)
 
 Live Ctrl/Cmd クリックするか枠を描いてから、ドラッグしてください X ---- · Y ----
 
@@ -127,7 +127,7 @@ Live Ctrl/Cmd クリックするか枠を描いてから、ドラッグしてく
 
 ドラッグエリアは、その中でドラッグされるすべてのもののルールを決めます：軸の固定、端の内側への制限、グリッドへのスナップ。しかもアプリの実行中に変更できます。
 
-[ドキュメント](https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/constraints)
+[ドキュメント](https://vue-dnd-kit.dev/ja/docs/guides/constraints)
 
 Live ルールを切り替えてから、図形をドラッグしてください X ---- · Y ----
 
@@ -227,12 +227,12 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## どこから始めるか選びましょう。
 
-[**01**<h3>**ガイドを読む**</h3>インストールから最初の並べ替え可能なリストまで、5 分で。](https://zizigy.github.io/vue-dnd-kit/ja/docs/getting-started/introduction) [**02**<h3>**サンプルを見る**</h3>コード付きのライブデモ。そのままコピーするか、StackBlitz で開けます。](https://zizigy.github.io/vue-dnd-kit/ja/docs/examples)
+[**01**<h3>**ガイドを読む**</h3>インストールから最初の並べ替え可能なリストまで、5 分で。](https://vue-dnd-kit.dev/ja/docs/getting-started/introduction) [**02**<h3>**サンプルを見る**</h3>コード付きのライブデモ。そのままコピーするか、StackBlitz で開けます。](https://vue-dnd-kit.dev/ja/docs/examples)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/ja#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ja-JP","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/ja","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/ja#webpage","@type":"WebPage","description":"Vue 3 のための並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ。アニメーション、キーボード操作、アクセシビリティにすぐ対応。","url":"https://zizigy.github.io/vue-dnd-kit/ja","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/ja#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/ja"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/ja#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"ja-JP","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/ja","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/ja#webpage","@type":"WebPage","description":"Vue 3 のための並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ。アニメーション、キーボード操作、アクセシビリティにすぐ対応。","url":"https://vue-dnd-kit.dev/ja","isPartOf":{"@id":"https://vue-dnd-kit.dev/ja#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/ja"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

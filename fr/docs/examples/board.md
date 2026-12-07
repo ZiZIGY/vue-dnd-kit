@@ -1,10 +1,10 @@
 ---
 title: "Tableau de projet"
 description: "Un tableau produit dans l'esprit de Linear et Trello — des colonnes que vous réordonnez, des limites WIP, une question avant Done, la sélection multiple avec une barre de sélection, des filtres à travers lesquels les glissements fonctionnent, une corbeille avec Undo, et un panneau de carte dont les boutons Status jouent de vrais glissements."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Faites glisser cartes et colonnes ; cliquez sur une carte pour l'ouvrir, Ctrl/Cmd-clic pour la sélectionner" name="board" title="Tableau de projet">
 
@@ -171,12 +171,12 @@ ids : *"Picked up VDK-45, Haptics on Android tablets. Todo, position 6 of 6."*,
 >
 ```
 
-En savoir plus : [Listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) ·
-[Décider d'un dépôt](https://zizigy.github.io/docs/guides/drop-decisions) · [Multi-drag](https://zizigy.github.io/docs/guides/multi-drag) ·
-[L'overlay](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[Glissements programmatiques](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Accessibilité](https://zizigy.github.io/docs/guides/accessibility)
+En savoir plus : [Listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) ·
+[Décider d'un dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [Multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[L'overlay](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[Glissements programmatiques](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

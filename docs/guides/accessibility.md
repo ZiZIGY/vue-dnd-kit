@@ -1,10 +1,10 @@
 ---
 title: "Accessibility"
 description: "Keyboard drags, screen reader announcements and ARIA attributes are built in. Here is what they do, how to word them in any language, and how to offer moves without dragging."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Everything on this page is on by default. Tab to an agenda item, press <kbd value="Space">
 
@@ -661,7 +661,7 @@ the dropped item itself, even when it re-renders in another list.
 
 `@vue-dnd-kit/actions` turns each button into a real keyboard drag instead: `moveItem(id, { index })`
 is announced, goes through `onBeforeDrop` and `onDrop`, animates, and keeps the focus on the
-item. See [programmatic drags](https://zizigy.github.io/docs/guides/sensors#programmatic-drags).
+item. See [programmatic drags](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags).
 
 </tip>
 
@@ -670,7 +670,7 @@ item. See [programmatic drags](https://zizigy.github.io/docs/guides/sensors#prog
 Touch drags start after a 200 ms long press. Moving more than 5 px first scrolls the page
 instead, so lists stay scrollable. Tune both with the provider's `activation`, and draw a
 long-press ring from `useDnD().activation.progress`: see
-[the provider](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag). A touch drag vibrates
+[the provider](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag). A touch drag vibrates
 briefly when it starts; `:haptics="false"` turns that off.
 
 ## Reduced motion
@@ -678,8 +678,8 @@ briefly when it starts; `:haptics="false"` turns that off.
 With `prefers-reduced-motion: reduce`, the library's own animations don't run: items jump
 to their places while sorting, the overlay doesn't fly on drop, and `animateChanges` changes
 appear at once. Your own animation functions still run, with `reducedMotion: true`, so you
-decide: skip them, or keep a short fade. See [animations](https://zizigy.github.io/docs/guides/animations).
+decide: skip them, or keep a short fade. See [animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

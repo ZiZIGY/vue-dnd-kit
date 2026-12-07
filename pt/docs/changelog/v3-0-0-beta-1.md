@@ -1,13 +1,13 @@
 ---
 title: "3.0.0-beta.1 · Vue DnD Kit"
 description: "The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-1"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-1"
 meta:
   "og:description": "The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in."
   "og:title": "3.0.0-beta.1 · Vue DnD Kit"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Documentação/Changelog
 
@@ -47,12 +47,12 @@ import Trip from './Trip.vue';
 - ****Areas**** ( `**makeDragArea**`): an axis, bounds, a grid, auto-scroll or a longer press for a part of the page, under one provider.
 - ****Virtual lists****, ****sensors**** of your own, and ****DevTools****.
 
-Start with the [**introduction**](https://zizigy.github.io/vue-dnd-kit/pt/docs/getting-started/introduction). Coming from v2, see [**migrating from v2**](https://zizigy.github.io/vue-dnd-kit/pt/docs/getting-started/migrating-from-v2).
+Start with the [**introduction**](https://vue-dnd-kit.dev/pt/docs/getting-started/introduction). Coming from v2, see [**migrating from v2**](https://vue-dnd-kit.dev/pt/docs/getting-started/migrating-from-v2).
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/pt#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"pt-BR","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/pt","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-1#webpage","@type":"WebPage","description":"The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in.","name":"3.0.0-beta.1","url":"https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-1","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/pt#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-1"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/pt#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"pt-BR","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/pt","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-1#webpage","@type":"WebPage","description":"The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in.","name":"3.0.0-beta.1","url":"https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-1","isPartOf":{"@id":"https://vue-dnd-kit.dev/pt#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-1"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

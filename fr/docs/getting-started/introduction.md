@@ -1,10 +1,10 @@
 ---
 title: "Introduction"
 description: "Vue DnD Kit, c'est le glisser-déposer pour Vue 3 — listes triables, tableaux kanban, arbres, multi-drag et zones de dépôt, animés et accessibles d'emblée."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit, c'est le glisser-déposer pour Vue 3. Listes triables, tableaux kanban, arbres,
 multi-drag, copie et zones de dépôt — animés, utilisables au clavier et annoncés aux lecteurs
@@ -217,7 +217,7 @@ pour une manette ou une commande vocale, ou déplacez des items depuis le code a
 
 Vous venez de la v2 ? L'API a changé : `useDnDProvider` est devenu `useDnD`, et
 `makeConstraintArea` et `makeAutoScroll` sont devenus `makeDragArea`. Les listes triables sont
-désormais intégrées. Voir [migrer depuis la v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+désormais intégrées. Voir [migrer depuis la v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 </tip>
 
@@ -227,9 +227,9 @@ désormais intégrées. Voir [migrer depuis la v2](https://zizigy.github.io/docs
 - Navigateurs modernes : Chrome et Edge 104+, Safari 15.4+, Firefox 104+.
 - Compatible avec le SSR et Nuxt : l'overlay et la région live se montent côté client.
 
-Ensuite : [installez-le](https://zizigy.github.io/docs/getting-started/installation), puis créez une première liste dans
-le [Démarrage rapide](https://zizigy.github.io/docs/getting-started/quick-start).
+Ensuite : [installez-le](https://vue-dnd-kit.dev/docs/getting-started/installation), puis créez une première liste dans
+le [Démarrage rapide](https://vue-dnd-kit.dev/docs/getting-started/quick-start).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "可排序列表"
 description: "拖拽时重新排序的列表、标签栏和网格——makeSortableList 渲染草稿，makeSortableItem 创建行，放置时新顺序写入你的 ref。另有手柄、插入线和交换。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/sortable-lists"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/sortable-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="25rem" hint="按住抓手拖拽图层：面板立即移动，画板在放置时更新" name="layers-panel">
 
@@ -72,7 +72,7 @@ makeSortableList(list, {
 
 <tip>
 
-使用 store、服务端状态或不可变数据？传入 getter 或 `computed`，而不是 ref。库不会写入只读的数据源：调用 `e.preventDefault()`，然后自己应用 `e.result`。见[受控列表](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists)。
+使用 store、服务端状态或不可变数据？传入 getter 或 `computed`，而不是 ref。库不会写入只读的数据源：调用 `e.preventDefault()`，然后自己应用 `e.result`。见[受控列表](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists)。
 
 </tip>
 
@@ -200,7 +200,7 @@ const { items } = makeSortableList(strip, {
 });
 ```
 
-标签页的关闭按钮在可拖拽的标签页内部照常工作，结束拖拽的那次点击不会选中标签页。拖拽时各行会自己滑动；`animateChanges` 为非拖拽引起的变化添加同样的效果，这里就是按钮引起的变化（见[动画](https://zizigy.github.io/docs/guides/animations)）。
+标签页的关闭按钮在可拖拽的标签页内部照常工作，结束拖拽的那次点击不会选中标签页。拖拽时各行会自己滑动；`animateChanges` 为非拖拽引起的变化添加同样的效果，这里就是按钮引起的变化（见[动画](https://vue-dnd-kit.dev/docs/guides/animations)）。
 
 网格在两个维度上排序，图块可以是任意尺寸：
 
@@ -228,7 +228,7 @@ const { items } = makeSortableList(grid, { items: photos, strategy: 'grid' });
 makeSortableList(list, { items: layers, axis: 'y' });
 ```
 
-`axis: 'y'` 让拖拽保持在竖直轴上，`'x'` 则保持在水平轴上：上面的图层和标签页就用了它。项自己的 `axis` 优先于它所在列表的。要同时把拖拽限制在列表内，加上 `restrictToParent` 修饰器。更多内容见[约束](https://zizigy.github.io/docs/guides/constraints)。
+`axis: 'y'` 让拖拽保持在竖直轴上，`'x'` 则保持在水平轴上：上面的图层和标签页就用了它。项自己的 `axis` 优先于它所在列表的。要同时把拖拽限制在列表内，加上 `restrictToParent` 修饰器。更多内容见[约束](https://vue-dnd-kit.dev/docs/guides/constraints)。
 
 ## 为空位设置样式
 
@@ -327,7 +327,7 @@ makeSortableList(list, { items: layers, axis: 'y' });
 </tbody>
 </table>
 
-列表返回 `isOver` 和 `isAccepting` 用于自身的高亮，还返回 `activeKey` 和 `activeIndex`，即被拖拽的项及其在本列表草稿中的位置。所有状态及其实时演示见[样式](https://zizigy.github.io/docs/guides/styling)。
+列表返回 `isOver` 和 `isAccepting` 用于自身的高亮，还返回 `activeKey` 和 `activeIndex`，即被拖拽的项及其在本列表草稿中的位置。所有状态及其实时演示见[样式](https://vue-dnd-kit.dev/docs/guides/styling)。
 
 ## 关闭功能
 
@@ -602,7 +602,7 @@ const { items } = makeSortableList(list, {
 <li ref="el" :class="{ target: indicator?.side === 'swap' }">…</li>
 ```
 
-放置事件带有 `mode: 'swap'` 和 `partner`，即与之交换的那个项：它的 `key`、`item`，以及它自己的 `from` 和 `to`。同一分组的两个列表都设置了 `behavior: 'swap'` 时，它们之间可以互相交换，就像这两列一样。此时悬停的项会移到另一个列表中，所以它必须被允许移出（`group.pull`）和移入（`group.put`）：见[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists)。多项拖拽会排序而不是交换。
+放置事件带有 `mode: 'swap'` 和 `partner`，即与之交换的那个项：它的 `key`、`item`，以及它自己的 `from` 和 `to`。同一分组的两个列表都设置了 `behavior: 'swap'` 时，它们之间可以互相交换，就像这两列一样。此时悬停的项会移到另一个列表中，所以它必须被允许移出（`group.pull`）和移入（`group.put`）：见[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists)。多项拖拽会排序而不是交换。
 
 ## 键盘
 
@@ -636,14 +636,14 @@ const { items } = makeSortableList(list, {
 
 </kbd>
 
- 放回原处。本页的每个演示都是这样工作的。屏幕阅读器的文本见[无障碍](https://zizigy.github.io/docs/guides/accessibility)。
+ 放回原处。本页的每个演示都是这样工作的。屏幕阅读器的文本见[无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)。
 
 ## 动画
 
-拖拽时各行滑到新位置，放下的行落到它的位置上。行进入和离开时，列表本身会变大或缩小到新的尺寸（`animateSize`）。这是默认开启的，不需要任何代码。不要用 `<TransitionGroup>` 包裹行：移动会被动画两次。也不要给行的 `transform` 加 CSS `transition`。对于非拖拽引起的变化（添加、删除、打乱），开启列表的 `animateChanges` 选项，就像标签页那样。见[动画](https://zizigy.github.io/docs/guides/animations)。
+拖拽时各行滑到新位置，放下的行落到它的位置上。行进入和离开时，列表本身会变大或缩小到新的尺寸（`animateSize`）。这是默认开启的，不需要任何代码。不要用 `<TransitionGroup>` 包裹行：移动会被动画两次。也不要给行的 `transform` 加 CSS `transition`。对于非拖拽引起的变化（添加、删除、打乱），开启列表的 `animateChanges` 选项，就像标签页那样。见[动画](https://vue-dnd-kit.dev/docs/guides/animations)。
 
-完整的选项列表见 [makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list) 和 [makeSortableItem](https://zizigy.github.io/docs/api/make-sortable-item) API。
+完整的选项列表见 [makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list) 和 [makeSortableItem](https://vue-dnd-kit.dev/docs/api/make-sortable-item) API。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

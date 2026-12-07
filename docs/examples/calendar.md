@@ -1,10 +1,10 @@
 ---
 title: "Week calendar"
 description: "A week planner — events moved across days and quarters of an hour, stretched by their edges, drawn on empty time, made all day, planned from a task list, with undo."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/calendar"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/calendar"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="Move or stretch an event, or draw one on empty time" name="calendar" title="Week calendar">
 
@@ -184,13 +184,13 @@ The provider's `announcements` in `index.vue` say what was picked up and how to 
 speaks the time as the arrows change it ("Tuesday, 10:30 to 11:15"), and the toast what a drop
 changed. On a focused event, Delete removes it, and Ctrl+Z undoes any change.
 
-Read more: [Your own modifier](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) ·
-[Rules for a part of the page](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) ·
-[Leave it where it was dropped](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
-[Without an overlay](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) ·
-[Overlay components](https://zizigy.github.io/docs/guides/overlay#overlay-components) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Your own modifier](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) ·
+[Rules for a part of the page](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) ·
+[Leave it where it was dropped](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) ·
+[Without an overlay](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) ·
+[Overlay components](https://vue-dnd-kit.dev/docs/guides/overlay#overlay-components) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

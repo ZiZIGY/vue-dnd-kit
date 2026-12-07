@@ -1,10 +1,10 @@
 ---
 title: "モディファイアと衝突判定"
 description: "ドラッグ中のアイテムの行き先を変える関数と、その下のターゲットを選ぶ関数。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/modifiers"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/modifiers"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="35rem" hint="モディファイアを切り替えてから、緑のトークンをドラッグしてみましょう" name="api-modifiers">
 
@@ -21,7 +21,7 @@ makeSortableList(list, { items, modifiers: [restrictToParent] });
 makeDragArea(board, { modifiers: [snapToGrid({ x: 24, y: 24, smooth: true })] });
 ```
 
-モディファイアはドラッグのオフセットを受け取り、新しいオフセットを返します。実行順は次のとおりです：プロバイダーの `modifiers`、ドラッグエリアのもの、ドラッグ可能な要素自身のもの（またはそのリストのもの）、次にエリアの境界（`restrictToArea`）、最後に `axis` による固定。[軸、境界、グリッド](https://zizigy.github.io/docs/guides/constraints)を参照してください。
+モディファイアはドラッグのオフセットを受け取り、新しいオフセットを返します。実行順は次のとおりです：プロバイダーの `modifiers`、ドラッグエリアのもの、ドラッグ可能な要素自身のもの（またはそのリストのもの）、次にエリアの境界（`restrictToArea`）、最後に `axis` による固定。[軸、境界、グリッド](https://vue-dnd-kit.dev/docs/guides/constraints)を参照してください。
 
 <api-signature names="restrictToVerticalAxis, restrictToHorizontalAxis, restrictToWindowEdges, restrictToParent, restrictToElement, restrictToFirstScrollableAncestor, snapToGrid, snapCenterToCursor">
 
@@ -85,4 +85,4 @@ import { closestCorners } from '@vue-dnd-kit/core';
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

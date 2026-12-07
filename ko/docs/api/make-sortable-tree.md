@@ -1,10 +1,10 @@
 ---
 title: "makeSortableTree"
 description: "컨테이너를 깊이와 함께 평평하게 렌더링되는 정렬 가능한 트리로 만듭니다. 옆으로 드래그하거나 노드 위에 머물러 중첩합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/make-sortable-tree"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/make-sortable-tree"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableTree">
 
@@ -17,7 +17,7 @@ const root = useTemplateRef<HTMLElement>('root');
 const { items } = makeSortableTree(root, { items: files, indentation: 20, collapsed });
 ```
 
-각 행은 `id: () => node.key`로 [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item)을 호출합니다. [트리](https://zizigy.github.io/docs/guides/trees)를 참고하세요.
+각 행은 `id: () => node.key`로 [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item)을 호출합니다. [트리](https://vue-dnd-kit.dev/docs/guides/trees)를 참고하세요.
 
 <example height="26rem" hint="옵션을 바꾼 뒤 행을 옆으로 드래그하세요" name="api-tree-options">
 
@@ -73,4 +73,4 @@ const { items } = makeSortableTree(root, { items: files, indentation: 20, collap
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

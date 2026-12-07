@@ -1,10 +1,10 @@
 ---
 title: "Schnellstart"
 description: "Eine sortierbare Liste in drei Dateien – ein Provider, eine Liste und ihre Zeilen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/getting-started/quick-start"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/getting-started/quick-start"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Hier läuft das Ganze schon. Ziehe eine Zeile – oder springe mit Tab zu einer, drücke
 <kbd value="Space">
@@ -61,4 +61,4 @@ rufe dann `e.preventDefault()` in `onDrop` auf und wende `e.result` selbst an.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "アクセシビリティ"
 description: "キーボードドラッグ、スクリーンリーダーの読み上げ、ARIA 属性は組み込まれています。ここでは、それぞれの働き、任意の言語での文言の書き方、ドラッグせずに移動する手段の提供方法を説明します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/accessibility"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/accessibility"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 このページの内容はすべてデフォルトでオンです。Tab で予定の項目にフォーカスし、:kbd{value="Space"} を押して矢印キーで動かし、もう一度 <kbd value="Space">
 
@@ -593,18 +593,18 @@ const move = async (direction: 'up' | 'down') => {
 
 <tip>
 
-`@vue-dnd-kit/actions` を使うと、各ボタンを本物のキーボードドラッグにできます。`moveItem(id, { index })` は読み上げられ、`onBeforeDrop` と `onDrop` を通り、アニメーションし、フォーカスをアイテムに保ちます。[プログラムによるドラッグ](https://zizigy.github.io/docs/guides/sensors#programmatic-drags)を参照してください。
+`@vue-dnd-kit/actions` を使うと、各ボタンを本物のキーボードドラッグにできます。`moveItem(id, { index })` は読み上げられ、`onBeforeDrop` と `onDrop` を通り、アニメーションし、フォーカスをアイテムに保ちます。[プログラムによるドラッグ](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags)を参照してください。
 
 </tip>
 
 ## タッチ
 
-タッチドラッグは 200 ms の長押しの後に始まります。その前に 5 px より大きく動くと代わりにページがスクロールするので、リストはスクロールできたままです。どちらもプロバイダーの `activation` で調整でき、`useDnD().activation.progress` から長押しのリングを描けます：[プロバイダー](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag)を参照。タッチドラッグは開始時に短く振動します。`:haptics="false"` でオフになります。
+タッチドラッグは 200 ms の長押しの後に始まります。その前に 5 px より大きく動くと代わりにページがスクロールするので、リストはスクロールできたままです。どちらもプロバイダーの `activation` で調整でき、`useDnD().activation.progress` から長押しのリングを描けます：[プロバイダー](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag)を参照。タッチドラッグは開始時に短く振動します。`:haptics="false"` でオフになります。
 
 ## モーションの軽減
 
-`prefers-reduced-motion: reduce` では、ライブラリ自身のアニメーションは実行されません。並べ替え中はアイテムが所定の位置へ一気に移り、ドロップ時にオーバーレイは飛ばず、`animateChanges` の変化はすぐに現れます。独自のアニメーション関数は `reducedMotion: true` とともに引き続き実行されるので、判断はあなた次第です：省くか、短いフェードを残すか。[アニメーション](https://zizigy.github.io/docs/guides/animations)を参照してください。
+`prefers-reduced-motion: reduce` では、ライブラリ自身のアニメーションは実行されません。並べ替え中はアイテムが所定の位置へ一気に移り、ドロップ時にオーバーレイは飛ばず、`animateChanges` の変化はすぐに現れます。独自のアニメーション関数は `reducedMotion: true` とともに引き続き実行されるので、判断はあなた次第です：省くか、短いフェードを残すか。[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

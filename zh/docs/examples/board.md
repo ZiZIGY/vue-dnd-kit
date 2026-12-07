@@ -1,10 +1,10 @@
 ---
 title: "项目看板"
 description: "一个 Linear 和 Trello 风格的产品看板——可以重新排序的列、WIP 上限、移入 Done 前的询问、带选择栏的多选、拖拽照常可用的筛选、可以 Undo 的垃圾桶，以及一个卡片面板，其中的 Status 按钮执行真实的拖拽。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="拖动卡片和列；单击卡片可以打开它，Ctrl/Cmd 单击可以选中" name="board" title="项目看板">
 
@@ -131,8 +131,8 @@ export function useMove() {
 >
 ```
 
-延伸阅读：[共享项的列表](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) · [决定放置](https://zizigy.github.io/docs/guides/drop-decisions) · [多项拖拽](https://zizigy.github.io/docs/guides/multi-drag) · [浮层](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [程序化拖拽](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[共享项的列表](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) · [决定放置](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [多项拖拽](https://vue-dnd-kit.dev/docs/guides/multi-drag) · [浮层](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) · [程序化拖拽](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

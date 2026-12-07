@@ -1,10 +1,10 @@
 ---
 title: "Таблица данных"
 description: "Таблица Nuxt UI на 2 000 задач, виртуализированная и с поиском, которая сортируется перетаскиванием строк за их ручки."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="Перетащите задачу за ручку; найдите что-нибудь, затем перетащите: скрытые задачи остаются на своих местах" name="ui-table" title="Таблица данных">
 
@@ -89,7 +89,7 @@ makeSortableItem(() => grip.value?.closest('tr') ?? null, {
 - Прокрутите далеко от строки, которую держите, и она уйдёт из отрендеренного диапазона и
 размонтируется. Драг продолжается: оверлей всё ещё её показывает, и она приземлится туда, куда
 её ставит черновик. Ваш собственный виртуальный список может держать её смонтированной через
-`rangeExtractor` (см. [виртуальные списки](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual)).
+`rangeExtractor` (см. [виртуальные списки](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual)).
 Таблица раскладывает строки между строками-распорками, где строка, отрендеренная далеко от
 остальных, раздвинула бы их, поэтому эта её отпускает.
 
@@ -178,11 +178,11 @@ const { items, captureLayout } = makeSortableList(() => table.value?.tableRef?.t
  возвращает на место. У строк есть `label`, и у списка тоже: скринридеры
 слышат «Fix the login form dropped at position 3 of 2000 in Tasks.», а не ключи.
 
-Подробнее: [виртуальные списки](https://zizigy.github.io/docs/guides/virtual-lists) ·
-[показать часть элементов](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) ·
-[стилизация: Tailwind и UI-киты](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [виртуальные списки](https://vue-dnd-kit.dev/docs/guides/virtual-lists) ·
+[показать часть элементов](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) ·
+[стилизация: Tailwind и UI-киты](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Sensores y arrastres programáticos"
 description: "Cómo la entrada se convierte en un arrastre — los sensores de puntero y teclado, las restricciones de activación, canDrag, sensores propios y arrastres que programas con @vue-dnd-kit/actions."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un sensor convierte la entrada en arrastres. Solo le dice al provider «arrastra este ítem desde
 aquí», luego adónde se movió la entrada, y si soltó o canceló. El provider hace el resto, igual
@@ -86,7 +86,7 @@ Para desactivar los arrastres con teclado, prefiere `:keyboard="false"` a dejar 
 </kbd>
 
 . Sus teclas se reasignan con `keyboard.keys` (consulta
-[Accesibilidad](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+[Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Restricciones de activación
 
@@ -921,7 +921,7 @@ El `SensorDrag` que devuelve:
 </table>
 
 Las llamadas que ya no se aplican — un movimiento tras el final, un segundo `drop()` — se ignoran.
-Tipos completos: [Sensores](https://zizigy.github.io/docs/api/sensors).
+Tipos completos: [Sensores](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -971,7 +971,7 @@ pierda un segundo clic rápido. El barajado de la demo son cinco llamadas seguid
 - Se ejecuta como un arrastre con teclado, así que se anuncia y el foco se queda en el ítem.
 - Solo listas: las posiciones en un árbol también tienen profundidad.
 
-Consulta [Accesibilidad](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging) para una fila con
+Consulta [Accesibilidad](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging) para una fila con
 botones de mover.
 
 ### startDrag: un arrastre programado
@@ -1062,4 +1062,4 @@ devuelve `null`.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

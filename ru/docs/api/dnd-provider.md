@@ -1,10 +1,10 @@
 ---
 title: "DnDProvider"
 description: "Компонент, который отвечает за драг — ввод, оверлей, выделение, автоскролл и live-регион — для всего, что отрендерено внутри него."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/dnd-provider"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/dnd-provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="DnDProvider">
 
@@ -29,7 +29,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 Каждый композабл должен вызываться в компоненте, отрендеренном **внутри** провайдера. Цель —
 один провайдер на всё приложение: части страницы получают свои правила через
-[`makeDragArea`](https://zizigy.github.io/docs/api/make-drag-area). См. [руководство по провайдеру](https://zizigy.github.io/docs/guides/provider).
+[`makeDragArea`](https://vue-dnd-kit.dev/docs/api/make-drag-area). См. [руководство по провайдеру](https://vue-dnd-kit.dev/docs/guides/provider).
 
 Большинство пропсов читается тогда, когда они нужны провайдеру: измените один, и следующий драг
 его использует.
@@ -44,7 +44,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 `overlayTo` выносит оверлей из `body`: в модальный `<dialog>`, который находится над всем
 остальным на странице. Выключите переключатель, и строки, которые вы перетаскиваете, исчезнут
-под диалогом. [Руководство по оверлею](https://zizigy.github.io/docs/guides/overlay#where-it-renders-overlayto)
+под диалогом. [Руководство по оверлею](https://vue-dnd-kit.dev/docs/guides/overlay#where-it-renders-overlayto)
 объясняет, когда это нужно.
 
 <example height="22rem" hint="Откройте диалог и перетащите колонку; затем выключите переключатель и перетащите снова" name="overlay-dialog">
@@ -230,13 +230,13 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </table>
 
 Те же события, а также `onBeforeDrop`, доступны в любом месте под провайдером
-через [`useDnDMonitor`](https://zizigy.github.io/docs/api/use-dnd). Их данные описаны на
-[странице событий](https://zizigy.github.io/docs/api/events).
+через [`useDnDMonitor`](https://vue-dnd-kit.dev/docs/api/use-dnd). Их данные описаны на
+[странице событий](https://vue-dnd-kit.dev/docs/api/events).
 
 ## Слот `#overlay`
 
 Рендерит то, что следует за указателем, для каждого драга без собственного компонента оверлея
-(см. [руководство по оверлею](https://zizigy.github.io/docs/guides/overlay)). Если слот ничего не рендерит, используется
+(см. [руководство по оверлею](https://vue-dnd-kit.dev/docs/guides/overlay)). Если слот ничего не рендерит, используется
 клон.
 
 <api-table name="OverlaySlotProps">
@@ -297,4 +297,4 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

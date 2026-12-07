@@ -1,15 +1,15 @@
 ---
 title: "Events"
 description: "Was Drag-Events enthalten – den aktiven Drag, das Ziel, den Zeiger, wo sich das Element befindet – und was onBeforeDrop antwortet."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/events"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/events"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Monitore (`useDnDMonitor`), die Events des Providers und die Hooks von Drop-Zonen bekommen ein
 `DnDEvent`; `onDragEnd` bekommt ein `DnDEndEvent`. Sortierbare Listen und Bäume übergeben eigene
-Drop-Events ([`SortableDropEvent`](https://zizigy.github.io/docs/api/make-sortable-list#the-drop-event),
-[`SortableTreeDropEvent`](https://zizigy.github.io/docs/api/make-sortable-tree#the-drop-event)) an ihre `onBeforeDrop` und `onDrop`.
+Drop-Events ([`SortableDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-list#the-drop-event),
+[`SortableTreeDropEvent`](https://vue-dnd-kit.dev/docs/api/make-sortable-tree#the-drop-event)) an ihre `onBeforeDrop` und `onDrop`.
 
 <example height="31rem" hint="Ziehe eine Aufgabe, dann wähle ein Event aus, um es zu lesen" name="api-events">
 
@@ -41,7 +41,7 @@ Drop-Events ([`SortableDropEvent`](https://zizigy.github.io/docs/api/make-sortab
 
 </api-table>
 
-Siehe [Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions).
+Siehe [Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Der aktive Drag
 
@@ -81,4 +81,4 @@ Siehe [Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-d
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

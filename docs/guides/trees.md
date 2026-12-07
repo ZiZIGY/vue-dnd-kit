@@ -1,10 +1,10 @@
 ---
 title: "Trees"
 description: "Outlines, menus, org charts and backlogs with makeSortableTree — rendered flat with depths, nested by dragging sideways or hovering a row, with rules, collapsed nodes, an insertion line and lists in the same group."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 A tree is a sortable list whose rows have depths. Drag a section left or right to change
 its level, or hold it over the middle of another section to drop it inside. The numbers
@@ -536,7 +536,7 @@ makeSortableTree(root, {
 });
 ```
 
-See [lists that share items](https://zizigy.github.io/docs/guides/shared-lists) for groups, copying and
+See [lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists) for groups, copying and
 `createItem`.
 
 ## The drop
@@ -559,7 +559,7 @@ writes a new root array into your ref.
 `e.result.get(treeId)` is the new tree as a new root array: the nodes on the changed paths
 are copies, untouched subtrees are shared, and your nodes stay as they are. For a store or
 immutable data, pass a getter, call `e.preventDefault()` and save `e.result` (see
-[deciding a drop](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). Copies
+[deciding a drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)). Copies
 are made with `withChildren(node, children)`, by default `{ ...node }` with the new
 children; pass your own for class instances.
 
@@ -650,11 +650,11 @@ tree, an arrow toward the tree takes the item in, level with the row it goes bef
 
 Selected nodes move together as one block, each with its subtree, in document order. A
 selected node inside another selected one rides along in its parent's subtree. See
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-All options are in the [makeSortableTree API](https://zizigy.github.io/docs/api/make-sortable-tree). For trees
-with thousands of rows, see [virtual lists](https://zizigy.github.io/docs/guides/virtual-lists).
+All options are in the [makeSortableTree API](https://vue-dnd-kit.dev/docs/api/make-sortable-tree). For trees
+with thousands of rows, see [virtual lists](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

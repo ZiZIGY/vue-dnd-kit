@@ -1,10 +1,10 @@
 ---
 title: "スタイリング"
 description: "ドラッグのあらゆる状態にスタイルを——素の CSS 向けの data 属性、クラス向けの ref、受け入れの可否を示すターゲット、ドラッグ中のオーバーレイとページ、デフォルトのスタイル、Tailwind と UI キット。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ライブラリはほとんど何もスタイルを付けません。ドラッグの各状態は 2 つの方法で届きます：素の CSS 向けの `data-dnd-*` 属性と、クラスや条件付きのマークアップ向けにコンポーザブルが返す ref です。スタックに合うほうを、あるいは両方を使ってください。
 
@@ -445,7 +445,7 @@ const { items, isOver, isAccepting } = makeSortableList(el, { items, group });
 - `isDragging`：アイテムがドラッグの一部です。マルチドラッグでは、ドラッグ中のすべてのアイテムが該当します。
 - `isAccepting`：何かがドラッグされていて、このターゲットがそれを受け入れます。ドロップできる場所を強調表示しましょう。
 - `isOver`：受け入れるかどうかに関係なく、ドラッグがこのターゲットの上にあります。`isOver && !isAccepting` は拒否です。それを表示しましょう。
-- `indicator`：[インジケーターモード](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line)で、ドロップのラインが入る位置。
+- `indicator`：[インジケーターモード](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line)で、ドロップのラインが入る位置。
 - `activation.progress`：タッチの長押しや `delay` の間、0 から 1 まで進みます。リングを塗るのに使えます。
 
 ## ドロップターゲット：受け入れと拒否
@@ -490,7 +490,7 @@ const state = computed(() => {
 </template>
 ```
 
-オーバーレイの外では、`useDnD().over.value?.accepted` が同じことを伝えます。オーバーレイコンポーネントについて詳しくは[オーバーレイ](https://zizigy.github.io/docs/guides/overlay)を参照してください。
+オーバーレイの外では、`useDnD().over.value?.accepted` が同じことを伝えます。オーバーレイコンポーネントについて詳しくは[オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay)を参照してください。
 
 ## オーバーレイとページ
 
@@ -522,8 +522,8 @@ html[data-dnd-dragging='keyboard'] .bar .keyboard { display: inline; }
 ```
 
 - `dropping` は、着地と非同期の `onBeforeDrop` の待機の両方をカバーします。待機中、`<html>` はドラッグモードを抜けます。ページのカーソルとテキスト選択が戻るので、確認ダイアログはいつもどおり動作します。
-- ボックスの**中身**にスタイルを当ててください。ボックス自体はライブラリが `transform` で動かし、`width` と `height` でサイズを決めます。そのコンテンツ要素 `[data-dnd-overlay-content]` はボックスを満たしていて、自由に使えます：オーバーレイ全体の持ち上げや傾きはここで付けてください（[アニメーション](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)を参照）。
-- コピーのルートにはインラインで `transform: none` が付いています。回転や拡大には `rotate` と `scale` を使ってください。トランジションとキーフレームのどちらも動作します：[アニメーション](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)を参照。
+- ボックスの**中身**にスタイルを当ててください。ボックス自体はライブラリが `transform` で動かし、`width` と `height` でサイズを決めます。そのコンテンツ要素 `[data-dnd-overlay-content]` はボックスを満たしていて、自由に使えます：オーバーレイ全体の持ち上げや傾きはここで付けてください（[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)を参照）。
+- コピーのルートにはインラインで `transform: none` が付いています。回転や拡大には `rotate` と `scale` を使ってください。トランジションとキーフレームのどちらも動作します：[アニメーション](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)を参照。
 - コピーは要素をそのまま表示し、背景を推測しません。リストが背景を塗っている行（白い `<ul>` の中の `<li>`、テーブルの行）には背景が必要です：`[data-dnd-overlay] .row { background: Canvas; }`。
 - コピーは、要素が継承していたカスタムプロパティ（テーマの色、`--tw-*`）を持つ `<div>` の中に置かれます。そのためオーバーレイの中でもそれらが適用され、コピー自身のルール（`in-data-[dnd-overlay]:ring-2`）は引き続きそれらに勝ちます。コピーは、ボックス内での深さではなくクラスで選択してください。
 
@@ -725,4 +725,4 @@ Vue のスコープ付き CSS では、`:global()` はセレクター全体を�
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

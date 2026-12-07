@@ -1,10 +1,10 @@
 ---
 title: "Fichiers et autres applications"
 description: "Le glisser-déposer propre au navigateur, sous forme de glissements de la bibliothèque — des fichiers, des liens et du texte venus d'autres applications dans des cibles de dépôt et des listes qui leur font de la place, des items glissés hors de la page, et entre les fenêtres de votre application."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/native"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/native"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Les glissements de la bibliothèque vivent dans la page. Le navigateur a son propre
 glisser-déposer, qui franchit les bords de la page : des fichiers depuis le bureau, un lien depuis
@@ -133,7 +133,7 @@ const { items } = makeSortableList(grid, {
 </table>
 
 `makeDroppable` accepte la même option : une zone qui accepte une image d'avatar se trouve dans
-[glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop#files-from-the-computer).
+[glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#files-from-the-computer).
 
 ### Ce que transporte le glissement
 
@@ -384,9 +384,9 @@ autre fenêtre n'est pas informé de ce dépôt : ici, il reste où il était.
 - Un item dont le JSON dépasse 16 Ko va quand même dans une autre fenêtre, mais cette fenêtre ne
 le montre qu'au dépôt.
 
-L'API est dans [makeDroppable](https://zizigy.github.io/docs/api/make-droppable#from-outside-the-page) et
-[makeDraggable](https://zizigy.github.io/docs/api/make-draggable#out-of-the-page).
+L'API est dans [makeDroppable](https://vue-dnd-kit.dev/docs/api/make-droppable#from-outside-the-page) et
+[makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable#out-of-the-page).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Multi-drag and selection"
 description: "Select several items with clicks or a rubber band and drag them together — as a block, leaving gaps, or stacked into the overlay — take only some of them on drop, and show them in an overlay of your own."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/multi-drag"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/multi-drag"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Select a few files, then drag one of them: the others come along. Switch `multiple` to see
 what they do on the way, and the layout to see the overlay of a grid.
@@ -238,7 +238,7 @@ reads it.
 
 `strategy`, `modifier` and `disabled` take a value, a ref or a getter, read when a press
 starts a band. With areas inside areas, the innermost one takes the press. The
-[makeSelectionArea API](https://zizigy.github.io/docs/api/make-selection-area) page switches them live.
+[makeSelectionArea API](https://vue-dnd-kit.dev/docs/api/make-selection-area) page switches them live.
 
 ### Moving them as they lie
 
@@ -494,7 +494,7 @@ lists as the partial drop leaves them.
 - While the drop waits, the lists keep showing every dragged post where it would land: the
 answer decides. For a rule that needs no question, `group.put` decides while hovering
 (see [mixed types](#mixed-types) below). More in
-[drop decisions](https://zizigy.github.io/docs/guides/drop-decisions).
+[drop decisions](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ### A limit
 
@@ -549,8 +549,8 @@ makeSortableList(gallery, {
 ```
 
 Plain drop targets take `acceptMode` too. See
-[lists that share items](https://zizigy.github.io/docs/guides/shared-lists#limits) and
-[drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+[lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists#limits) and
+[drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ## A custom overlay for several items
 
@@ -616,7 +616,7 @@ makeDroppable(archive, {
 
 To lay out the real items instead, render their clones with `DragPreview`, as the
 [desktop](#moving-them-as-they-lie) above does; the
-[overlay guide](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) fans out a stack
+[overlay guide](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) fans out a stack
 of books. Clones are taken at pickup for the grabbed item and the others next to it in drop
 order, as many as `overlayPreviews`; for any other item, `DragPreview` renders its default
 slot. Each preview lands on its own item on drop.
@@ -625,8 +625,8 @@ slot. Each preview lands on its own item on drop.
 
 In a tree, the selected nodes move as one block, each with its subtree, in document order.
 A selected node inside another selected one rides along in its parent's subtree. See
-[trees](https://zizigy.github.io/docs/guides/trees).
+[trees](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "makeSelectionArea"
 description: "A rubber band that selects the draggables it touches — drag one of them and the whole selection travels."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/api/make-selection-area"
+canonical_url: "https://vue-dnd-kit.dev/docs/api/make-selection-area"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSelectionArea">
 
@@ -27,7 +27,7 @@ const { isSelecting, style } = makeSelectionArea(area);
 ```
 
 A press on the empty space of the area starts the band. See
-[Multi-drag and selection](https://zizigy.github.io/docs/guides/multi-drag).
+[Multi-drag and selection](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 <example height="27rem" hint="Draw a box on the empty space, then drag a selected shape" name="api-selection-area">
 
@@ -67,4 +67,4 @@ A press on the empty space of the area starts the band. See
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Virtual lists"
 description: "Sort thousands of rows with TanStack Virtual or VueUse's useVirtualList — feed the virtualizer the draft, key rows by id, and keep the dragged row mounted."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Sorting is data-driven: the draft `items` is a new array on every reorder, rows are keyed by item,
 and the animations only need the rows that are mounted. So any virtualizer that renders from an
@@ -409,8 +409,8 @@ Where the virtualizer can, keep the dragged row mounted anyway, as the TanStack 
 
 `makeSortableTree` returns a flat `items` of the visible rows, so a tree virtualizes like a list:
 keyed by `node.key`, with `activeIndex` and `activeKey` naming the row to keep mounted. See
-[Trees](https://zizigy.github.io/docs/guides/trees).
+[Trees](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

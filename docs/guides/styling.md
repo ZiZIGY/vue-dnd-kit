@@ -1,10 +1,10 @@
 ---
 title: "Styling"
 description: "Every state of a drag, styled — data attributes for plain CSS, refs for classes, targets that say yes or no, the overlay and the page while you drag, the default styles, Tailwind and UI kits."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/styling"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/styling"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 The library styles almost nothing. Each state of a drag reaches you two ways: as a
 `data-dnd-*` attribute, for plain CSS, and as a ref the composable returns, for classes
@@ -463,7 +463,7 @@ in `'group'` mode, the slots of the items travelling along are placeholders too.
 where a drop is possible.
 - `isOver`: the drag is over this target, whether it takes it or not. `isOver && !isAccepting`
 is a refusal: show it.
-- `indicator`: where the drop line goes in [indicator mode](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line).
+- `indicator`: where the drop line goes in [indicator mode](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line).
 - `activation.progress`: from 0 to 1 while a touch long press or a `delay` runs. Fill a
 ring with it.
 
@@ -513,7 +513,7 @@ The dragged swatch is the provider's `#overlay` slot. It gets `over` and `accept
 ```
 
 Outside the overlay, `useDnD().over.value?.accepted` says the same. More on overlay
-components in [the overlay](https://zizigy.github.io/docs/guides/overlay).
+components in [the overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## The overlay and the page
 
@@ -553,10 +553,10 @@ confirmation dialog works as usual.
 - Style what is **inside** the box. The library moves the box itself with `transform`
 and sizes it with `width` and `height`. Its content element, `[data-dnd-overlay-content]`,
 fills it and is yours: lift and tilt the whole overlay there (see
-[animations](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle)).
+[animations](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle)).
 - The copy's root has `transform: none` inline: turn or grow it with `rotate` and `scale`.
 Transitions and keyframes both run on it: see
-[animations](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+[animations](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 - The copy shows the element as it is and guesses no background. A row the list paints
 (an `<li>` in a white `<ul>`, a table row) needs one: `[data-dnd-overlay] .row { background: Canvas; }`.
 - The copy sits in a `<div>` that carries the custom properties the element inherited
@@ -777,4 +777,4 @@ The library already stops its own.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

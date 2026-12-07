@@ -1,10 +1,10 @@
 ---
 title: "Capteurs et glissements programmatiques"
 description: "Comment une entrée devient un glissement — les capteurs pointeur et clavier, les contraintes d'activation, canDrag, vos propres capteurs, et les glissements que vous scriptez avec @vue-dnd-kit/actions."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/sensors"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Un capteur transforme des entrées en glissements. Il dit seulement au provider « fais glisser cet
 item depuis ici », puis où l'entrée s'est déplacée, et si elle a déposé ou annulé. Le provider
@@ -87,7 +87,7 @@ Pour désactiver les glissements au clavier, préférez `:keyboard="false"` au r
 </kbd>
 
 . Ses touches se réassignent avec `keyboard.keys` (voir
-l'[accessibilité](https://zizigy.github.io/docs/guides/accessibility#the-keyboard)).
+l'[accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility#the-keyboard)).
 
 ## Contraintes d'activation
 
@@ -925,7 +925,7 @@ Le `SensorDrag` qu'elle renvoie :
 </table>
 
 Les appels qui ne s'appliquent plus — un déplacement après la fin, un second `drop()` — sont
-ignorés. Les types complets : [Capteurs](https://zizigy.github.io/docs/api/sensors).
+ignorés. Les types complets : [Capteurs](https://vue-dnd-kit.dev/docs/api/sensors).
 
 <tip>
 
@@ -975,7 +975,7 @@ clic rapide ne soit pas perdu. Le mélange de la démo, ce sont cinq appels d'af
 - Il s'exécute comme un glissement au clavier : il est donc annoncé et le focus reste sur l'item.
 - Listes uniquement : les positions dans un arbre ont aussi une profondeur.
 
-Voir l'[accessibilité](https://zizigy.github.io/docs/guides/accessibility#moving-without-dragging) pour une ligne avec des
+Voir l'[accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility#moving-without-dragging) pour une ligne avec des
 boutons de déplacement.
 
 ### startDrag : un glissement scripté
@@ -1065,4 +1065,4 @@ serveur, rien ne glisse : `moveItem` se résout à `false` et `startDrag` renvo
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

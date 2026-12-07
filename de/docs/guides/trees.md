@@ -1,10 +1,10 @@
 ---
 title: "Bäume"
 description: "Gliederungen, Menüs, Organigramme und Backlogs mit makeSortableTree – flach mit Tiefen gerendert, verschachtelt durch seitliches Ziehen oder Halten über einer Zeile, mit Regeln, eingeklappten Knoten, einer Einfügelinie und Listen in derselben Gruppe."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Ein Baum ist eine sortierbare Liste, deren Zeilen Tiefen haben. Ziehe einen Abschnitt nach links
 oder rechts, um seine Ebene zu ändern, oder halte ihn über der Mitte eines anderen Abschnitts, um
@@ -540,7 +540,7 @@ makeSortableTree(root, {
 });
 ```
 
-Siehe [Listen mit gemeinsamen Elementen](https://zizigy.github.io/docs/guides/shared-lists) zu Gruppen, Kopieren und
+Siehe [Listen mit gemeinsamen Elementen](https://vue-dnd-kit.dev/docs/guides/shared-lists) zu Gruppen, Kopieren und
 `createItem`.
 
 ## Der Drop
@@ -564,7 +564,7 @@ alten Platz verlassen hat. Beim Drop gibt die Bibliothek den geänderten Knoten 
 Pfaden sind Kopien, unberührte Teilbäume werden geteilt, und deine Knoten bleiben, wie sie sind.
 Für einen Store oder unveränderliche Daten übergib einen Getter, ruf `e.preventDefault()` auf und
 speichere `e.result` (siehe
-[Über einen Drop entscheiden](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
+[Über einen Drop entscheiden](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)).
 Kopien werden mit `withChildren(node, children)` erzeugt, standardmäßig `{ ...node }` mit den
 neuen Kindern; übergib für Klasseninstanzen deine eigene Funktion.
 
@@ -656,11 +656,11 @@ mit der Zeile, vor die es kommt.
 
 Ausgewählte Knoten bewegen sich gemeinsam als ein Block, jeder mit seinem Teilbaum, in
 Dokumentreihenfolge. Ein ausgewählter Knoten innerhalb eines anderen ausgewählten fährt im
-Teilbaum seines Elternknotens mit. Siehe [Multi-Drag und Auswahl](https://zizigy.github.io/docs/guides/multi-drag).
+Teilbaum seines Elternknotens mit. Siehe [Multi-Drag und Auswahl](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
-Alle Optionen stehen in der [makeSortableTree-API](https://zizigy.github.io/docs/api/make-sortable-tree). Für Bäume mit
-Tausenden von Zeilen siehe [Virtuelle Listen](https://zizigy.github.io/docs/guides/virtual-lists).
+Alle Optionen stehen in der [makeSortableTree-API](https://vue-dnd-kit.dev/docs/api/make-sortable-tree). Für Bäume mit
+Tausenden von Zeilen siehe [Virtuelle Listen](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

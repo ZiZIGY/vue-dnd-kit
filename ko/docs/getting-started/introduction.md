@@ -1,10 +1,10 @@
 ---
 title: "소개"
 description: "Vue DnD Kit은 Vue 3용 드래그 앤 드롭입니다. 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그, 드롭 영역을 애니메이션과 접근성까지 기본으로 제공합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit은 Vue 3용 드래그 앤 드롭입니다. 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그,
 복사, 드롭 영역을 지원하며, 애니메이션과 키보드 조작, 스크린 리더 안내를 기본으로 제공합니다.
@@ -210,7 +210,7 @@ Vuetify, 직접 만든 것)의 컴포넌트를 그대로 드래그할 수 있습
 
 v2에서 넘어오셨다면, API가 바뀌었습니다. `useDnDProvider`는 `useDnD`가 되었고, `makeConstraintArea`와
 `makeAutoScroll`은 `makeDragArea`로 합쳐졌습니다. 정렬 가능한 리스트는 이제 기본으로 들어 있습니다.
-[v2에서 마이그레이션](https://zizigy.github.io/docs/getting-started/migrating-from-v2)을 참고하세요.
+[v2에서 마이그레이션](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2)을 참고하세요.
 
 </tip>
 
@@ -220,9 +220,9 @@ v2에서 넘어오셨다면, API가 바뀌었습니다. `useDnDProvider`는 `use
 - 최신 브라우저: Chrome과 Edge 104+, Safari 15.4+, Firefox 104+.
 - SSR과 Nuxt에서 동작합니다. 오버레이와 라이브 리전은 클라이언트에서 마운트됩니다.
 
-다음 단계: [설치](https://zizigy.github.io/docs/getting-started/installation)한 다음, [빠른 시작](https://zizigy.github.io/docs/getting-started/quick-start)에서
+다음 단계: [설치](https://vue-dnd-kit.dev/docs/getting-started/installation)한 다음, [빠른 시작](https://vue-dnd-kit.dev/docs/getting-started/quick-start)에서
 첫 리스트를 만들어 보세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Décider d'un dépôt"
 description: "Accepter, refuser ou différer un dépôt — des règles pendant le glissement ou au relâchement, une partie d'un multi-drag, une boîte de dialogue, un serveur qui doit d'abord être d'accord, des moniteurs qui opposent leur veto, et les dépôts en dehors de toute cible."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/drop-decisions"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/drop-decisions"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Faites glisser une carte dans **Done**. Le dépôt attend votre réponse : déplacer la carte,
 continuer à la faire glisser ailleurs, ou annuler.
@@ -113,7 +113,7 @@ soit ne change, et sa réponse décide :
 Les listes et les arbres passent un `SortableDropEvent` : `keys`, `items`, `from`, `to`, `mode`,
 `sameList` et `result`, les nouveaux tableaux de chaque liste que le dépôt modifie. Les cibles
 de dépôt et les moniteurs reçoivent le `DnDEvent` générique : `active`, `over`, `position` et
-`source`. Voir les [événements](https://zizigy.github.io/docs/api/events).
+`source`. Voir les [événements](https://vue-dnd-kit.dev/docs/api/events).
 
 ## Une règle pendant le glissement, ou au relâchement
 
@@ -308,7 +308,7 @@ makeSortableList(list, {
 });
 ```
 
-Dans un [multi-drag](https://zizigy.github.io/docs/guides/multi-drag), les clés que vous renvoyez atterrissent ensemble
+Dans un [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag), les clés que vous renvoyez atterrissent ensemble
 et les autres reviennent à leur place. `onDrop` les voit ensuite dans `e.accepted` et
 `e.rejected`, et son `e.result` est le résultat final. Un tableau vide n'accepte rien : le dépôt
 est refusé.
@@ -631,8 +631,8 @@ const { items } = makeSortableList(dock, {
 
 Il est lu au dépôt : une ref ou un getter peut donc le changer. Une corbeille fait la même chose
 volontairement : `makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`. Voir le
-[glisser-déposer](https://zizigy.github.io/docs/guides/drag-and-drop).
+[glisser-déposer](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

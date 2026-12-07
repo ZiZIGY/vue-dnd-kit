@@ -1,10 +1,10 @@
 ---
 title: "Доска проекта"
 description: "Продуктовая доска в духе Linear и Trello — колонки, которые можно переставлять, WIP-лимиты, вопрос перед Done, множественное выделение с панелью выделения, фильтры, сквозь которые работают драги, корзина с Undo и панель карточки, чьи кнопки Status проигрывают настоящие драги."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Перетаскивайте карточки и колонки; клик открывает карточку, Ctrl/Cmd-клик выделяет её" name="board" title="Доска проекта">
 
@@ -168,12 +168,12 @@ tablets. Todo, position 6 of 6.»*, *«In review is full: its limit is 2 cards.�
 >
 ```
 
-Подробнее: [списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) ·
-[решение о броске](https://zizigy.github.io/docs/guides/drop-decisions) · [мульти-драг](https://zizigy.github.io/docs/guides/multi-drag) ·
-[оверлей](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[программные драги](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[доступность](https://zizigy.github.io/docs/guides/accessibility)
+Подробнее: [списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) ·
+[решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [мульти-драг](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[оверлей](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[программные драги](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[доступность](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

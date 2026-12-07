@@ -1,10 +1,10 @@
 ---
 title: "Списки с общими элементами"
 description: "Списки одной группы перемещают, копируют и меняют местами элементы — вся колонка принимает броски, pull и put решают, что входит и выходит, палитры копируют, а управляемые списки применяют каждый бросок к стору с историей отмены."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="Переносите истории между списками; выключите и включите зону сброса" name="sprint-planning">
 
@@ -228,7 +228,7 @@ const shortlist = reactive({
 
 Когда перетаскиваются несколько выделенных элементов разных типов, `acceptMode` говорит,
 должны ли пройти `put` `'all'` (по умолчанию) или `'some'` из них. С `'some'` прошедшие
-приземляются, а остальные летят обратно. См. [мульти-драг](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some).
+приземляются, а остальные летят обратно. См. [мульти-драг](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some).
 
 ### Одна группа на список
 
@@ -297,21 +297,21 @@ makeSortableList(list, {
 - В обоих случаях списку, из которого берётся элемент, нужен `clone`. Он должен вернуть копию
 с **новым ключом**. Без `clone` ничего не копируется.
 - У события броска `mode: 'copy'`, а `e.items` — это копии. Компонент оверлея тоже получает
-`mode`, чтобы показывать «+» при копировании (см. [оверлей](https://zizigy.github.io/docs/guides/overlay)).
+`mode`, чтобы показывать «+» при копировании (см. [оверлей](https://vue-dnd-kit.dev/docs/guides/overlay)).
 
 ## Обмен местами между списками
 
 Два списка одной группы, у которых обоих `behavior: 'swap'`, обмениваются элементами:
 перетаскиваемый элемент занимает место того, что под ним, а тот переходит в список
 перетаскиваемого. Ему должно быть разрешено покинуть свой список (`pull: true`) и войти в
-другой (`put`). Дежурный график в [сортируемых списках](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)
+другой (`put`). Дежурный график в [сортируемых списках](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)
 меняет местами элементы двух своих колонок.
 
 ## Обычные перетаскиваемые элементы
 
 Список принимает элементы, перетаскиваемые с `makeDraggable` (чип, шаблон, файл из дерева),
 если у него есть `createItem`. `group.put` решает и за них, с `from: null`. См.
-[обычные перетаскиваемые элементы в список](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list).
+[обычные перетаскиваемые элементы в список](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list).
 
 ## Бросок вне целей
 
@@ -379,7 +379,7 @@ makeSortableList(list, {
 
 `'remove'` сначала спрашивает `onBeforeDrop` списка. Затем `onDrop` списка выполняется с
 `to.index === -1`, а `e.result` содержит список без этих элементов. Корзина, которая принимает
-броски, работает так же: см. [зоны удаления](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones).
+броски, работает так же: см. [зоны удаления](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones).
 
 ## Управляемые списки
 
@@ -429,9 +429,9 @@ const undo = () => {
 ничего бы не изменилось.
 
 Чтобы сохранить на сервер до того, как бросок приземлится, или сначала спросить пользователя,
-см. [решение о броске](https://zizigy.github.io/docs/guides/drop-decisions). Все опции списка — в
-[API makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list).
+см. [решение о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions). Все опции списка — в
+[API makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

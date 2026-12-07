@@ -1,10 +1,10 @@
 ---
 title: "makeDraggable"
 description: "要素をドラッグ可能にします。自由にドラッグしたり、それを受け入れるドロップターゲットへドラッグしたりできます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/api/make-draggable"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/api/make-draggable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDraggable">
 
@@ -17,7 +17,7 @@ const el = useTemplateRef<HTMLElement>('el');
 const { isDragging } = makeDraggable(el, { id: 'card', type: 'card', data: { title } });
 ```
 
-[ドラッグ＆ドロップ](https://zizigy.github.io/docs/guides/drag-and-drop)を参照してください。並べ替え可能なアイテムもドラッグ可能な要素です：[`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) は同じオプションに加えて、さらに多くのオプションを受け付けます。
+[ドラッグ＆ドロップ](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)を参照してください。並べ替え可能なアイテムもドラッグ可能な要素です：[`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) は同じオプションに加えて、さらに多くのオプションを受け付けます。
 
 <example height="22rem" hint="各カードをドラッグしてみましょう。離すと元の位置に戻ります" name="draggable">
 
@@ -43,7 +43,7 @@ const { isDragging } = makeDraggable(el, { id: 'card', type: 'card', data: { tit
 
 ## ページの外へ
 
-`native` のドラッグがページの外へ運ぶもの。[ファイルとほかのアプリ](https://zizigy.github.io/docs/guides/native#out-of-the-page)を参照してください。
+`native` のドラッグがページの外へ運ぶもの。[ファイルとほかのアプリ](https://vue-dnd-kit.dev/docs/guides/native#out-of-the-page)を参照してください。
 
 <api-table name="NativeDragOptions">
 
@@ -53,4 +53,4 @@ const { isDragging } = makeDraggable(el, { id: 'card', type: 'card', data: { tit
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

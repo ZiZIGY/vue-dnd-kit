@@ -1,13 +1,13 @@
 ---
 title: "Changelog · Vue DnD Kit"
 description: "What each release brings, with live demos of what is new, and what to change when you upgrade."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/changelog"
 meta:
   "og:description": "What each release brings, with live demos of what is new, and what to change when you upgrade."
   "og:title": "Changelog · Vue DnD Kit"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Documentação/Changelog
 
@@ -23,38 +23,38 @@ Every release has a page here: what is new, with the demos that show it; what to
 npm i @vue-dnd-kit/core
 ```
 
-v3 follows semantic versioning: a minor or patch release changes no API you use, and what changes is said on its page. Coming from v2, see [**migrating from v2**](https://zizigy.github.io/vue-dnd-kit/pt/docs/getting-started/migrating-from-v2).
+v3 follows semantic versioning: a minor or patch release changes no API you use, and what changes is said on its page. Coming from v2, see [**migrating from v2**](https://vue-dnd-kit.dev/pt/docs/getting-started/migrating-from-v2).
 
 ## Releases
 
-[3.1.0](https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-1-0)
+[3.1.0](https://vue-dnd-kit.dev/pt/docs/changelog/v3-1-0)
 
 **3.1.0**
 
 Drags in other windows of the app: a popup, a detached panel, a Picture-in-Picture window, under the same provider.
 
-[3.0.0](https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0)
+[3.0.0](https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0)
 
 **3.0.0**
 
 v3 is stable: drag and drop, sortable lists and trees, multi-drag, files from other apps, the keyboard and screen readers, in one package.
 
-[3.0.0-beta.2](https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-2)
+[3.0.0-beta.2](https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-2)
 
 **3.0.0-beta.2**
 
 Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, filtered lists.
 
-[3.0.0-beta.1](https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog/v3-0-0-beta-1)
+[3.0.0-beta.1](https://vue-dnd-kit.dev/pt/docs/changelog/v3-0-0-beta-1)
 
 **3.0.0-beta.1**
 
 The first beta of v3: one package, sortable lists and trees, multi-drag, the keyboard and screen readers.
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://zizigy.github.io/vue-dnd-kit/pt#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"pt-BR","name":"Vue DnD Kit","url":"https://zizigy.github.io/vue-dnd-kit/pt","translationOfWork":{"@id":"https://zizigy.github.io/vue-dnd-kit#website"}},{"@id":"https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog#webpage","@type":"WebPage","description":"What each release brings, with live demos of what is new, and what to change when you upgrade.","name":"Changelog","url":"https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog","isPartOf":{"@id":"https://zizigy.github.io/vue-dnd-kit/pt#website"},"potentialAction":[{"@type":"ReadAction","target":["https://zizigy.github.io/vue-dnd-kit/pt/docs/changelog"]}]}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://vue-dnd-kit.dev/pt#website","@type":"WebSite","description":"Drag and drop for Vue 3: sortable lists, kanban boards, trees, multi-drag, animations and accessibility out of the box.","inLanguage":"pt-BR","name":"Vue DnD Kit","url":"https://vue-dnd-kit.dev/pt","translationOfWork":{"@id":"https://vue-dnd-kit.dev/#website"}},{"@id":"https://vue-dnd-kit.dev/pt/docs/changelog#webpage","@type":"WebPage","description":"What each release brings, with live demos of what is new, and what to change when you upgrade.","name":"Changelog","url":"https://vue-dnd-kit.dev/pt/docs/changelog","isPartOf":{"@id":"https://vue-dnd-kit.dev/pt#website"},"potentialAction":[{"@type":"ReadAction","target":["https://vue-dnd-kit.dev/pt/docs/changelog"]}]}]}
 ```
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

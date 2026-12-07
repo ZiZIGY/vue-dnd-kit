@@ -1,10 +1,10 @@
 ---
 title: "데이터 테이블"
 description: "작업 2,000개를 담은 Nuxt UI 테이블. 가상화되고 검색할 수 있으며, 행을 그립으로 드래그해 정렬합니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="작업을 그립으로 드래그하세요. 검색한 뒤 드래그해도 숨겨진 작업은 제자리를 지킵니다" name="ui-table" title="데이터 테이블">
 
@@ -86,7 +86,7 @@ makeSortableItem(() => grip.value?.closest('tr') ?? null, {
 - 들고 있는 행에서 멀리 스크롤하면, 그 행은 렌더링 범위를 벗어나 언마운트됩니다. 드래그는
 계속됩니다. 오버레이가 여전히 그 행을 보여 주고, 행은 초안이 정한 자리에 안착합니다. 직접 만든
 가상 리스트라면 `rangeExtractor`로 그 행을 마운트된 채로 둘 수 있습니다
-([가상 리스트](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual) 참고). 테이블은 행을 스페이서 행
+([가상 리스트](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual) 참고). 테이블은 행을 스페이서 행
 사이에 배치하는데, 그곳에서는 다른 행에서 멀리 떨어져 렌더링된 행이 다른 행들을 밀어내므로 이
 테이블은 그 행을 놓아 줍니다.
 
@@ -175,11 +175,11 @@ Tab으로 작업의 그립에 가서 <kbd value="Space">
 되돌립니다. 행에는 `label`이 있고 리스트에도 있습니다. 스크린 리더는 key가 아니라 "Fix the login
 form dropped at position 3 of 2000 in Tasks."를 듣습니다.
 
-더 읽어 보기: [가상 리스트](https://zizigy.github.io/docs/guides/virtual-lists) ·
-[항목 일부만 보여 주기](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) ·
-[스타일링: Tailwind와 UI 키트](https://zizigy.github.io/docs/guides/styling#tailwind-css) ·
-[접근성](https://zizigy.github.io/docs/guides/accessibility)
+더 읽어 보기: [가상 리스트](https://vue-dnd-kit.dev/docs/guides/virtual-lists) ·
+[항목 일부만 보여 주기](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) ·
+[스타일링: Tailwind와 UI 키트](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) ·
+[접근성](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

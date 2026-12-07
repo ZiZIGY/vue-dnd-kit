@@ -1,10 +1,10 @@
 ---
 title: "Оверлей"
 description: "Что следует за указателем во время драга — клон по умолчанию и как его стилизовать, компоненты оверлея, которые меняются по ходу драга, несколько элементов сразу, его размер и где он рендерится."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Пока вы перетаскиваете, за указателем следует блок — **оверлей**. Сам перетаскиваемый
 элемент остаётся на месте, как слот, в который он приземлится. При броске оверлей летит в
@@ -125,7 +125,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/overlay"
 Блок двигается через `transform` и получает размер как `width` и `height`: стилизуйте то, что
 внутри него, а не сам блок. Клон заполняет его, с `width: 100%`, `height: 100%` и
 `transform: none` на своём корне: поворачивайте и увеличивайте его свойствами `rotate` и `scale`, которые
-анимируют и переходы, и ключевые кадры. Рецепты — в [анимациях](https://zizigy.github.io/docs/guides/animations).
+анимируют и переходы, и ключевые кадры. Рецепты — в [анимациях](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Компоненты оверлея
 
@@ -480,7 +480,7 @@ makeSortableList(listRef, {
 - У драга с `overlay: false` нет оверлея ни над какой целью.
 
 Папки к тому же приземляют плашку по-своему — в иконку папки: у цели тоже может быть
-`overDropAnimation`. См. [анимации](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target).
+`overDropAnimation`. См. [анимации](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target).
 
 ## Куда пойдёт бросок: `to`
 
@@ -529,7 +529,7 @@ const where = computed(() => (props.to ? pathOf(menu.value, props.to.parentKey) 
 3. `overlay` его списка или дерева.
 4. Слот `#overlay` провайдера, если он что-то рендерит.
 5. Стандартный клон. При мульти-драге — колонка или стопка клонов: см.
-[мульти-драг](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay).
+[мульти-драг](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay).
 
 Есть ли у драга оверлей вообще (`overlay: false`), решается в его начале. Какой компонент
 показывается, читается на лету: его меняет ref, переключённый посреди драга, а также вход в
@@ -584,13 +584,13 @@ const fan = computed(() =>
 свойство `rotate`): приземление по пути его снимает. Внешний вид элемента (скругления, тень)
 задавайте на самом превью, как это делает `class="face"`: обёртки остаются в блоке.
 
-В [руководстве по мульти-драгу](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items)
+В [руководстве по мульти-драгу](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items)
 есть оверлей, который показывает счётчик и заголовки вместо клонов.
 
 ## Размер: `overlayFit`
 
 Над списком с элементами другого размера блок принимает размер слота, в который приземлится.
-Это переключает `overlayFit` провайдера; на [странице DnDProvider](https://zizigy.github.io/docs/api/dnd-provider) есть
+Это переключает `overlayFit` провайдера; на [странице DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider) есть
 демо с узким и широким списками.
 
 <table>
@@ -660,7 +660,7 @@ flex-ряд, как у задач в том демо, выглядит прав�
 Провайдер телепортирует оверлей в `body`. Модальный `<dialog>` (открытый через `showModal()`)
 находится в верхнем слое, над всем в `body`, поэтому оверлей там был бы скрыт под ним.
 Направьте `overlayTo` на селектор или элемент внутри диалога. На
-[странице DnDProvider](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders) есть диалог, чтобы
+[странице DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders) есть диалог, чтобы
 попробовать с этим и без этого:
 
 ```vue [index.vue]
@@ -706,10 +706,10 @@ const style = computed(() =>
 );
 ```
 
-См. [drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay). Как приземляется драг с
+См. [drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay). Как приземляется драг с
 блоком, задаёт его `dropAnimation`: цели (`overDropAnimation`), элемента (или его списка) или провайдера. См.
-[анимации](https://zizigy.github.io/docs/guides/animations#the-drop).
+[анимации](https://vue-dnd-kit.dev/docs/guides/animations#the-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "센서"
 description: "입력을 드래그로 바꾸는 것. 내장 포인터 센서와 키보드 센서, 그리고 직접 센서를 만드는 API."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/sensors"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/sensors"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ```ts
 import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd-kit/core';
@@ -18,7 +18,7 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 센서가 알리는 것은 "이 항목을 여기서부터 드래그"라는 요청, 그다음 어디로 움직였는지, 그리고
 드롭했는지 취소되었는지뿐입니다. 나머지(무엇을 드래그할 수 있는지, 활성화, 한 번에 하나의 드래그)는
-프로바이더가 검사합니다. [센서와 프로그래밍 방식 드래그](https://zizigy.github.io/docs/guides/sensors)를 참고하세요.
+프로바이더가 검사합니다. [센서와 프로그래밍 방식 드래그](https://vue-dnd-kit.dev/docs/guides/sensors)를 참고하세요.
 
 아래에서는 작은 커스텀 센서(`useSensor`로 실행)가 프로바이더의 기본 센서와 함께, 미니맵에서 보드 위의
 도형을 드래그합니다.
@@ -97,4 +97,4 @@ import { defineSensor, useSensor, pointerSensor, keyboardSensor } from '@vue-dnd
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

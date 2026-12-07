@@ -1,10 +1,10 @@
 ---
 title: "インストール"
 description: "Vue または Nuxt のプロジェクトにコアパッケージを追加し、必要に応じてプログラムによるドラッグと DevTools のためのオプションパッケージを追加します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/getting-started/installation"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/getting-started/installation"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## コアパッケージ
 
@@ -107,4 +107,4 @@ npx skills add ZiZIGY/vue-dnd-kit
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

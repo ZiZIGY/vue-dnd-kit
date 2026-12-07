@@ -1,10 +1,10 @@
 ---
 title: "Glisser-déposer"
 description: "Le glissement libre avec makeDraggable et les cibles de dépôt avec makeDroppable — des cibles typées qui acceptent certains glissements et en refusent d'autres, un plan d'appartement, des corbeilles, des dossiers dans une liste, et des éléments simples qu'une liste accueille."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/drag-and-drop"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/drag-and-drop"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Utilisez `makeDraggable` et `makeDroppable` pour tout ce qui n'est pas une liste triable : des
 déchets dans des poubelles, des meubles sur un plan, des fichiers dans des dossiers, une
@@ -301,7 +301,7 @@ les garde à jour.
 
 Les boutons, les champs et les autres enfants interactifs ne démarrent pas de glissement au
 pointeur : ils continuent donc de fonctionner à l'intérieur d'un élément déplaçable. Toutes les
-options se trouvent dans l'[API de makeDraggable](https://zizigy.github.io/docs/api/make-draggable).
+options se trouvent dans l'[API de makeDraggable](https://vue-dnd-kit.dev/docs/api/make-draggable).
 
 ## Une cible de dépôt
 
@@ -396,7 +396,7 @@ const { isOver, isAccepting } = makeDroppable(el, {
 `isOver` sans `isAccepting` signifie que le glissement est au-dessus d'une cible qui le refuse.
 Montrez-le, comme le font les poubelles ci-dessus : un dépôt à cet endroit est annulé et l'item
 revient à sa place. Les poubelles qui ne peuvent pas accepter l'item s'estompent pendant son
-trajet ; d'autres idées dans le [style](https://zizigy.github.io/docs/guides/styling#drop-targets-yes-and-no).
+trajet ; d'autres idées dans le [style](https://vue-dnd-kit.dev/docs/guides/styling#drop-targets-yes-and-no).
 
 <table>
 <thead>
@@ -609,7 +609,7 @@ changer.
 
 Quand plusieurs items sont glissés à la fois, `acceptMode` indique combien doivent convenir :
 `'all'` (par défaut) ou `'some'`. Avec `'some'`, renvoyez depuis `onBeforeDrop` les ids à garder,
-et les autres reviennent à leur place. Voir les [décisions de dépôt](https://zizigy.github.io/docs/guides/drop-decisions).
+et les autres reviennent à leur place. Voir les [décisions de dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Le dépôt
 
@@ -764,8 +764,8 @@ const drop = (bin: string, id: Key) => (place[String(id)] = bin);
 `active.ids` contient tous les ids glissés, en commençant par celui qui a été saisi. L'ordre est
 `onBeforeDrop` (décider), `onDrop` (appliquer), puis le `drag-end` du provider. Pour entendre
 tous les glissements de la page au même endroit, utilisez `useDnDMonitor` (voir
-[le provider](https://zizigy.github.io/docs/guides/provider)). Pour demander avant un dépôt, prolonger le glissement ou
-n'accepter que certains items, voir les [décisions de dépôt](https://zizigy.github.io/docs/guides/drop-decisions).
+[le provider](https://vue-dnd-kit.dev/docs/guides/provider)). Pour demander avant un dépôt, prolonger le glissement ou
+n'accepter que certains items, voir les [décisions de dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions).
 
 ## Le laisser là où il a été déposé
 
@@ -806,7 +806,7 @@ de son padding, défilement compris : la bordure de la pièce, ses murs, ne com
 
 Ne calculez pas l'emplacement à partir de `active.rect` et `delta` : cela ignore la bordure et le
 défilement de la cible. Les grilles, les limites et le verrouillage d'axe pour ce genre de
-tableaux se trouvent dans les [contraintes](https://zizigy.github.io/docs/guides/constraints).
+tableaux se trouvent dans les [contraintes](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -840,7 +840,7 @@ déplacé depuis le début du glissement, si bien qu'il reste sous le pointeur q
 rogne, et son contexte d'empilement décide de ce au-dessus de quoi il passe. L'overlay n'a
 aucun de ces deux problèmes.
 
-Pour un aperçu personnalisé à la place de la copie, voir [l'overlay](https://zizigy.github.io/docs/guides/overlay).
+Pour un aperçu personnalisé à la place de la copie, voir [l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ## Corbeilles
 
@@ -869,7 +869,7 @@ là où il était.
 liste sans les items.
 - L'overlay rétrécit dans la zone, puisque l'item n'est plus affiché nulle part.
 - Une liste peut aussi retirer ce qui est déposé en dehors de tout : voir
-[`dropOutside`](https://zizigy.github.io/docs/guides/shared-lists#dropping-outside).
+[`dropOutside`](https://vue-dnd-kit.dev/docs/guides/shared-lists#dropping-outside).
 
 <note>
 
@@ -924,7 +924,7 @@ revenir à sa place.
 ne bouge sous le pointeur. L'emplacement reçoit alors `data-dnd-placeholder="into"` : le dépôt
 n'y va pas, masquez-le donc si vous le souhaitez (`[data-dnd-placeholder='into'] { opacity: 0 }`).
 
-Le [gestionnaire de fichiers](https://zizigy.github.io/docs/examples/file-manager) fait la même chose dans une grille,
+Le [gestionnaire de fichiers](https://vue-dnd-kit.dev/docs/examples/file-manager) fait la même chose dans une grille,
 avec des dossiers imbriqués.
 
 ## Des éléments déplaçables simples dans une liste
@@ -989,7 +989,7 @@ un glissement de plusieurs fichiers est refusé.
 
 Les listes acceptent aussi des fichiers, des liens et du texte, et leur font de la place pendant
 qu'ils sont tenus. Les items peuvent aussi quitter la page, vers une autre application ou une
-autre de vos fenêtres : voir [fichiers et autres applications](https://zizigy.github.io/docs/guides/native).
+autre de vos fenêtres : voir [fichiers et autres applications](https://vue-dnd-kit.dev/docs/guides/native).
 
 <tip>
 
@@ -1079,8 +1079,8 @@ makeDraggable(el, { id: () => props.waste.id, type: () => props.waste.type, keyb
 ```
 
 Les touches peuvent être réassignées sur le provider. Plus de détails dans
-l'[accessibilité](https://zizigy.github.io/docs/guides/accessibility).
+l'[accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

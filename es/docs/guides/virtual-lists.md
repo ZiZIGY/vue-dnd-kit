@@ -1,10 +1,10 @@
 ---
 title: "Listas virtuales"
 description: "Ordena miles de filas con TanStack Virtual o con useVirtualList de VueUse — dale el borrador al virtualizador, usa el id como clave de las filas y mantén montada la fila arrastrada."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/es/docs/guides/virtual-lists"
+canonical_url: "https://vue-dnd-kit.dev/es/docs/guides/virtual-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 La ordenación se basa en los datos: el borrador `items` es un array nuevo en cada reordenación,
 las filas tienen como clave su ítem y las animaciones solo necesitan las filas montadas. Así que
@@ -416,8 +416,8 @@ receta de TanStack con `rangeExtractor`. La lista te dice qué fila es:
 
 `makeSortableTree` devuelve un `items` plano con las filas visibles, así que un árbol se
 virtualiza como una lista: con `node.key` como clave, y con `activeIndex` y `activeKey` indicando
-la fila que hay que mantener montada. Consulta [Árboles](https://zizigy.github.io/docs/guides/trees).
+la fila que hay que mantener montada. Consulta [Árboles](https://vue-dnd-kit.dev/docs/guides/trees).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

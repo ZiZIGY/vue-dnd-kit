@@ -1,10 +1,10 @@
 ---
 title: "ページビルダー"
 description: "ドラッグ＆ドロップで組み立てるランディングページ。ページの上で本物の姿に変わるパレットのセクション、列の間を移る要素、同じデータを使うレイヤーツリー、その場での編集、デバイス幅、元に戻す操作。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="セクションや要素をページにドラッグしてみましょう。テキストをダブルクリックすると編集できます" name="page-builder" title="ページビルダー">
 
@@ -176,8 +176,8 @@ useDnDMonitor({ onDragEnd: () => builder.commit() });
 
 元に戻す操作はスナップショットを戻します。リストは `animateChanges` がオンなので、スナップショットで動いたものはそこへスライドし、ツールバーで上下に動かしたセクションも同じです。追加されたセクションはフェードインし、削除されたセクションはフェードアウトします。
 
-さらに読む：[並べ替え可能なリスト](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) · [アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists) · [ツリー](https://zizigy.github.io/docs/guides/trees) · [オーバーレイ](https://zizigy.github.io/docs/guides/overlay) · [アニメーション](https://zizigy.github.io/docs/guides/animations) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[並べ替え可能なリスト](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) · [アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [ツリー](https://vue-dnd-kit.dev/docs/guides/trees) · [オーバーレイ](https://vue-dnd-kit.dev/docs/guides/overlay) · [アニメーション](https://vue-dnd-kit.dev/docs/guides/animations) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

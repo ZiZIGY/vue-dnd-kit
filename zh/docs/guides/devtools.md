@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Vue DevTools 和 Nuxt DevTools 中的 Vue DnD Kit 标签页——实时小地图、能真正拖拽的摇杆、实时编辑选项，以及每次拖拽的日志。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` 在 Vue DevTools（`vite-plugin-vue-devtools`）和 Nuxt DevTools 中添加一个 **Vue DnD Kit** 标签页。它在实时小地图中显示页面上的每个列表、树和放置目标，用摇杆拖拽任意项，在应用运行时编辑选项，并记录每次拖拽做了什么。它只在开发环境中工作：它的任何部分都不会进入生产构建。
 
@@ -213,9 +213,9 @@ app.mount('#app');
 
 选择一个项——在地图上、在注册表中，或用 **⌖ Pick**，它会接管页面上对可拖拽元素的下一次按下，而不让按下产生作用——然后推动摇杆的旋钮。项被拿起并朝那个方向移动，旋钮离中心越远，移动越快。松开它就停下；**Drop** 和 **Cancel** 结束拖拽。
 
-这是一个名为 `devtools` 的传感器发起的真正的指针拖拽，基于公开的[传感器 API](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) 实现：列表在它下方排序，容器在边缘自动滚动，`onBeforeDrop` 和 `onDrop` 像任何拖拽一样运行。禁用的项不会被拿起。页面发起的键盘拖拽也可以操控。
+这是一个名为 `devtools` 的传感器发起的真正的指针拖拽，基于公开的[传感器 API](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) 实现：列表在它下方排序，容器在边缘自动滚动，`onBeforeDrop` 和 `onDrop` 像任何拖拽一样运行。禁用的项不会被拿起。页面发起的键盘拖拽也可以操控。
 
-可排序列表的项还有按钮：上移、下移、移到开头、移到末尾、移到同一分组的另一个列表。每个按钮都是一次 [`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) 键盘拖拽。摇杆下方是浮层所显示内容的一个放大副本。
+可排序列表的项还有按钮：上移、下移、移到开头、移到末尾、移到同一分组的另一个列表。每个按钮都是一次 [`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) 键盘拖拽。摇杆下方是浮层所显示内容的一个放大副本。
 
 <table>
 <thead>
@@ -662,4 +662,4 @@ provider 向页面一侧安装的一个钩子报告。在有标签页观察该�
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

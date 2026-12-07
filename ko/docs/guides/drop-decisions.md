@@ -1,10 +1,10 @@
 ---
 title: "드롭 결정하기"
 description: "드롭을 받거나, 거부하거나, 미룹니다. 드래그 중이나 놓을 때의 규칙, 멀티 드래그의 일부, 다이얼로그, 먼저 동의해야 하는 서버, 거부권을 가진 모니터, 모든 대상 밖의 드롭까지."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/drop-decisions"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/drop-decisions"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 카드를 **Done**으로 드래그해 보세요. 드롭이 답을 기다립니다. 카드를 옮기거나, 다른 곳으로 계속
 드래그하거나, 취소할 수 있습니다.
@@ -111,7 +111,7 @@ makeSortableList(listRef, {
 
 리스트와 트리는 `SortableDropEvent`를 넘깁니다. `keys`, `items`, `from`, `to`, `mode`, `sameList`,
 그리고 드롭이 바꾸는 모든 리스트의 새 배열인 `result`입니다. 드롭 대상과 모니터는 범용 `DnDEvent`를
-받습니다. `active`, `over`, `position`, `source`입니다. [이벤트](https://zizigy.github.io/docs/api/events)를 참고하세요.
+받습니다. `active`, `over`, `position`, `source`입니다. [이벤트](https://vue-dnd-kit.dev/docs/api/events)를 참고하세요.
 
 ## 드래그 중의 규칙, 놓을 때의 규칙
 
@@ -303,7 +303,7 @@ makeSortableList(list, {
 });
 ```
 
-[멀티 드래그](https://zizigy.github.io/docs/guides/multi-drag)에서는 반환한 key의 항목이 함께 안착하고, 나머지는 원래 자리로
+[멀티 드래그](https://vue-dnd-kit.dev/docs/guides/multi-drag)에서는 반환한 key의 항목이 함께 안착하고, 나머지는 원래 자리로
 돌아갑니다. 그다음 `onDrop`은 이를 `e.accepted`와 `e.rejected`로 보고, `e.result`는 최종 결과입니다.
 빈 배열은 아무것도 받지 않으므로 드롭이 거부됩니다.
 
@@ -615,8 +615,8 @@ const { items } = makeSortableList(dock, {
 
 드롭할 때 읽으므로 ref나 getter로 바꿀 수 있습니다. 휴지통 영역은 같은 일을 의도적으로 합니다.
 `makeDroppable(trash, { onDrop: (e) => e.source?.remove() })`.
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop)을 참고하세요.
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)을 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

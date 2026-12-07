@@ -1,10 +1,10 @@
 ---
 title: "ツリー"
 description: "makeSortableTree によるアウトライン、メニュー、組織図、バックログ——深さ付きのフラットな形で描画し、横方向のドラッグや行へのホバーでネストし、ルール、折りたたまれたノード、挿入ライン、同じグループのリストに対応します。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/guides/trees"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/guides/trees"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ツリーは、行が深さを持つ並べ替え可能なリストです。セクションを左右にドラッグすると階層が変わり、別のセクションの中央に重ねて保つとその中にドロップされます。番号はドラッグに追従します。
 
@@ -502,7 +502,7 @@ makeSortableTree(root, {
 });
 ```
 
-グループ、コピー、`createItem` については[アイテムを共有するリスト](https://zizigy.github.io/docs/guides/shared-lists)を参照してください。
+グループ、コピー、`createItem` については[アイテムを共有するリスト](https://vue-dnd-kit.dev/docs/guides/shared-lists)を参照してください。
 
 ## ドロップ
 
@@ -519,7 +519,7 @@ makeSortableTree(root, {
 
 `to.index` は新しい兄弟の中での位置で、ノードが元の場所を離れた後で数えます。ドロップ時に、ライブラリは変化したノードに新しい子を設定し（`setChildren`）、新しいルート配列を ref に書き込みます。
 
-`e.result.get(treeId)` は新しいルート配列としての新しいツリーです。変化した経路上のノードはコピーで、変わっていないサブツリーは共有され、あなたのノードはそのままです。ストアやイミュータブルなデータでは、ゲッターを渡し、`e.preventDefault()` を呼んで `e.result` を保存してください（[ドロップの判断](https://zizigy.github.io/docs/guides/drop-decisions#stores-and-servers-controlled-lists)を参照）。コピーは `withChildren(node, children)` で作られ、デフォルトは新しい子を持つ `{ ...node }` です。クラスのインスタンスには独自の関数を渡してください。
+`e.result.get(treeId)` は新しいルート配列としての新しいツリーです。変化した経路上のノードはコピーで、変わっていないサブツリーは共有され、あなたのノードはそのままです。ストアやイミュータブルなデータでは、ゲッターを渡し、`e.preventDefault()` を呼んで `e.result` を保存してください（[ドロップの判断](https://vue-dnd-kit.dev/docs/guides/drop-decisions#stores-and-servers-controlled-lists)を参照）。コピーは `withChildren(node, children)` で作られ、デフォルトは新しい子を持つ `{ ...node }` です。クラスのインスタンスには独自の関数を渡してください。
 
 ## キーボードとマルチドラッグ
 
@@ -599,10 +599,10 @@ makeSortableTree(root, {
 
 インジケーターモードでは、矢印キーは代わりにラインを動かします。ツリーの隣のリストやテンプレートからは、ツリーに向かう矢印キーでアイテムが取り込まれ、その前に入る行と同じ階層に置かれます。
 
-選択されたノードは、それぞれのサブツリーとともに、ドキュメント順に 1 つのかたまりとして一緒に動きます。選択されたノードの中にある選択されたノードは、親のサブツリーに乗って一緒に動きます。[マルチドラッグ](https://zizigy.github.io/docs/guides/multi-drag)を参照してください。
+選択されたノードは、それぞれのサブツリーとともに、ドキュメント順に 1 つのかたまりとして一緒に動きます。選択されたノードの中にある選択されたノードは、親のサブツリーに乗って一緒に動きます。[マルチドラッグ](https://vue-dnd-kit.dev/docs/guides/multi-drag)を参照してください。
 
-すべてのオプションは [makeSortableTree API](https://zizigy.github.io/docs/api/make-sortable-tree) にあります。数千行のツリーについては[仮想リスト](https://zizigy.github.io/docs/guides/virtual-lists)を参照してください。
+すべてのオプションは [makeSortableTree API](https://vue-dnd-kit.dev/docs/api/make-sortable-tree) にあります。数千行のツリーについては[仮想リスト](https://vue-dnd-kit.dev/docs/guides/virtual-lists)を参照してください。
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

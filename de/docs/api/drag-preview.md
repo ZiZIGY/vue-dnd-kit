@@ -1,10 +1,10 @@
 ---
 title: "DragPreview und Overlay-Props"
 description: "Der Klon eines gezogenen Elements, für eigene Overlays, die mehrere Elemente selbst anordnen – und die Props, die Overlay-Komponenten bekommen."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/de/docs/api/drag-preview"
+canonical_url: "https://vue-dnd-kit.dev/de/docs/api/drag-preview"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="29rem" hint="Wähle Kacheln aus und ziehe eine davon. Alt kopiert" name="api-drag-preview">
 
@@ -38,7 +38,7 @@ Klone werden beim Aufnehmen erstellt: vom gegriffenen Element und von den andere
 Drop-Reihenfolge daneben liegen, so viele wie `overlayPreviews` des Providers (standardmäßig 5).
 Für jedes andere Element rendert `DragPreview` seinen Default-Slot oder nichts. Beim Drop fliegt
 jede Vorschau zu ihrem eigenen Element; bei einem Drop in eine Zone (einen Ordner, einen Papierkorb)
-gehen die Vorschauen eine nach der anderen hinein. Siehe den Leitfaden [Das Overlay](https://zizigy.github.io/docs/guides/overlay).
+gehen die Vorschauen eine nach der anderen hinein. Siehe den Leitfaden [Das Overlay](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 <api-table name="DragPreviewProps">
 
@@ -71,4 +71,4 @@ Elementen, Listen und Bäumen) und der Slot `#overlay` des Providers bekommen.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

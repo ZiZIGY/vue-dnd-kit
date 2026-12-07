@@ -1,10 +1,10 @@
 ---
 title: "Listas que compartilham itens"
 description: "Listas de um mesmo grupo movem, copiam e trocam itens — a coluna inteira recebe drops, pull e put decidem o que entra e o que sai, paletas copiam, e listas controladas aplicam cada drop a uma store com histórico de desfazer."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="Mova histórias entre as listas; desligue e ligue a área de drop" name="sprint-planning">
 
@@ -224,7 +224,7 @@ com o motivo no cabeçalho.
 
 Quando vários itens selecionados de tipos diferentes são arrastados, `acceptMode` diz se
 `'all'` (padrão) ou `'some'` deles precisam passar no `put`. Com `'some'`, os que passam pousam e
-os outros voltam ao lugar. Veja [multi-drag](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some).
+os outros voltam ao lugar. Veja [multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some).
 
 ### Um grupo por lista
 
@@ -291,21 +291,21 @@ makeSortableList(list, {
 - De qualquer forma, a lista de onde o item vem precisa de `clone`. Ele precisa retornar a cópia
 com uma **key nova**. Sem `clone`, nada é copiado.
 - O evento de drop tem `mode: 'copy'`, e `e.items` são as cópias. Um componente de overlay também
-recebe `mode`, para mostrar um "+" ao copiar (veja [o overlay](https://zizigy.github.io/docs/guides/overlay)).
+recebe `mode`, para mostrar um "+" ao copiar (veja [o overlay](https://vue-dnd-kit.dev/docs/guides/overlay)).
 
 ## Trocar de lugar entre listas
 
 Duas listas de um mesmo grupo que têm `behavior: 'swap'` trocam itens entre si: o item arrastado
 ocupa o lugar daquele sob o ponteiro, e este vai para a lista do item arrastado. Ele precisa ter
 permissão para sair da sua lista (`pull: true`) e para entrar na outra (`put`). O rodízio de
-plantão em [listas ordenáveis](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift) troca itens
+plantão em [listas ordenáveis](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift) troca itens
 entre as suas duas colunas.
 
 ## Draggables simples
 
 Uma lista recebe itens arrastados com `makeDraggable` (um chip, um modelo, um arquivo de uma
 árvore) quando tem `createItem`. `group.put` também decide sobre eles, com `from: null`. Veja
-[draggables simples em uma lista](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list).
+[draggables simples em uma lista](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list).
 
 ## Soltar fora
 
@@ -374,7 +374,7 @@ lista:
 
 `'remove'` consulta primeiro o `onBeforeDrop` da lista. Depois, o `onDrop` da lista roda com
 `to.index === -1`, e `e.result` contém a lista sem os itens. Uma lixeira que recebe drops funciona
-do mesmo jeito: veja [lixeiras](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones).
+do mesmo jeito: veja [lixeiras](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones).
 
 ## Listas controladas
 
@@ -424,9 +424,9 @@ as listas ficam como estavam e os itens voltam ao lugar.
 biblioteca: nada mudaria.
 
 Para salvar em um servidor antes de o drop pousar, ou para perguntar ao usuário primeiro, veja
-[decidindo um drop](https://zizigy.github.io/docs/guides/drop-decisions). Todas as opções de lista estão na
-[API do makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list).
+[decidindo um drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions). Todas as opções de lista estão na
+[API do makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

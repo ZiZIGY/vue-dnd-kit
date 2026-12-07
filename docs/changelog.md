@@ -1,10 +1,10 @@
 ---
 title: "Changelog"
 description: "What each release brings, with live demos of what is new, and what to change when you upgrade."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/changelog"
+canonical_url: "https://vue-dnd-kit.dev/docs/changelog"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Every release has a page here: what is new, with the demos that show it; what to change when
 you upgrade; and every change. The same notes go to its
@@ -16,7 +16,7 @@ npm i @vue-dnd-kit/core
 ```
 
 v3 follows semantic versioning: a minor or patch release changes no API you use, and what
-changes is said on its page. Coming from v2, see [migrating from v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+changes is said on its page. Coming from v2, see [migrating from v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 ## Releases
 
@@ -52,4 +52,4 @@ screen readers.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

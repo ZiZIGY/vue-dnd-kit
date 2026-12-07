@@ -1,10 +1,10 @@
 ---
 title: "The overlay"
 description: "What follows the pointer while you drag — the default clone and how to style it, overlay components that change as you drag, several items at once, its size, and where it renders."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 While you drag, a box follows the pointer: the **overlay**. The dragged element itself
 stays where it was, as the slot it will land in. On drop, the overlay flies to that slot
@@ -125,7 +125,7 @@ A lifted look while dragging, gone as it lands:
 The box moves with `transform` and takes its size as `width` and `height`: style what is
 inside it, not the box. The clone fills it, with `width: 100%`, `height: 100%` and
 `transform: none` set on its root: turn or grow it with the `rotate` and `scale` properties, which
-transitions and keyframes both animate. Recipes in [animations](https://zizigy.github.io/docs/guides/animations).
+transitions and keyframes both animate. Recipes in [animations](https://vue-dnd-kit.dev/docs/guides/animations).
 
 ## Overlay components
 
@@ -480,7 +480,7 @@ as it lands play to their end, for two seconds at most.
 - A drag with `overlay: false` has no overlay over any target.
 
 The folders also land the pill their own way, into the folder's icon: a target can have an
-`overDropAnimation` too. See [animations](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target).
+`overDropAnimation` too. See [animations](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target).
 
 ## Where the drop would go: `to`
 
@@ -528,7 +528,7 @@ and it accepts the drag. What would show otherwise is its default slot.
 3. Its list's or tree's `overlay`.
 4. The provider's `#overlay` slot, unless it renders nothing.
 5. The default clone. In a multi-drag, a column or a pile of clones: see
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay).
 
 Whether a drag has an overlay at all (`overlay: false`) is decided when it starts. Which
 component shows is read live: a ref switched mid-drag swaps it, and so does entering or
@@ -582,13 +582,13 @@ item's slot on drop. Turn its wrappers with `transform` (not the `rotate` proper
 landing undoes it on the way. Put the item's look (corners, shadow) on the preview
 itself, as `class="face"` does: the wrappers stay in the box.
 
-The [multi-drag guide](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items) has an
+The [multi-drag guide](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items) has an
 overlay that shows a count and the titles instead of the clones.
 
 ## Size: `overlayFit`
 
 Over a list of other sizes, the box takes the size of the slot it will land in. The provider's
-`overlayFit` switches it; the [DnDProvider page](https://zizigy.github.io/docs/api/dnd-provider) has a demo with a
+`overlayFit` switches it; the [DnDProvider page](https://vue-dnd-kit.dev/docs/api/dnd-provider) has a demo with a
 narrow and a wide list.
 
 <table>
@@ -658,7 +658,7 @@ to the look of the list it is over, and it fills the box at any size.
 The provider teleports the overlay to `body`. A modal `<dialog>` (opened with
 `showModal()`) sits on the top layer, above everything in `body`, so an overlay there would
 be hidden under it. Point `overlayTo` at a selector or an element inside the dialog. The
-[DnDProvider page](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders) has a dialog to try it
+[DnDProvider page](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders) has a dialog to try it
 with and without:
 
 ```vue [index.vue]
@@ -704,11 +704,11 @@ const style = computed(() =>
 );
 ```
 
-See [drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay). How a drag with a box
+See [drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay). How a drag with a box
 lands is its `dropAnimation`: the drop target's (`overDropAnimation`), the item's (or its list's), or the
 provider's. See
-[animations](https://zizigy.github.io/docs/guides/animations#the-drop).
+[animations](https://vue-dnd-kit.dev/docs/guides/animations#the-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

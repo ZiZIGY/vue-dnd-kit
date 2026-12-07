@@ -1,10 +1,10 @@
 ---
 title: "周日历"
 description: "一个周计划工具——在各天和各个刻钟之间移动日程，拖动边缘拉伸，在空白时间上画出新日程，改为全天日程，从任务列表安排日程，并且可以撤销。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/zh/docs/examples/calendar"
+canonical_url: "https://vue-dnd-kit.dev/zh/docs/examples/calendar"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="44rem" hint="移动或拉伸一个日程，或在空白时间上画出一个" name="calendar" title="周日历">
 
@@ -151,8 +151,8 @@ useDnDMonitor({
 
 `index.vue` 中 provider 的 `announcements` 说明拿起了什么以及如何移动它；方向键改变时间时，这一周会说出时间（“Tuesday, 10:30 to 11:15”），提示消息则说明放置改变了什么。在获得焦点的日程上，Delete 删除它，Ctrl+Z 撤销任何改动。
 
-延伸阅读：[自定义修饰器](https://zizigy.github.io/docs/guides/constraints#your-own-modifier) · [页面某一部分的规则](https://zizigy.github.io/docs/guides/constraints#rules-for-a-part-of-the-page) · [放在哪就留在哪](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [不使用浮层](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay) · [浮层组件](https://zizigy.github.io/docs/guides/overlay#overlay-components) · [无障碍](https://zizigy.github.io/docs/guides/accessibility)
+延伸阅读：[自定义修饰器](https://vue-dnd-kit.dev/docs/guides/constraints#your-own-modifier) · [页面某一部分的规则](https://vue-dnd-kit.dev/docs/guides/constraints#rules-for-a-part-of-the-page) · [放在哪就留在哪](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped) · [不使用浮层](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay) · [浮层组件](https://vue-dnd-kit.dev/docs/guides/overlay#overlay-components) · [无障碍](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

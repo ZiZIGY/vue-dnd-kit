@@ -1,10 +1,10 @@
 ---
 title: "Провайдер"
 description: "DnDProvider отвечает за каждый драг под собой. Он находит цель, запускает драги, прокручивает и сообщает useDnD и useDnDMonitor обо всём, что происходит."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/provider"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/provider"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## Один провайдер на приложение
 
@@ -552,7 +552,7 @@ import { DnDProvider } from '@vue-dnd-kit/core';
 </tbody>
 </table>
 
-Полный список со всеми формами — в [API DnDProvider](https://zizigy.github.io/docs/api/dnd-provider). Провайдер также
+Полный список со всеми формами — в [API DnDProvider](https://vue-dnd-kit.dev/docs/api/dnd-provider). Провайдер также
 эмитит `drag-start`, `drag-move`, `drag-over`, `drag-end`, `drag-cancel`, `drag-resume` и
 `drag-settle` — те же события, что слышит `useDnDMonitor`.
 
@@ -1007,8 +1007,8 @@ useDnDMonitor({
 
 Каждое событие несёт `active`, `over`, `pointer`, `delta` (смещение от начала),
 `position` (где перетаскиваемый блок находится в `over`, см.
-[drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) и, для элементов
-из сортируемого списка, `source`. Полные формы — в [API событий](https://zizigy.github.io/docs/api/events).
+[drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#leave-it-where-it-was-dropped)) и, для элементов
+из сортируемого списка, `source`. Полные формы — в [API событий](https://vue-dnd-kit.dev/docs/api/events).
 
 <note>
 
@@ -1333,11 +1333,11 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 </table>
 
 Тип, который вы не указали, сохраняет значение по умолчанию. Собственная `activation`
-перетаскиваемого элемента важнее, чем у [области перетаскивания](https://zizigy.github.io/docs/guides/constraints), а
+перетаскиваемого элемента важнее, чем у [области перетаскивания](https://vue-dnd-kit.dev/docs/guides/constraints), а
 та — важнее, чем у провайдера. Пока нажатие ждёт, `useDnD().status` равен `'activating'`, а
 `activation.progress` идёт от `0` до `1`; Escape или `useDnD().cancel()` отменяет его.
 Попробуйте условия вживую и нарисуйте по прогрессу кольцо долгого нажатия в
-[сенсорах](https://zizigy.github.io/docs/guides/sensors#activation-constraints).
+[сенсорах](https://vue-dnd-kit.dev/docs/guides/sensors#activation-constraints).
 
 ## Автоскролл
 
@@ -1429,7 +1429,7 @@ export const magnet: CollisionDetection = ({ hits, pointer, candidates }) => {
 
 `:auto-scroll="false"` отключает его. Направление прокручивается, только когда указатель
 сдвинулся в эту сторону, поэтому элемент, взятый у края, не прокручивает сам по себе.
-Списки, деревья и [области перетаскивания](https://zizigy.github.io/docs/guides/constraints) принимают собственный
+Списки, деревья и [области перетаскивания](https://vue-dnd-kit.dev/docs/guides/constraints) принимают собственный
 `autoScroll` для своего контейнера:
 
 ```ts
@@ -1543,7 +1543,7 @@ makeSortableList(list, { items: channels, autoScroll: { maxSpeed: 10 } });
 `copyModifier` — клавиша, которая, если её держать во время драга между списками, превращает
 перемещение в копирование: по умолчанию `'Alt'`, любой `KeyboardEvent.key` или `null`, чтобы
 её не было. Списку, из которого берутся элементы, нужна функция `clone`; см.
-[списки с общими элементами](https://zizigy.github.io/docs/guides/shared-lists).
+[списки с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ## Несколько провайдеров
 
@@ -1587,7 +1587,7 @@ makeDragArea(board, { modifiers: [snapToGrid(20)], activation: { touch: { delay:
 ```
 
 Элементы области остаются в провайдере приложения и по-прежнему могут перемещаться куда угодно.
-См. [ограничения](https://zizigy.github.io/docs/guides/constraints).
+См. [ограничения](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 </tip>
 
@@ -1626,12 +1626,12 @@ function detach() {
 цели, автоскроллят его и показывают оверлей в его `<body>`. Их ведут кадры этого окна, поэтому
 страница, скрытая за всплывающим окном, их не замедляет.
 - Драг указателем или с клавиатуры остаётся в окне, где начался: браузер отправляет ввод окна
-только этому окну. Элементы с [`native`](https://zizigy.github.io/docs/guides/native) переходят между окнами — их
+только этому окну. Элементы с [`native`](https://vue-dnd-kit.dev/docs/guides/native) переходят между окнами — их
 переносит собственный drag and drop браузера.
 - Компонент, отрендеренный в окно при монтировании, находится сам. Содержимое, которое телепорт
 переносит туда позже (панель, которая открепляется), — нет: для этого и нужен `addWindow`.
 - Провайдер внедряет в окно свои стили и отпускает его, когда оно закрывается.
-- [Собственный сенсор](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own) слушает каждое окно через
+- [Собственный сенсор](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own) слушает каждое окно через
 `context.onWindow((view) => useEventListener(view.document, …))`.
 
 ## SSR и Nuxt
@@ -1642,8 +1642,8 @@ function detach() {
 совпадают на сервере и клиенте.
 
 В Nuxt модуль регистрирует `DnDProvider` глобально и автоимпортирует композаблы: см.
-[установку](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[установку](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

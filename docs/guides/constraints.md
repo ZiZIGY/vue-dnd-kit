@@ -1,10 +1,10 @@
 ---
 title: "Axes, bounds and grids"
 description: "Lock drags to one axis, keep them inside a box, snap them to a grid or to guides of your own — for one item, a list or a whole part of the page."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/constraints"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/constraints"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 A drag can be held to one axis, kept inside a box, snapped to a grid, or bent by a rule of
 your own. The rules are **modifiers**: they adjust the drag's offset on every frame. Set
@@ -450,7 +450,7 @@ it, and returns a new one. It also gets what it may need to compute it:
 
 Modifiers run on every frame: keep them quick and free of side effects. The guides above
 are drawn from the drag's `delta` in a monitor's `onDragMove`, which is the offset after
-every modifier. Types in [Modifiers](https://zizigy.github.io/docs/api/modifiers).
+every modifier. Types in [Modifiers](https://vue-dnd-kit.dev/docs/api/modifiers).
 
 ## The order
 
@@ -633,7 +633,7 @@ whole app, and give a board, a canvas or a feed an area of its own.
 Every option takes a value, a ref or a getter, read when a press or a drag starts. The area
 returns `isDragging` (a drag that started here is running, as the lit frame above shows) and
 `isAutoScrolling` (auto-scroll is moving its container). Full reference:
-[makeDragArea](https://zizigy.github.io/docs/api/make-drag-area).
+[makeDragArea](https://vue-dnd-kit.dev/docs/api/make-drag-area).
 
 ### How areas combine
 
@@ -648,7 +648,7 @@ inherited: an area that is off turns off the areas inside it too.
 Why not a second `DnDProvider` around the board? Providers are independent: a drag never crosses
 from one to another, so the board's items could never leave it. Nest a provider only when a part
 of the page needs provider-wide settings of its own and its items stay inside it. See
-[The provider](https://zizigy.github.io/docs/guides/provider).
+[The provider](https://vue-dnd-kit.dev/docs/guides/provider).
 
 </note>
 
@@ -671,8 +671,8 @@ useDnDMonitor({
 });
 ```
 
-More on free dragging and drop targets in [Drag and drop](https://zizigy.github.io/docs/guides/drag-and-drop).
+More on free dragging and drop targets in [Drag and drop](https://vue-dnd-kit.dev/docs/guides/drag-and-drop).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

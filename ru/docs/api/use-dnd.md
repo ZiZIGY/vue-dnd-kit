@@ -1,10 +1,10 @@
 ---
 title: "useDnD и мониторы"
 description: "Состояние драга и его события в любом месте под провайдером — и сам провайдер, переданный другому Vue-приложению."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/use-dnd"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/use-dnd"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="32rem" hint="Выделите токены, зажмите токен c, перетащите над заблокированной площадкой" name="api-use-dnd">
 
@@ -27,7 +27,7 @@ const dragging = computed(() => status.value === 'dragging');
 
 Состояние драга провайдера, реактивное. `active` и `over` очищаются, как только бросок решён,
 пока оверлей ещё приземляется. `addWindow(popup)` позволяет провайдеру работать в другом окне
-приложения (см. [руководство по провайдеру](https://zizigy.github.io/docs/guides/provider#other-windows-of-the-app)).
+приложения (см. [руководство по провайдеру](https://vue-dnd-kit.dev/docs/guides/provider#other-windows-of-the-app)).
 
 <api-table name="DnDState">
 
@@ -59,7 +59,7 @@ useDnDMonitor({
 ```
 
 Ваши мониторы спрашиваются о броске (`onBeforeDrop`) раньше цели. Данные событий — на
-[странице событий](https://zizigy.github.io/docs/api/events).
+[странице событий](https://vue-dnd-kit.dev/docs/api/events).
 
 <api-table name="DnDMonitor">
 
@@ -103,4 +103,4 @@ provideDnDContext(widget, context);
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Introdução"
 description: "Vue DnD Kit é arrastar e soltar para Vue 3 — listas ordenáveis, quadros kanban, árvores, multi-drag e zonas de drop, com animações e acessibilidade de fábrica."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/pt/docs/getting-started/introduction"
+canonical_url: "https://vue-dnd-kit.dev/pt/docs/getting-started/introduction"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Vue DnD Kit é arrastar e soltar para Vue 3. Listas ordenáveis, quadros kanban, árvores, multi-drag,
 cópia e zonas de drop — com animações, teclado e anúncios para leitores de tela de fábrica, na sua
@@ -212,7 +212,7 @@ comando de voz, ou mova itens pelo código com `@vue-dnd-kit/actions`.
 
 Vindo da v2? A API mudou: `useDnDProvider` virou `useDnD`, e `makeConstraintArea` e
 `makeAutoScroll` viraram `makeDragArea`. Listas ordenáveis agora vêm embutidas. Veja
-[migrando da v2](https://zizigy.github.io/docs/getting-started/migrating-from-v2).
+[migrando da v2](https://vue-dnd-kit.dev/docs/getting-started/migrating-from-v2).
 
 </tip>
 
@@ -222,9 +222,9 @@ Vindo da v2? A API mudou: `useDnDProvider` virou `useDnD`, e `makeConstraintArea
 - Navegadores modernos: Chrome e Edge 104+, Safari 15.4+, Firefox 104+.
 - Funciona com SSR e Nuxt: o overlay e a live region são montados no cliente.
 
-Próximo passo: [instale a biblioteca](https://zizigy.github.io/docs/getting-started/installation) e depois crie uma
-primeira lista no [Início rápido](https://zizigy.github.io/docs/getting-started/quick-start).
+Próximo passo: [instale a biblioteca](https://vue-dnd-kit.dev/docs/getting-started/installation) e depois crie uma
+primeira lista no [Início rápido](https://vue-dnd-kit.dev/docs/getting-started/quick-start).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

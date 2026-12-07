@@ -1,10 +1,10 @@
 ---
 title: "Переход с v2"
 description: "Перенос приложения с v2 на v3 — что изменилось и почему, обновление, соответствие каждого API v2 его замене в v3, код до и после для типичных случаев и подводные камни."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/getting-started/migrating-from-v2"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/getting-started/migrating-from-v2"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 v3 — это переписанная v2. Модель осталась прежней: один провайдер и композаблы, которые вы
 вызываете на своих элементах. Но большинство имён и опций изменилось, сортировка переехала в
@@ -656,7 +656,7 @@ bun add @vue-dnd-kit/core@^3
 `dropAnimation`, `animateChanges`, `haptics`, `copyModifier`, `overlayFit`, `overlayClass`,
 `overlayTransition`, `overlayPreviews`, `announcements`, `screenReaderInstructions` и
 `defaultStyles`. Провайдер также эмитит `drag-start`, `drag-move`, `drag-over`, `drag-end`,
-`drag-cancel`, `drag-resume` и `drag-settle`. Все они описаны в [руководстве по провайдеру](https://zizigy.github.io/docs/guides/provider).
+`drag-cancel`, `drag-resume` и `drag-settle`. Все они описаны в [руководстве по провайдеру](https://vue-dnd-kit.dev/docs/guides/provider).
 
 ### Чтение состояния: `useDnD`
 
@@ -1013,7 +1013,7 @@ bun add @vue-dnd-kit/core@^3
 </table>
 
 События переехали в `useDnDMonitor`: см. [события и решения о броске](#events-and-drop-decisions).
-Полные структуры — в [API useDnD](https://zizigy.github.io/docs/api/use-dnd).
+Полные структуры — в [API useDnD](https://vue-dnd-kit.dev/docs/api/use-dnd).
 
 ### `makeDraggable`
 
@@ -2392,7 +2392,7 @@ bun add @vue-dnd-kit/core@^3
 </table>
 
 Код до и после — [ниже](#a-sortable-list). Всё о списках — в
-[сортируемых списках](https://zizigy.github.io/docs/guides/sortable-lists) и [списках с общими элементами](https://zizigy.github.io/docs/guides/shared-lists).
+[сортируемых списках](https://vue-dnd-kit.dev/docs/guides/sortable-lists) и [списках с общими элементами](https://vue-dnd-kit.dev/docs/guides/shared-lists).
 
 ### Группы
 
@@ -2565,7 +2565,7 @@ bun add @vue-dnd-kit/core@^3
 </table>
 
 Список без `group` — сам себе группа и не обменивается элементами ни с каким другим списком. В
-v2 зона без групп принимала всё. См. [какие драги принимает цель](https://zizigy.github.io/docs/guides/drag-and-drop#which-drags-a-target-takes).
+v2 зона без групп принимала всё. См. [какие драги принимает цель](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#which-drags-a-target-takes).
 
 ### Оверлей
 
@@ -2899,7 +2899,7 @@ v2 зона без групп принимала всё. См. [какие др�
 </tbody>
 </table>
 
-Подробнее — в [руководстве по оверлею](https://zizigy.github.io/docs/guides/overlay).
+Подробнее — в [руководстве по оверлею](https://vue-dnd-kit.dev/docs/guides/overlay).
 
 ### Выделение и мульти-драг
 
@@ -3135,7 +3135,7 @@ v2 зона без групп принимала всё. См. [какие др�
 </tbody>
 </table>
 
-Подробнее — в [мульти-драге и выделении](https://zizigy.github.io/docs/guides/multi-drag).
+Подробнее — в [мульти-драге и выделении](https://vue-dnd-kit.dev/docs/guides/multi-drag).
 
 ### Оси, границы и привязка
 
@@ -3279,7 +3279,7 @@ v2 зона без групп принимала всё. См. [какие др�
 </tbody>
 </table>
 
-Подробнее — в [осях, границах и сетках](https://zizigy.github.io/docs/guides/constraints).
+Подробнее — в [осях, границах и сетках](https://vue-dnd-kit.dev/docs/guides/constraints).
 
 ### Автоскролл
 
@@ -3589,7 +3589,7 @@ v2 зона без групп принимала всё. См. [какие др�
 </tbody>
 </table>
 
-Подробнее — в [доступности](https://zizigy.github.io/docs/guides/accessibility).
+Подробнее — в [доступности](https://vue-dnd-kit.dev/docs/guides/accessibility).
 
 ### События и решения о броске
 
@@ -3967,8 +3967,8 @@ v2 зона без групп принимала всё. См. [какие др�
 </table>
 
 Сначала отвечают мониторы, затем цель. Потом выполняется `onDrop` цели, список записывает свои
-новые массивы, и следует `onDragEnd`. Подробнее — в [решении о броске](https://zizigy.github.io/docs/guides/drop-decisions)
-и в [API событий](https://zizigy.github.io/docs/api/events).
+новые массивы, и следует `onDragEnd`. Подробнее — в [решении о броске](https://vue-dnd-kit.dev/docs/guides/drop-decisions)
+и в [API событий](https://vue-dnd-kit.dev/docs/api/events).
 
 ### Типы
 
@@ -4467,7 +4467,7 @@ npm i @vue-dnd-kit/nuxt@^3 @vue-dnd-kit/core@^3
 </table>
 
 `modules: ['@vue-dnd-kit/nuxt']` в `nuxt.config.ts` остаётся как было. См.
-[установку](https://zizigy.github.io/docs/getting-started/installation#nuxt).
+[установку](https://vue-dnd-kit.dev/docs/getting-started/installation#nuxt).
 
 ## До и после
 
@@ -4744,7 +4744,7 @@ makeSortableList(el, {
 
 Для стора Pinia или другого состояния, которое вы не записываете напрямую, передайте `items`
 геттером, вызовите `e.preventDefault()` в `onDrop` и примените `e.result`: см.
-[управляемые списки](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists).
+[управляемые списки](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists).
 
 ### Свой оверлей
 
@@ -4836,7 +4836,7 @@ const task = computed(() => props.items[0]!.data as Task);
 ```
 
 Появление, которое оборачивало `DragPreview` в `<Transition>`, становится `overlay-class` с
-`@starting-style`: см. [подъём, наклон, посадку](https://zizigy.github.io/docs/guides/animations#the-overlay-lift-tilt-settle).
+`@starting-style`: см. [подъём, наклон, посадку](https://vue-dnd-kit.dev/docs/guides/animations#the-overlay-lift-tilt-settle).
 
 ### Бросок, который вы подтверждаете
 
@@ -4945,4 +4945,4 @@ makeDroppable(el, {
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

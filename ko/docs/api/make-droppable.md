@@ -1,10 +1,10 @@
 ---
 title: "makeDroppable"
 description: "요소를 드롭 대상으로 만듭니다. 무엇을 받아들일지 정하는 규칙과 드롭을 위한 훅이 있습니다."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/make-droppable"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/make-droppable"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeDroppable">
 
@@ -20,7 +20,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 });
 ```
 
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop)과 [드롭 결정하기](https://zizigy.github.io/docs/guides/drop-decisions)를
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop)과 [드롭 결정하기](https://vue-dnd-kit.dev/docs/guides/drop-decisions)를
 참고하세요.
 
 <example height="26rem" hint="파일을 받아 주는 영역에 놓으세요" name="droppable">
@@ -68,7 +68,7 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 ## 페이지 밖에서
 
 페이지 밖에서 오는 드래그에서 `external`이 받는 것, 그리고 그런 드래그가 담고 있는 것(`e.external`).
-[파일과 다른 앱](https://zizigy.github.io/docs/guides/native)을 참고하세요.
+[파일과 다른 앱](https://vue-dnd-kit.dev/docs/guides/native)을 참고하세요.
 
 <api-table name="ExternalAccept">
 
@@ -98,4 +98,4 @@ const { isOver, isAccepting } = makeDroppable(zone, {
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "Listes qui partagent des items"
 description: "Les listes d'un même groupe déplacent, copient et échangent des items — toute la colonne accepte les dépôts, pull et put décident de ce qui entre et sort, les palettes copient, et les listes contrôlées appliquent chaque dépôt à un store avec un historique d'annulation."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/guides/shared-lists"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/guides/shared-lists"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="31rem" hint="Déplacez des stories d'une liste à l'autre ; désactivez puis réactivez la zone de dépôt" name="sprint-planning">
 
@@ -233,7 +233,7 @@ fichier suivant, avec la raison dans son en-tête.
 Quand plusieurs items sélectionnés de types différents sont glissés, `acceptMode` indique si
 `'all'` (par défaut) ou `'some'` d'entre eux doivent passer `put`. Avec `'some'`, ceux qui
 passent atterrissent et les autres reviennent à leur place. Voir le
-[multi-drag](https://zizigy.github.io/docs/guides/multi-drag#taking-only-some).
+[multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag#taking-only-some).
 
 ### Un groupe par liste
 
@@ -302,21 +302,21 @@ provider, ou désactivez-la avec `null`.
 - Dans les deux cas, la liste d'où vient l'item a besoin de `clone`. Elle doit renvoyer la copie
 avec une **nouvelle clé**. Sans `clone`, rien n'est copié.
 - L'événement de dépôt a `mode: 'copy'`, et `e.items` sont les copies. Un composant d'overlay
-reçoit aussi `mode`, pour afficher un « + » pendant la copie (voir [l'overlay](https://zizigy.github.io/docs/guides/overlay)).
+reçoit aussi `mode`, pour afficher un « + » pendant la copie (voir [l'overlay](https://vue-dnd-kit.dev/docs/guides/overlay)).
 
 ## Échanger entre des listes
 
 Deux listes d'un même groupe qui ont toutes deux `behavior: 'swap'` s'échangent des items :
 l'item glissé prend la place de l'item survolé, et l'item survolé passe dans la liste de l'item
 glissé. Il doit avoir le droit de sortir de sa liste (`pull: true`) et d'entrer dans l'autre
-(`put`). Le planning d'astreinte des [listes triables](https://zizigy.github.io/docs/guides/sortable-lists#swap-instead-of-shift)
+(`put`). Le planning d'astreinte des [listes triables](https://vue-dnd-kit.dev/docs/guides/sortable-lists#swap-instead-of-shift)
 fait des échanges entre ses deux colonnes.
 
 ## Éléments déplaçables simples
 
 Une liste accueille les items glissés avec `makeDraggable` (une puce, un modèle, un fichier issu
 d'un arbre) quand elle a `createItem`. `group.put` décide aussi pour eux, avec `from: null`. Voir
-[des éléments déplaçables simples dans une liste](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list).
+[des éléments déplaçables simples dans une liste](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list).
 
 ## Déposer à l'extérieur
 
@@ -386,7 +386,7 @@ de la liste :
 `'remove'` demande d'abord à l'`onBeforeDrop` de la liste. Ensuite, l'`onDrop` de la liste
 s'exécute avec `to.index === -1`, et `e.result` contient la liste sans les items. Une corbeille
 qui accepte les dépôts fonctionne de la même façon : voir les
-[corbeilles](https://zizigy.github.io/docs/guides/drag-and-drop#trash-zones).
+[corbeilles](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#trash-zones).
 
 ## Listes contrôlées
 
@@ -437,9 +437,9 @@ part, les listes restent telles qu'elles étaient et les items reviennent à leu
 à la bibliothèque : rien ne changerait.
 
 Pour enregistrer sur un serveur avant que le dépôt n'atterrisse, ou pour demander d'abord à
-l'utilisateur, voir les [décisions de dépôt](https://zizigy.github.io/docs/guides/drop-decisions). Toutes les options des
-listes se trouvent dans l'[API de makeSortableList](https://zizigy.github.io/docs/api/make-sortable-list).
+l'utilisateur, voir les [décisions de dépôt](https://vue-dnd-kit.dev/docs/guides/drop-decisions). Toutes les options des
+listes se trouvent dans l'[API de makeSortableList](https://vue-dnd-kit.dev/docs/api/make-sortable-list).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

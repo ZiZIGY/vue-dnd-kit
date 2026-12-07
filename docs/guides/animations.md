@@ -1,10 +1,10 @@
 ---
 title: "Animations"
 description: "Items slide while you sort, the drop lands on its slot, and data changes can animate too. Tune each one, animate the overlay, the slot and the lists with CSS, or bring motion or GSAP."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/guides/animations"
+canonical_url: "https://vue-dnd-kit.dev/docs/guides/animations"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 Three things animate on their own: the items sliding while you sort, the overlay landing on
 drop, and, when you turn it on, the changes of your data that no drag made. Each one takes
@@ -114,7 +114,7 @@ that animates it yourself:
 A list's or tree's own `animation` and `animateChanges` win over the provider's; for
 `dropAnimation`, see [per item and per target](#per-item-and-per-target). The rest of the
 motion is yours: the overlay, the slot and the lists are elements with
-[data attributes and refs](https://zizigy.github.io/docs/guides/styling), and CSS or an animation library moves them.
+[data attributes and refs](https://vue-dnd-kit.dev/docs/guides/styling), and CSS or an animation library moves them.
 
 ## Sorting
 
@@ -202,7 +202,7 @@ or a trash zone), `to` is `null`. The default then fades the overlay out, shrink
 the zone it was dropped on (`into`), or in place.
 - In a multi-drag, the clones of the other items land on their own slots by themselves, with
 the default timing when `dropAnimation` is a function. Into a zone, they go in one after
-another, and the box after them (see [the files and folders](https://zizigy.github.io/docs/guides/multi-drag#into-a-folder)).
+another, and the box after them (see [the files and folders](https://vue-dnd-kit.dev/docs/guides/multi-drag#into-a-folder)).
 - `dropAnimation` is read at every drop: a ref switches it for the next one, as in the hand,
 and so does a provider prop bound to a ref.
 - Scrolling while it lands doesn't send it astray. The box is `position: fixed`, so it
@@ -215,7 +215,7 @@ press on a landing box catches it in flight, and the drag goes on from where it 
 
 The overlay also takes the size of the slot it will land in while you drag
 (`overlayFit: 'slot'`, the default), so a drop rarely needs a resize. See
-[the overlay](https://zizigy.github.io/docs/guides/overlay#size-overlayfit).
+[the overlay](https://vue-dnd-kit.dev/docs/guides/overlay#size-overlayfit).
 
 ### Per item and per target
 
@@ -476,11 +476,11 @@ the ones still landing. Tailwind takes it too (`starting:` writes `@starting-sty
 gives the lift its "before". When the box turns `dropping`, the transition runs back, and
 the drop waits for it to end.
 - The content itself animates the same way, in its own component: the
-[board](https://zizigy.github.io/docs/examples/board)'s card in hand and its columns tilt as they are picked up
+[board](https://vue-dnd-kit.dev/docs/examples/board)'s card in hand and its columns tilt as they are picked up
 (`[data-dnd-overlay='dragging'] .column` with `@starting-style`). Keyframes work too: they
 play from the start of the state.
 - An **overlay component** gets `status` as a prop: its transitions can follow it. The note of
-[the provider's slot demo](https://zizigy.github.io/docs/guides/overlay#the-providers-overlay-slot) straightens with
+[the provider's slot demo](https://vue-dnd-kit.dev/docs/guides/overlay#the-providers-overlay-slot) straightens with
 `transition: rotate 0.25s` when `status` turns `'dropping'`.
 - Leave the box itself (`[data-dnd-overlay]`) alone: a transition on it would lag behind the
 pointer, and the library writes its `transform` and size.
@@ -691,7 +691,7 @@ export const gsapAnimations = { animation: move, dropAnimation: drop, animateCha
 <DnDProvider v-bind="gsapAnimations">
 ```
 
-The full option types are in [Animations](https://zizigy.github.io/docs/api/animations).
+The full option types are in [Animations](https://vue-dnd-kit.dev/docs/api/animations).
 
 ## Reduced motion
 
@@ -709,8 +709,8 @@ the color changes outside it: they tell where a drop goes.
 When something else moves rows during a drag — a virtualizer re-measuring, an image loading —
 call the list's `captureLayout()` right before the change renders. It measures the rows where they
 are and animates them to their new places after the next render. Outside a drag it does nothing.
-See [Virtual lists](https://zizigy.github.io/docs/guides/virtual-lists).
+See [Virtual lists](https://vue-dnd-kit.dev/docs/guides/virtual-lists).
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

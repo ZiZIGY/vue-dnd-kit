@@ -1,10 +1,10 @@
 ---
 title: "DevTools"
 description: "Вкладка Vue DnD Kit во Vue DevTools и Nuxt DevTools — живая мини-карта, джойстик, который перетаскивает по-настоящему, правка опций на лету и журнал каждого драга."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/guides/devtools"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/devtools"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 `@vue-dnd-kit/devtools` добавляет вкладку **Vue DnD Kit** во Vue DevTools (`vite-plugin-vue-devtools`)
 и в Nuxt DevTools. Она показывает каждый список, дерево и цель на странице на живой мини-карте,
@@ -255,14 +255,14 @@ dev-сервере или нажмите кнопку ⧉ вкладки. Удо
 Отпустите — и он остановится; **Drop** и **Cancel** завершают драг.
 
 Это настоящий драг указателем от сенсора по имени `devtools`, сделанный на публичном
-[API сенсоров](https://zizigy.github.io/docs/guides/sensors#a-sensor-of-your-own): списки сортируются под ним, контейнеры
+[API сенсоров](https://vue-dnd-kit.dev/docs/guides/sensors#a-sensor-of-your-own): списки сортируются под ним, контейнеры
 прокручиваются у краёв, а `onBeforeDrop` и `onDrop` выполняются, как для любого драга.
 Отключённые элементы не берутся. Перетаскиванием с клавиатуры, начатым на странице, тоже можно
 управлять.
 
 Элементы сортируемых списков получают ещё и кнопки: вверх, вниз, в начало, в конец, в другой
 список группы. Каждая — одно перетаскивание с клавиатуры через
-[`moveItem`](https://zizigy.github.io/docs/guides/sensors#programmatic-drags). Под джойстиком — крупная копия того, что
+[`moveItem`](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags). Под джойстиком — крупная копия того, что
 показывает оверлей.
 
 <table>
@@ -729,4 +729,4 @@ dev-сервере или нажмите кнопку ⧉ вкладки. Удо
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

@@ -1,10 +1,10 @@
 ---
 title: "공통 타입"
 description: "모든 API 페이지가 참조하는 작은 타입들. key, 좌표, 사각형, 요소 ref, 반응형 옵션."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/types"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/api/types"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 ## 반응하는 옵션
 
@@ -91,4 +91,4 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/api/types"
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

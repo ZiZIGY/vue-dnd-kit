@@ -1,10 +1,10 @@
 ---
 title: "오버레이"
 description: "드래그하는 동안 포인터를 따라가는 것. 기본 클론과 그 스타일링, 드래그에 따라 바뀌는 오버레이 컴포넌트, 여러 항목 한꺼번에, 크기, 그리고 렌더링 위치."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/overlay"
+canonical_url: "https://vue-dnd-kit.dev/ko/docs/guides/overlay"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 드래그하는 동안 박스 하나가 포인터를 따라갑니다. 이것이 **오버레이**입니다. 드래그 중인 요소 자체는
 안착할 자리로서 제자리에 남습니다. 드롭하면 오버레이가 그 자리로 날아가 사라집니다.
@@ -121,7 +121,7 @@ canonical_url: "https://zizigy.github.io/vue-dnd-kit/ko/docs/guides/overlay"
 박스는 `transform`으로 움직이고 크기를 `width`와 `height`로 받습니다. 박스가 아니라 그 안의 내용을
 스타일링하세요. 클론은 박스를 채우며, 루트에 `width: 100%`, `height: 100%`, `transform: none`이
 설정됩니다. 회전과 확대는 `rotate`와 `scale` 속성으로 하세요. 트랜지션과 키프레임 모두 이 속성을
-애니메이션합니다. 레시피는 [애니메이션](https://zizigy.github.io/docs/guides/animations)에 있습니다.
+애니메이션합니다. 레시피는 [애니메이션](https://vue-dnd-kit.dev/docs/guides/animations)에 있습니다.
 
 ## 오버레이 컴포넌트
 
@@ -474,7 +474,7 @@ makeSortableList(listRef, {
 - `overlay: false`인 드래그는 어떤 대상 위에서도 오버레이가 없습니다.
 
 폴더는 또한 필을 자기만의 방식으로, 폴더 아이콘 안으로 안착시킵니다. 대상도 `overDropAnimation`을
-가질 수 있습니다. [애니메이션](https://zizigy.github.io/docs/guides/animations#per-item-and-per-target)을 참고하세요.
+가질 수 있습니다. [애니메이션](https://vue-dnd-kit.dev/docs/guides/animations#per-item-and-per-target)을 참고하세요.
 
 ## 드롭이 갈 곳: `to`
 
@@ -522,7 +522,7 @@ const where = computed(() => (props.to ? pathOf(menu.value, props.to.parentKey) 
 3. 그 리스트나 트리의 `overlay`.
 4. 프로바이더의 `#overlay` 슬롯. 단, 아무것도 렌더링하지 않으면 제외.
 5. 기본 클론. 멀티 드래그에서는 클론의 열이나 더미입니다.
-[멀티 드래그](https://zizigy.github.io/docs/guides/multi-drag#the-default-overlay)를 참고하세요.
+[멀티 드래그](https://vue-dnd-kit.dev/docs/guides/multi-drag#the-default-overlay)를 참고하세요.
 
 드래그에 오버레이가 아예 있는지(`overlay: false`)는 드래그가 시작될 때 정해집니다. 어떤 컴포넌트를
 보여 줄지는 실시간으로 읽습니다. 드래그 중에 바꾼 ref가 컴포넌트를 바꾸고, 자기 오버레이가 있는
@@ -575,13 +575,13 @@ const fan = computed(() =>
 원래대로 돌아갑니다. 항목의 모양(모서리, 그림자)은 `class="face"`처럼 미리보기 자체에 주세요.
 래퍼는 박스 안에 남습니다.
 
-[멀티 드래그 가이드](https://zizigy.github.io/docs/guides/multi-drag#a-custom-overlay-for-several-items)에는 클론 대신 개수와
+[멀티 드래그 가이드](https://vue-dnd-kit.dev/docs/guides/multi-drag#a-custom-overlay-for-several-items)에는 클론 대신 개수와
 제목을 보여 주는 오버레이가 있습니다.
 
 ## 크기: `overlayFit`
 
 크기가 다른 리스트 위에서는 박스가 안착할 자리의 크기를 받습니다. 이는 프로바이더의 `overlayFit`으로
-바꿉니다. [DnDProvider 페이지](https://zizigy.github.io/docs/api/dnd-provider)에 좁은 리스트와 넓은 리스트로 된 데모가
+바꿉니다. [DnDProvider 페이지](https://vue-dnd-kit.dev/docs/api/dnd-provider)에 좁은 리스트와 넓은 리스트로 된 데모가
 있습니다.
 
 <table>
@@ -650,7 +650,7 @@ const fan = computed(() =>
 프로바이더는 오버레이를 `body`로 텔레포트합니다. `showModal()`로 연 모달 `<dialog>`는 `body`의 모든
 것보다 위인 top layer에 있으므로, 그곳의 오버레이는 다이얼로그 아래에 가려집니다. `overlayTo`가
 다이얼로그 안의 선택자나 요소를 가리키게 하세요.
-[DnDProvider 페이지](https://zizigy.github.io/docs/api/dnd-provider#where-the-overlay-renders)에 이 설정이 있을 때와 없을 때를
+[DnDProvider 페이지](https://vue-dnd-kit.dev/docs/api/dnd-provider#where-the-overlay-renders)에 이 설정이 있을 때와 없을 때를
 비교해 볼 수 있는 다이얼로그가 있습니다.
 
 ```vue [index.vue]
@@ -696,11 +696,11 @@ const style = computed(() =>
 );
 ```
 
-[드래그 앤 드롭](https://zizigy.github.io/docs/guides/drag-and-drop#without-an-overlay)을 참고하세요. 박스가 있는 드래그가
+[드래그 앤 드롭](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#without-an-overlay)을 참고하세요. 박스가 있는 드래그가
 안착하는 방식은 그 `dropAnimation`이 정합니다. 드롭 대상의 것(`overDropAnimation`), 항목의 것(또는 그 리스트의 것),
 또는 프로바이더의 것입니다.
-[애니메이션](https://zizigy.github.io/docs/guides/animations#the-drop)을 참고하세요.
+[애니메이션](https://vue-dnd-kit.dev/docs/guides/animations#the-drop)을 참고하세요.
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

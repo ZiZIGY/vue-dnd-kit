@@ -1,10 +1,10 @@
 ---
 title: "makeSortableTree"
 description: "Делает контейнер сортируемым деревом, отрисованным плоско с глубинами, — вложение сдвигом вбок или наведением на узел."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ru/docs/api/make-sortable-tree"
+canonical_url: "https://vue-dnd-kit.dev/ru/docs/api/make-sortable-tree"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <api-signature name="makeSortableTree">
 
@@ -17,8 +17,8 @@ const root = useTemplateRef<HTMLElement>('root');
 const { items } = makeSortableTree(root, { items: files, indentation: 20, collapsed });
 ```
 
-Каждая строка вызывает [`makeSortableItem`](https://zizigy.github.io/docs/api/make-sortable-item) с `id: () => node.key`.
-См. [деревья](https://zizigy.github.io/docs/guides/trees).
+Каждая строка вызывает [`makeSortableItem`](https://vue-dnd-kit.dev/docs/api/make-sortable-item) с `id: () => node.key`.
+См. [деревья](https://vue-dnd-kit.dev/docs/guides/trees).
 
 <example height="26rem" hint="Переключите опцию, затем перетащите строку вбок" name="api-tree-options">
 
@@ -74,4 +74,4 @@ const { items } = makeSortableTree(root, { items: files, indentation: 20, collap
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

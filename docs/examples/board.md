@@ -1,10 +1,10 @@
 ---
 title: "Project board"
 description: "A product board in the spirit of Linear and Trello — columns you reorder, WIP limits, a question before Done, multi-select with a selection bar, filters the drags work through, a trash with Undo, and a card panel whose Status buttons play real drags."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/board"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/board"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Drag cards and columns; click a card to open it, Ctrl/Cmd-click to select" name="board" title="Project board">
 
@@ -165,12 +165,12 @@ columns instead of ids: *"Picked up VDK-45, Haptics on Android tablets. Todo, po
 >
 ```
 
-Read more: [Lists that share items](https://zizigy.github.io/docs/guides/shared-lists#controlled-lists) ·
-[Deciding a drop](https://zizigy.github.io/docs/guides/drop-decisions) · [Multi-drag](https://zizigy.github.io/docs/guides/multi-drag) ·
-[The overlay](https://zizigy.github.io/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
-[Programmatic drags](https://zizigy.github.io/docs/guides/sensors#programmatic-drags) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Lists that share items](https://vue-dnd-kit.dev/docs/guides/shared-lists#controlled-lists) ·
+[Deciding a drop](https://vue-dnd-kit.dev/docs/guides/drop-decisions) · [Multi-drag](https://vue-dnd-kit.dev/docs/guides/multi-drag) ·
+[The overlay](https://vue-dnd-kit.dev/docs/guides/overlay#dragpreview-the-clone-in-your-layout) ·
+[Programmatic drags](https://vue-dnd-kit.dev/docs/guides/sensors#programmatic-drags) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

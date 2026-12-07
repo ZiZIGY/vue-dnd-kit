@@ -1,10 +1,10 @@
 ---
 title: "Block editor"
 description: "A Notion-like page — blocks dragged by their handles and nested sideways, a selection box that moves several at once, new blocks dragged out of a \"/\" menu or a sidebar, copies with Alt, and Undo for all of it."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/docs/examples/block-editor"
+canonical_url: "https://vue-dnd-kit.dev/docs/examples/block-editor"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="40rem" hint="Drag ⋮⋮ to move a block, sideways to nest it; type / for new blocks" name="block-editor" title="Block editor">
 
@@ -203,13 +203,13 @@ Delete removes it. The provider's `announcements` speak blocks by their kind and
 up to-do list “Freeze the API”"), and the top bar's status line speaks what the buttons and
 shortcuts do.
 
-Read more: [Trees](https://zizigy.github.io/docs/guides/trees) ·
-[Multi-drag and selection](https://zizigy.github.io/docs/guides/multi-drag#rubber-band-selection) ·
-[Plain draggables into a list](https://zizigy.github.io/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
-[Targets that change the overlay](https://zizigy.github.io/docs/guides/overlay#targets-that-change-the-overlay) ·
-[When a press becomes a drag](https://zizigy.github.io/docs/guides/provider#when-a-press-becomes-a-drag) ·
-[Accessibility](https://zizigy.github.io/docs/guides/accessibility)
+Read more: [Trees](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[Multi-drag and selection](https://vue-dnd-kit.dev/docs/guides/multi-drag#rubber-band-selection) ·
+[Plain draggables into a list](https://vue-dnd-kit.dev/docs/guides/drag-and-drop#plain-draggables-into-a-list) ·
+[Targets that change the overlay](https://vue-dnd-kit.dev/docs/guides/overlay#targets-that-change-the-overlay) ·
+[When a press becomes a drag](https://vue-dnd-kit.dev/docs/guides/provider#when-a-press-becomes-a-drag) ·
+[Accessibility](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

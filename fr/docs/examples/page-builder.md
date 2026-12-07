@@ -1,10 +1,10 @@
 ---
 title: "Constructeur de pages"
 description: "Une landing page assemblée par glisser-déposer — des sections depuis une palette qui deviennent l'élément réel au-dessus de la page, des éléments déplacés entre les colonnes, un arbre des calques sur les mêmes données, l'édition sur place, les largeurs d'appareil et l'annulation."
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/fr/docs/examples/page-builder"
+canonical_url: "https://vue-dnd-kit.dev/fr/docs/examples/page-builder"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="45rem" hint="Faites glisser une section ou un élément sur la page ; double-cliquez sur un texte pour le modifier" name="page-builder" title="Constructeur de pages">
 
@@ -261,11 +261,11 @@ L'annulation remet un instantané en place. Les listes ont `animateChanges` acti
 déplacé y glisse donc, comme les sections que la barre d'outils monte et descend ; les sections
 ajoutées apparaissent en fondu et celles qui sont supprimées disparaissent en fondu.
 
-En savoir plus : [Listes triables](https://zizigy.github.io/docs/guides/sortable-lists#an-insertion-line) ·
-[Listes qui partagent des items](https://zizigy.github.io/docs/guides/shared-lists) · [Arbres](https://zizigy.github.io/docs/guides/trees) ·
-[L'overlay](https://zizigy.github.io/docs/guides/overlay) · [Animations](https://zizigy.github.io/docs/guides/animations) ·
-[Accessibilité](https://zizigy.github.io/docs/guides/accessibility)
+En savoir plus : [Listes triables](https://vue-dnd-kit.dev/docs/guides/sortable-lists#an-insertion-line) ·
+[Listes qui partagent des items](https://vue-dnd-kit.dev/docs/guides/shared-lists) · [Arbres](https://vue-dnd-kit.dev/docs/guides/trees) ·
+[L'overlay](https://vue-dnd-kit.dev/docs/guides/overlay) · [Animations](https://vue-dnd-kit.dev/docs/guides/animations) ·
+[Accessibilité](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.

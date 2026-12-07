@@ -1,10 +1,10 @@
 ---
 title: "データテーブル"
 description: "2,000 件のタスクを持つ Nuxt UI のテーブル。仮想化され、検索でき、行をグリップでドラッグして並べ替えます。"
-canonical_url: "https://zizigy.github.io/vue-dnd-kit/ja/docs/examples/data-table"
+canonical_url: "https://vue-dnd-kit.dev/ja/docs/examples/data-table"
 ---
 
-> Index of every page on this site: [llms.txt](https://zizigy.github.io/vue-dnd-kit/llms.txt)
+> Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
 
 <example height="34rem" hint="タスクをグリップでドラッグしてみましょう。検索してからドラッグしても、隠れたタスクは元の位置のままです" name="ui-table" title="データテーブル">
 
@@ -66,7 +66,7 @@ makeSortableItem(() => grip.value?.closest('tr') ?? null, {
 - `estimateSize` は最初の見積もりです：仮想化ライブラリは各行を描画するときに計測します。計測するとその下の行が動くので、`onChange` がリストの `captureLayout()` を呼び出します。こうしてドラッグ中は、その移動が一瞬で飛ぶのではなく、ライブラリによってアニメーションされます。
 - テーブルがスクロール要素で、手に持った行はその中に留まります：上端や下端の近くではドラッグがテーブルをスクロールし、新しい行は見えてきたときに描画されます。
 - ドラフトは移動のたびに新しい配列になるので、テーブルがその中身を監視する必要はありません（`deep: false`）。
-- 持っている行から遠くまでスクロールすると、その行は描画範囲から外れてアンマウントされます。ドラッグは続きます：オーバーレイはまだその行を表示しており、行はドラフトが決めた位置に着地します。自分で作る仮想リストなら、`rangeExtractor` でその行をマウントしたままにできます（[仮想リスト](https://zizigy.github.io/docs/guides/virtual-lists#tanstack-virtual)を参照）。テーブルは行をスペーサー行の間に並べるので、ほかの行から離れて描画された行はそれらを押しのけてしまいます。そのため、このテーブルでは行をアンマウントさせています。
+- 持っている行から遠くまでスクロールすると、その行は描画範囲から外れてアンマウントされます。ドラッグは続きます：オーバーレイはまだその行を表示しており、行はドラフトが決めた位置に着地します。自分で作る仮想リストなら、`rangeExtractor` でその行をマウントしたままにできます（[仮想リスト](https://vue-dnd-kit.dev/docs/guides/virtual-lists#tanstack-virtual)を参照）。テーブルは行をスペーサー行の間に並べるので、ほかの行から離れて描画された行はそれらを押しのけてしまいます。そのため、このテーブルでは行をアンマウントさせています。
 
 ## 検索してからドラッグ
 
@@ -113,8 +113,8 @@ Tab でタスクのグリップに移り、:kbd{value="Space"} を押して行�
 
  で動かし、:kbd{value="Space"} でドロップし、:kbd{value="Escape"} で元に戻します。行には `label` があり、リストにもあります：スクリーンリーダーが聞くのはキーではなく「Fix the login form dropped at position 3 of 2000 in Tasks.」です。
 
-さらに読む：[仮想リスト](https://zizigy.github.io/docs/guides/virtual-lists) · [アイテムの一部を表示する](https://zizigy.github.io/docs/guides/sortable-lists#show-some-of-the-items) · [スタイリング：Tailwind と UI キット](https://zizigy.github.io/docs/guides/styling#tailwind-css) · [アクセシビリティ](https://zizigy.github.io/docs/guides/accessibility)
+さらに読む：[仮想リスト](https://vue-dnd-kit.dev/docs/guides/virtual-lists) · [アイテムの一部を表示する](https://vue-dnd-kit.dev/docs/guides/sortable-lists#show-some-of-the-items) · [スタイリング：Tailwind と UI キット](https://vue-dnd-kit.dev/docs/guides/styling#tailwind-css) · [アクセシビリティ](https://vue-dnd-kit.dev/docs/guides/accessibility)
 
 ## Sitemap
 
-See the full [sitemap](https://zizigy.github.io/vue-dnd-kit/sitemap.md) for all pages.
+See the full [sitemap](https://vue-dnd-kit.dev/sitemap.md) for all pages.
