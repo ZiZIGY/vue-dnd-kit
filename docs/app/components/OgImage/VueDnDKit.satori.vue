@@ -18,7 +18,10 @@ defineProps({
       <span style="font-size: 28px; font-weight: 600;">{{ siteName }}</span>
     </div>
 
-    <div class="flex flex-col" style="gap: 24px;">
+    <div
+      class="flex flex-col"
+      style="gap: 24px; border-left: 6px solid #42b883; padding-left: 32px;"
+    >
       <h1 style="font-size: 76px; font-weight: 700; line-height: 1.1; margin: 0;">
         {{ title }}
       </h1>
@@ -30,6 +33,6 @@ defineProps({
       </p>
     </div>
 
-    <div style="height: 6px; width: 160px; background: #42b883; border-radius: 3px;" />
+    <div />
   </div>
 </template>

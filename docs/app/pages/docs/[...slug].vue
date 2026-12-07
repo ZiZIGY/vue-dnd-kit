@@ -46,6 +46,12 @@
     description: () => page.value.description,
   });
 
+  // The Open Graph image carries this page's own title and description.
+  defineOgImage('VueDnDKit', {
+    title: page.value.title,
+    description: page.value.description,
+  });
+
   /** The section the page sits in (or opens: its index page), for the breadcrumb. */
   const section = computed(() =>
     docsNavigation(navigation?.value, prefix.value).find(

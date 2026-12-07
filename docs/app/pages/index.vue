@@ -10,6 +10,11 @@
     description: () => t('home.lead'),
   });
 
+  defineOgImage('VueDnDKit', {
+    title: 'Vue DnD Kit',
+    description: t('home.lead'),
+  });
+
   // The English home sends a first visit to the browser's language, before hydration. Once
   // a language is picked (LocaleSelect stores it), the choice stands.
   if (locale.value === 'en') {

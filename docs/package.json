@@ -29,6 +29,8 @@
     "zod": "^4.1.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "satori": "^0.64.3",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.1.5"
   }
