@@ -4,7 +4,12 @@ description: "Сортируемые списки, канбан-доски, де
 canonical_url: "https://vue-dnd-kit.dev/ru"
 meta:
   "og:description": "Сортируемые списки, канбан-доски, деревья и мульти-драг для Vue 3 — с анимациями, клавиатурой и доступностью из коробки."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_5e60400eb3c1def8.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_5e60400eb3c1def8.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

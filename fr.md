@@ -4,7 +4,12 @@ description: "Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 
 canonical_url: "https://vue-dnd-kit.dev/fr"
 meta:
   "og:description": "Listes triables, tableaux kanban, arbres et multi-drag pour Vue 3 — animés, utilisables au clavier et accessibles d'emblée."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_121c2f8a99a076b9.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_121c2f8a99a076b9.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

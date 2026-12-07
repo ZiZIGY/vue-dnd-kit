@@ -4,7 +4,12 @@ description: "Files and other apps, drop targets that shape the overlay, drags t
 canonical_url: "https://vue-dnd-kit.dev/ja/docs/changelog/v3-0-0-beta-2"
 meta:
   "og:description": "Files and other apps, drop targets that shape the overlay, drags that don't wait for landings, an overlay that lifts and settles, and filtered lists."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_b47b7508608fb715.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "3.0.0-beta.2 · Vue DnD Kit"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_b47b7508608fb715.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

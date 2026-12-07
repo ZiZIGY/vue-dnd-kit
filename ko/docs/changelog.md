@@ -4,7 +4,12 @@ description: "What each release brings, with live demos of what is new, and what
 canonical_url: "https://vue-dnd-kit.dev/ko/docs/changelog"
 meta:
   "og:description": "What each release brings, with live demos of what is new, and what to change when you upgrade."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_fb3b9fb95c7eb31b.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Changelog · Vue DnD Kit"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_fb3b9fb95c7eb31b.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

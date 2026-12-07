@@ -4,7 +4,12 @@ description: "适用于 Vue 3 的可排序列表、看板、树和多项拖拽�
 canonical_url: "https://vue-dnd-kit.dev/zh"
 meta:
   "og:description": "适用于 Vue 3 的可排序列表、看板、树和多项拖拽——开箱即带动画、键盘支持和无障碍。"
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_539cf84193aae398.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_539cf84193aae398.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

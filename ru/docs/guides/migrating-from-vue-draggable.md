@@ -4,7 +4,12 @@ description: "From the SortableJS wrapper to Vue DnD Kit — v-model lists, grou
 canonical_url: "https://vue-dnd-kit.dev/ru/docs/guides/migrating-from-vue-draggable"
 meta:
   "og:description": "From the SortableJS wrapper to Vue DnD Kit — v-model lists, groups, handles, clone and events, mapped one to one, and what works differently on purpose."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_d61471737e083189.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Migrating from vue-draggable · Vue DnD Kit"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_d61471737e083189.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

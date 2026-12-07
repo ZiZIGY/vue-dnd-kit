@@ -4,7 +4,12 @@ description: "Sortierbare Listen, Kanban-Boards, Bäume und Multi-Drag für Vue 
 canonical_url: "https://vue-dnd-kit.dev/de"
 meta:
   "og:description": "Sortierbare Listen, Kanban-Boards, Bäume und Multi-Drag für Vue 3 – animiert, mit Tastatursteuerung und von Haus aus barrierefrei."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_38a5d1bf8317fc75.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_38a5d1bf8317fc75.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

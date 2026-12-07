@@ -4,7 +4,12 @@ description: "Vue 3 のための並べ替え可能なリスト、カンバンボ
 canonical_url: "https://vue-dnd-kit.dev/ja"
 meta:
   "og:description": "Vue 3 のための並べ替え可能なリスト、カンバンボード、ツリー、マルチドラッグ。アニメーション、キーボード操作、アクセシビリティにすぐ対応。"
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_fc0ac52fcb27f0b5.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_fc0ac52fcb27f0b5.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

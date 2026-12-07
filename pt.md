@@ -4,7 +4,12 @@ description: "Listas ordenáveis, quadros kanban, árvores e multi-drag para Vue
 canonical_url: "https://vue-dnd-kit.dev/pt"
 meta:
   "og:description": "Listas ordenáveis, quadros kanban, árvores e multi-drag para Vue 3 — com animações, suporte a teclado e acessibilidade de fábrica."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_8071c97c662e18fb.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_8071c97c662e18fb.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

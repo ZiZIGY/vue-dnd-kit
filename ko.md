@@ -4,7 +4,12 @@ description: "Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리,
 canonical_url: "https://vue-dnd-kit.dev/ko"
 meta:
   "og:description": "Vue 3를 위한 정렬 가능한 리스트, 칸반 보드, 트리, 멀티 드래그. 애니메이션, 키보드 지원, 접근성을 기본으로 갖추었습니다."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_6ed95dd7d61448d1.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "Vue DnD Kit — drag and drop for Vue"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_6ed95dd7d61448d1.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)

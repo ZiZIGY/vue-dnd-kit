@@ -4,7 +4,12 @@ description: "The first beta of v3, released on October 30, 2026. A rewrite with
 canonical_url: "https://vue-dnd-kit.dev/ko/docs/changelog/v3-0-0-beta-1"
 meta:
   "og:description": "The first beta of v3, released on October 30, 2026. A rewrite with sortable lists and trees built in."
+  "og:image": "https://vue-dnd-kit.dev/_og/s/o_0a459529af4bb634.png"
+  "og:image:height": "600"
+  "og:image:type": image/png
+  "og:image:width": "1200"
   "og:title": "3.0.0-beta.1 · Vue DnD Kit"
+  "twitter:image": "https://vue-dnd-kit.dev/_og/s/o_0a459529af4bb634.png"
 ---
 
 > Index of every page on this site: [llms.txt](https://vue-dnd-kit.dev/llms.txt)
