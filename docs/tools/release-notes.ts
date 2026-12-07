@@ -20,7 +20,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /** Where the docs are published: `ORIGIN` and `BASE_URL` of `nuxt.config.ts`. */
-const SITE = 'https://zizigy.github.io/vue-dnd-kit';
+const SITE = 'https://vue-dnd-kit.dev';
 const dir = fileURLToPath(new URL('../content/en/docs/5.changelog', import.meta.url));
 
 /** The first line of the notes: the workflow doesn't add them twice. */

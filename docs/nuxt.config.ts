@@ -24,10 +24,10 @@ const prerenderRoutes = () =>
     return [prefix || '/', ...docsRoutes().map((route) => `${prefix}${route}`)];
   });
 
-/** GitHub Pages serves the site under the repository name. */
-const BASE_URL = '/vue-dnd-kit/';
+/** The custom domain serves the site from the root. */
+const BASE_URL = '/';
 /** Origin only: Site Config, i18n and the AI-ready files add `BASE_URL` themselves. */
-const ORIGIN = 'https://zizigy.github.io';
+const ORIGIN = 'https://vue-dnd-kit.dev';
 
 export default defineNuxtConfig({
   // Nuxt UI before Content: its prose components must be registered first.
@@ -151,7 +151,7 @@ export default defineNuxtConfig({
     defaultLocale: DEFAULT_LOCALE,
   },
 
-  // A project site on GitHub Pages lives under a path: robots.txt belongs to the domain root.
+  // `docs/public/robots.txt` serves the crawler rules from the domain root.
   robots: { robotsTxt: false },
   // Its HTML minifier rewrites the `<style>` of highlighted code in the page body, and the
   // page then hydrates against different text (a mismatch on every page with code).
